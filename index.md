@@ -6,7 +6,7 @@ nav_order: 1
 
 # Trn801: Traducción inversa A>B (ESP-MEX>ENG-USA)
 
-<img src="https://raw.githubusercontent.com/locessentials/trn801-trad-es-mx-en-us/main/images/UIC_ClassCover.png" alt="Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background">
+<img src="https://raw.githubusercontent.com/locessentials/trn801-trad-es-mx-en-us/main/images/UIC_ClassCover.png" alt="Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background">{: .cover-img }
 
 Les damos la bienvenida a Trn801: Traducción inversa A>B (Español-MX>Inglés-US), un curso diseñado para desarrollar las competencias necesarias para navegar las diferencias lingüísticas y culturales entre el español y el inglés. Trabajarás con textos de diversos campos, siguiendo flujos de trabajo profesionales y utilizando tecnologías actuales de traducción.
 

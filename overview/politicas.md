@@ -9,10 +9,13 @@ nav_order: 2
 
 Trn801 es un curso de 4 meses diseñado para desarrollar las habilidades de quienes traducen desde español de México hasta inglés de los Estados Unidos. Semana a semana, trabajarás dentro de cinco campos temáticos, completando más que 10 proyectos diferentes, produciendo varias tareas relacionadas con la traducción. A lo largo del semestre, presentarás tres exámenes parciales. Concluirás el curso con un proyecto de traducción profesional a tu elección.
 
-## Componentes semanales
 El contenido de cada semana comienza con una descripción general (resumen) de lo que enfocaremos durante la semana. Los contenidos semanales típicamente incluyen una introducción más detallada al tema, ejercicios diseñados para ayudarte a interiorizar competencias y habilidades clave, y una tarea que te permite practicar lo que has aprendido.
 
-## Estructura de calificación
+---
+
+## Políticas de calificación
+
+### Estructura de calificación
 
 | **Categoría** | **Porcentaje de nota** | **Detalles sobre los puntos disponibles** |
 | --------- | ------------------ | ------------------------------------- |
@@ -33,7 +36,7 @@ Gran parte del éxito se mide simplemente en estar donde se necesita estar en el
 - **Más de 15 reuniones totales disponibles** durante el semestre
 - **Asistencia perfecta:** Quienes asistan a las 16 o más reuniones totales disponibles pueden recibir **2 puntos de crédito extra**
 
-## La entrega tardía de tareas
+### La entrega tardía de tareas
 Generalmente no se aceptan tareas entregadas tarde. Si has tenido ausencias justificadas o has acordado adaptaciones por adelantado con la instructora, puedes entregar un número limitado de tareas tardías.
 
 **Lineamientos para entrega tardía**
@@ -42,19 +45,6 @@ Generalmente no se aceptan tareas entregadas tarde. Si has tenido ausencias just
 - **Exámenes parciales:** Pierden 20% de los puntos totales disponibles por día de retraso
 
 La entrega tardía crónica sin justificación no será acomodada en esta clase.
-
-## Política de trabajo en grupo
-Se puede completar las tareas en este curso individualmente o en grupos, y hay actividades y discusiones colaborativas que implican el trabajo en grupo durante las clases.
-
-**Expectativas del trabajo en grupo**
-- **Asistir a todas las reuniones grupales** durante las clases y contribuir significativamente al trabajo del equipo
-- **Contribuir equitativamente** a todas las asignaciones grupales y entregables
-- **Comunicarse activamente** con las y los compañeros de equipo sobre el progreso y los desafíos
-
-**Consecuencias por no participación**
-- **Tomar crédito por trabajo al que no contribuiste no es tolerado** en esta clase
-- Si no contribuyes a una asignación grupal, recibirás **0 puntos** para esa asignación
-- **Ofensas repetidas** pueden resultar en que seas removida o removido de un grupo y que **repruebes la clase**
 
 ## Crédito extra
 El crédito extra está diseñado para recompensar el esfuerzo excepcional y la consistencia, no para reemplazar el trabajo regular perdido. Quienes asisten consistentemente y completan las tareas no deberían necesitar crédito extra para tener éxito.
@@ -70,7 +60,24 @@ El crédito extra está diseñado para recompensar el esfuerzo excepcional y la 
 **Limitaciones del crédito extra**
 - Máximo **5 puntos totales** (5% de la calificación final)
 
-## Política de uso de IAG
+---
+
+## Políticas importantes adicionales para el curso
+
+### Política de trabajo en grupo
+Se puede completar las tareas en este curso individualmente o en grupos, y hay actividades y discusiones colaborativas que implican el trabajo en grupo durante las clases.
+
+**Expectativas del trabajo en grupo**
+- **Asistir a todas las reuniones grupales** durante las clases y contribuir significativamente al trabajo del equipo
+- **Contribuir equitativamente** a todas las asignaciones grupales y entregables
+- **Comunicarse activamente** con las y los compañeros de equipo sobre el progreso y los desafíos
+
+**Consecuencias por no participación**
+- **Tomar crédito por trabajo al que no contribuiste no es tolerado** en esta clase
+- Si no contribuyes a una asignación grupal, recibirás **0 puntos** para esa asignación
+- **Ofensas repetidas** pueden resultar en que seas removida o removido de un grupo y que **repruebes la clase**
+
+### Política de uso de IAG
 Este curso fomenta la integración reflexiva de herramientas de IA como parte de tu proceso de aprendizaje, particularmente para mejorar tu comprensión de los materiales del curso y practicar conceptos de traducción.
 
 **Principio importante**  
@@ -91,7 +98,7 @@ Ser capaz de formar tu propia opinión sin influencia de IA y luego fortalecerla
 - En estos casos, deberás citar la tecnología utilizada y explicar tus modificaciones
 - La **evaluación de traducciones** se enfoca en tu competencia traductora personal
 
-## Integridad académica
+### Integridad académica
 En este curso la mayoría de las tareas son individuales y debes entregar trabajo original. Esto significa que, aunque puedes y debes citar tus fuentes, el trabajo debe reflejar tu propio análisis y perspectiva.
 
 - **Restricciones de traducción automática:** No se permite el uso de traducción automática o IA generativa en las traducciones humanas convencionales, excepto cuando la tarea específicamente lo requiera. En estos casos, deberás citar la tecnología utilizada y explicar tus modificaciones.

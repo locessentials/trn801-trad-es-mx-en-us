@@ -157,7 +157,7 @@ Este comentario debe abordar:
 
 ### Hoja de trabajo de reflexión
 
-Después de completar las 3 evaluaciones, completa la **hoja de trabajo "[Tercer parcial - Evaluaciones de compañeros](referencias/Baker_TercerParcial_EvaluacionesDeCompañeros.pdf)"**.
+Después de completar las 3 evaluaciones, completa la **hoja de trabajo "[Evaluaciones de compañeros](referencias/Plantilla_EvaluacionesDeCompañeros.zip)"**.
 
 #### Estructura de la hoja de trabajo
 
