@@ -15,78 +15,71 @@ Al completar este checkpoint, habrás:
 - Establecido correspondencias terminológicas precisas entre español e inglés
 - Creado una base de datos profesional para consulta durante la traducción
 
-## Especificaciones del Glosario
+---
 
-### Selección de Términos
-- **Cantidad**: Entre 5 y 10 términos importantes
-- **Fuentes**: Tu texto original, documentos del corpus, e investigación relacionada
-- **Criterio**: Terminología especializada relevante para tu área temática
+## Especificaciones del glosario
 
-### Cobertura Terminológica
+Aquí tienes los requisitos con los que se debe cumplir tu glosario.
+
+### Selección de términos
+- **Cantidad**: entre 5 y 10 términos importantes
+- **Fuentes**: tu texto original, documentos del corpus, e investigación relacionada
+- **Criterio**: terminología especializada relevante para tu área temática
+
+### Cobertura terminológica
 Incluye términos que:
 - Aparecen directamente en tu texto fuente
-- Son fundamentales para comprender el contexto del área
-- Podrían ser necesarios para traducir conceptos relacionados
+- Son fundamentales para comprender el contexto
 - Representan la terminología profesional del campo
+- Son necesarios para traducir conceptos relacionados
 
-## Estructura de la Base de Datos
+### Estructura de la base de datos
 
-### Formato Requerido
+#### Formato requerido
 **Archivo MS Excel** con las siguientes columnas:
 
-| Term - ES | Definición | Fuente | Notas | Term - EN | Definición | Fuente | Notas |
+| Term(s) - ESP | Definición | Fuente | Notas | Term(s) - ENG | Definición | Fuente | Notas |
 |-----------|------------|---------|--------|-----------|------------|---------|--------|
 | traducción | acto de... | Autor | ABC | translation | act of... | Author | XYZ |
 
-## Contenido de Cada Campo
+### Contenido de cada campo
 
-### Términos (ES/EN)
-- Escribe los términos en su forma canónica
-- Utiliza la ortografía y capitalización estándar
-- Incluye variantes importantes si es necesario
-- Recuerda: No necesariamente tendrás un equivalente para cada término que añades a tu base de datos
+| Campo | Requisitos |
+| ------------------------------- | ------------------------------ |
+| Términos (ESP/ENG) | - Escribe los términos en su forma canónica<br>- Utiliza la ortografía y capitalización estándar<br>- Incluye variantes importantes si es necesario<br>- Recuerda: No necesariamente tendrás un equivalente para cada término que añades a tu base de datos |
+| Definiciones | - Utiliza fuentes profesionales y confiables<br>- Proporciona definiciones **precisas y completas**<br>- Para pares de términos en español e inglés, las definiciones deben **coincidir conceptualmente** |
+| Fuentes | - **Cita apropiadamente** todas las definiciones<br>- Incluye autor, título, y año cuando sea posible<br>- Comparte un URL a cada fuente<br>- Utiliza fuentes profesionales y académicas reconocidas |
+| Notas | - Incluye información adicional relevante<br>- Documenta variantes regionales o contextuales<br>- Registra observaciones sobre el uso profesional |
 
-### Definiciones
-- Utiliza fuentes profesionales y confiables
-- Proporciona definiciones **precisas y completas**
-- Para pares de términos en español e inglés, las definiciones deben **coincidir conceptualmente**
+### Criterio de Correspondencia
 
-### Fuentes
-- **Cita apropiadamente** todas las definiciones
-- Incluye autor, título, y año cuando sea posible
-- Comparte un URL a cada fuente
-- Utiliza fuentes profesionales y académicas reconocidas
+Cuando términos en dos idiomas se vinculan en una entrada de un glosario, deben tener una verdadera equivalencia.
 
-### Notas
-- Incluye información adicional relevante
-- Documenta variantes regionales o contextuales
-- Registra observaciones sobre el uso profesional
-
-## Criterio de Correspondencia
-
-### Equivalencia Conceptual
+#### Equivalencia conceptual
 Las definiciones de los términos españoles e ingleses deben **coincidir** para que los términos se consideren correspondientes. Esto significa:
 - Misma extensión conceptual
 - Mismo nivel de especialización
 - Mismo contexto de uso profesional
 
-### Verificación de Correspondencias
+#### Verificación de correspondencias
 - Compara las definiciones cuidadosamente
 - Consulta múltiples fuentes para confirmar equivalencias
 - Documenta cualquier diferencia conceptual en las notas
 
-**Puedes tener entradas que no tengan términos correspondientes cuando haya un concepto importante en un idioma que no tenga un equivalente exacto en el otro idioma.**
+**Puedes tener entradas que no tengan términos correspondientes cuando haya un concepto importante en un idioma que no tenga un equivalente exacto en el otro idioma. Sí es así, no te preocupes, está bien.**
+
+---
 
 ## Entregables
 
-**Base de Datos Terminológica**
-- **Formato**: Archivo MS Excel (.xlsx)
+**Base de datos terminológica**
+- **Formato**: archivo MS Excel (.xlsx)
 - **Nomenclatura**: `[Apellidos]_Proyecto-Final-Glosario.xlsx`
 - **Ejemplo**: 
   - Projecto individual: `González_Proyecto-Final-Glosario.xlsx`
   - Projecto grupal: `González-ReyesMartinéz_Proyecto-Final-Glosario.xlsx`
 
-**Estructura Requerida**
+**Estructura requerida**
 - **8 columnas** según el modelo proporcionado
 - **Mínimo 5 entradas** (filas de términos)
 - **Máximo 10 entradas** para cada idioma para mantener enfoque y calidad
@@ -97,7 +90,7 @@ Añade una pestaña al base de datos con la siguiente información:
 - **Discusión sobre correspondencia** para los términos con más matices
 - **Contribuciones de tiempo** de cada persona
 
-**Recordatorio: Cada vez que entregues, debes incluir todos los componentes del proyecto completados hasta ese momento en la misma carpeta comprimida (.zip)**
+**Recordatorio: cada vez que entregues, debes incluir todos los componentes del proyecto completados hasta ese momento en la misma carpeta comprimida (.zip)**
 
 ---
 

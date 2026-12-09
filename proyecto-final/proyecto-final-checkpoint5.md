@@ -100,7 +100,7 @@ La evaluación considerará la **calidad del texto en su conjunto** en las área
   - Proyecto individual: `González_Proyecto-Final-Traducción-Observaciones.docx`
   - Proyecto grupal: `González_ReyesMartinéz_Proyecto-Final-Traducción-Observaciones.docx`
 
-**Nota sobre la entrega:** No es necesario crear una carpeta comprimida para este checkpoint. Una vez que completes tu traducción y observaciones, procede directamente a las [Instrucciones de Entrega Final](proyecto-final-entrega.md) para aprender cómo empaquetar todos los componentes de tu proyecto.
+**Nota sobre la entrega:** no es necesario crear una carpeta comprimida para este checkpoint. Una vez que completes tu traducción y observaciones, procede directamente a las [Instrucciones de Entrega Final](proyecto-final-entrega.md) para aprender cómo empaquetar todos los componentes de tu proyecto.
 
 ---
 

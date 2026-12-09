@@ -73,14 +73,14 @@ Busca los **mejores documentos posibles** que puedan servir de referencia para:
 - **Nomenclatura**: `[ApellidosDelAutor]_[Título corto para el documento]_[Año de publicación]`
 - **Ejemplo**: `Smith_AImedicalApplications_2025.pdf`
 
-**Organización de archivos**
+**Organización de archivos**  
 - Incluye 4-6 documentos en total
 - Nombra cada archivo claramente
 - Asegúrate de que todos los archivos sean legibles
 - Pon los archivos en carpetas para cada idioma de tu proyecto
 
-**Información administrativa**
-Añade un documento a tu zip con la siguiente información:
+**Información administrativa**  
+Añade un documento a tu zip con la siguiente información:  
 - **Nombres** de las personas que desarrollaron el corpus
 - **Desafíos** que enfrentaron durante el desarrollo
 - **Contribuciones de tiempo** de cada persona
