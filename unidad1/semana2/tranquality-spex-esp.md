@@ -110,7 +110,7 @@ La siguiente lista de parámetros está adaptada de *ASTM F2575: Guía Estándar
 
 *Esta página es una recreación de las especificaciones encontradas aquí: [https://www.tranquality.info/specs/](https://www.tranquality.info/specs/)*
 
-*Traducido por Alaina Brandt y Adela Campos Espinosa de los Monteros con revisiones basadas en conversaciones con estudiantes en esta clase.*
+*Traducido por Alaina Brandt y Adela Campos Espinosa de los Monteros con revisiones basadas en conversaciones con estudiantes en una rendición de esta clase.*
 
 ---
 

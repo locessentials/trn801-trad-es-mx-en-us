@@ -10,7 +10,7 @@ nav_order: 4
 
 ## Introducción
 
-Una de las principales preocupaciones relacionadas con el uso de chatbots basados en LLM es el fomento de plagio, disminución de interés por aprender e incremento de la carga docente al vigilar el uso que las y los estudiantes le están dando a ChatGPT; mientras que una implementación responsable de estos chatbots debería acelerar el desarrollo de proyectos, acelerar el proceso de solución de dudas y ayudar en la generación de código.
+Una de las principales preocupaciones relacionadas con el uso de chatbots basados en LLM es el fomento de plagio, disminución de interés por aprender e incremento de la carga docente al vigilar el uso que los estudiantes le están dando a ChatGPT; mientras que una implementación responsable de estos chatbots debería acelerar el desarrollo de proyectos, acelerar el proceso de solución de dudas y ayudar en la generación de código.
 
 En base a lo anterior, se establece una serie de requerimientos con los que debe cumplir EVA-Tutor:
 
