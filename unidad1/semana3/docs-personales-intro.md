@@ -14,7 +14,7 @@ Los documentos personales (actas de nacimiento, expedientes académicos, estados
 
 ### Descarga y examina el ejemplo
 
-**Descarga**: Descarga el archivo ejemplo-acta-nacimiento.zip de nuestra carpeta de [referencias](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/tree/main/unidad1/semana3/referencias)
+**Descarga**: Descarga el archivo ejemplo-acta-nacimiento.zip de nuestra carpeta de [referencias](https://github.com/locessentials/trn801-trad-es-mx-en-us/tree/main/unidad1/semana3/referencias)
 
 Una vez descargado el archivo, extrae el contenido y examina cuidadosamente ambos documentos: el original en español y la traducción al inglés.
 
@@ -49,13 +49,13 @@ Entender el propósito comunicativo y la audiencia específica es fundamental pa
 
 Roberto Mayoral Asensio, en su trabajo sobre problemas comunes y soluciones frecuentes en traducción oficial, explica que este tipo de traducción se caracteriza por la necesidad de permitir comparaciones lado a lado entre el original y la traducción. En documentos oficiales, la fidelidad no es solo una cuestión de significado, sino también de forma, ya que los receptores (jueces, administradores, evaluadores) necesitan poder verificar la correspondencia entre ambos textos. Mayoral destaca que esto presenta desafíos únicos como el manejo de cognados, préstamos lingüísticos, omisiones estratégicas, y la adaptación funcional de conceptos que no tienen equivalentes directos entre sistemas culturales.
 
-Descargar y leer el capítulo: [Mayoral_DocT9n-ProblemsAndSolutions_2003.pdf](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad1/semana3/referencias/Mayoral_DocT9n-ProblemsAndSolutions_2003.pdf)
+Descargar y leer el capítulo: [Mayoral_DocT9n-ProblemsAndSolutions_2003.pdf](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad1/semana3/referencias/Mayoral_DocT9n-ProblemsAndSolutions_2003.pdf)
 
 ### Evaluadores educativos como audiencia especializada
 
 George Fletcher, en su análisis sobre documentos educativos, señala que cuando traducimos expedientes académicos, nuestra audiencia principal son evaluadores educativos especializados en universidades que realizan el trabajo de encontrar las equivalencias más cercanas entre el trabajo académico realizado por una persona y cómo eso corresponde al sistema educativo estadounidense. Fletcher enfatiza que los traductores NO deben generalizar calificaciones, títulos o cualquier elemento similar a menos que se les haya solicitado específicamente hacer una traducción + evaluación, ya que esto puede complicar el trabajo del evaluador profesional y potentially crear problemas legales o de acreditación.
 
-Descargar y leer el capítulo: [Fletcher_EduDocs-T9nOrEval_2000.pdf](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad1/semana3/referencias/Fletcher_EduDocs-T9nOrEval_2000.pdf)
+Descargar y leer el capítulo: [Fletcher_EduDocs-T9nOrEval_2000.pdf](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad1/semana3/referencias/Fletcher_EduDocs-T9nOrEval_2000.pdf)
 
 ## Traducción de títulos académicos y nombres de cursos
 
@@ -105,7 +105,7 @@ Antes de la próxima actividad, considera:
 ---
 
 ## 📥 Descarga este Contenido
-Encuentra este archivo [en nuestro repositorio](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad1/semana3/docs-personales-intro.md) y descárgalo.
+Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad1/semana3/docs-personales-intro.md) y descárgalo.
 
 ### 🤖 Prompts de Estudio con IAG
 Copia el contenido descargado y prueba estos prompts:

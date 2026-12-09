@@ -14,7 +14,7 @@ La traducción científica cobra especial relevancia cuando abordamos el cambio 
 
 El cambio climático no reconoce fronteras nacionales, y las soluciones requieren cooperación internacional basada en evidencia científica comunicada de manera clara y precisa.
 
-**Recurso principal:** Revisa [el capítulo de Haywood](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad2/semana4/referencias/Haywood_ES-EN-ScientificAndTechnicalTranslationwCallouts.pdf) de la unidad 2 sobre traducción técnica de nuestra unidad anterior, que incluye principios aplicables a la traducción científica.
+**Recurso principal:** Revisa [el capítulo de Haywood](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad2/semana4/referencias/Haywood_ES-EN-ScientificAndTechnicalTranslationwCallouts.pdf) de la unidad 2 sobre traducción técnica de nuestra unidad anterior, que incluye principios aplicables a la traducción científica.
 
 ## Características Distintivas de la Traducción Científica
 
@@ -129,7 +129,7 @@ Esta complejidad ilustra cómo la traducción científica debe navegar entre pre
 ---
 
 ## 📥 Descarga este Contenido
-Encuentra este archivo [en nuestro repositorio](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad3/semana7/traduccion-cientifica.md) y descárgalo.
+Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad3/semana7/traduccion-cientifica.md) y descárgalo.
 
 ### 🤖 Prompts de Estudio con IAG
 Copia el contenido descargado y prueba estos prompts:

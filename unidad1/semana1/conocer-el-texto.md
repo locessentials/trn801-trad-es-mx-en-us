@@ -95,7 +95,7 @@ Kail, Patricia. 1998. "How to Do a Close Reading". (Cómo hacer una lectura de c
 
 ## 📥 Descarga este Contenido
 
-Encuentra este archivo [en nuestro repositorio](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad1/semana1/conocer-el-texto.md) y descárgalo.
+Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad1/semana1/conocer-el-texto.md) y descárgalo.
 
 ### 🤖 Prompts de Estudio con IAG
 Copia el contenido descargado y prueba estos prompts:

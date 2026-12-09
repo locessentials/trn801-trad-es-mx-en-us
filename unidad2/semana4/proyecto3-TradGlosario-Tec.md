@@ -21,7 +21,7 @@ Trabajando en el grupo asignado, traducirán un texto técnico sobre arquitectur
 ### Recursos de apoyo
 - **Guía teórica:** [Traducción Técnica e IAG](./traduccion-tecnica.md)
 - **Marco de evaluación:** [Marco MQM: Tipología de Errores en Traducciones](./marco-mqm.md)
-- **Referencia académica:** Levchuk (2024) - Texto fuente completo disponible en carpeta de [referencias](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/tree/main/unidad2/semana4/referencias)
+- **Referencia académica:** Levchuk (2024) - Texto fuente completo disponible en carpeta de [referencias](https://github.com/locessentials/trn801-trad-es-mx-en-us/tree/main/unidad2/semana4/referencias)
 
 ### Organización grupal
 - **Grupos asignados en clase:** No pueden cambiar de grupo sin autorización
@@ -30,7 +30,7 @@ Trabajando en el grupo asignado, traducirán un texto técnico sobre arquitectur
 
 ## Proceso del proyecto
 
-**Descarga el archivo en formato Markdown** [EVA-Tutor-prompts-sistema.md](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad2/semana4/EVA-Tutor-prompts-sistema.md) para trabajar con una copia local
+**Descarga el archivo en formato Markdown** [EVA-Tutor-prompts-sistema.md](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad2/semana4/EVA-Tutor-prompts-sistema.md) para trabajar con una copia local
 
 #### Fase 1: Investigación terminológica colaborativa 
 1. **Análisis del texto fuente:** Identifica las especificaciones y los conceptos especializados en IAG
@@ -109,7 +109,7 @@ Considerando tus puntuaciones de Correspondencia General y Legibilidad, puedes d
 ---
 
 ## 📥 Descarga este Contenido
-Encuentra este archivo [en nuestro repositorio](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad2/semana4/proyecto3-TradGlosario-Tec.md) y descárgalo.
+Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad2/semana4/proyecto3-TradGlosario-Tec.md) y descárgalo.
 
 ### 🤖 Prompts de Estudio con IAG
 Copia el contenido descargado y prueba estos prompts:

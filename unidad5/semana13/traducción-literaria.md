@@ -115,7 +115,7 @@ Dentro de la tradición de traducción literaria, existe un debate fundamental: 
 
 Estas justificaciones revelan preguntas fundamentales sobre los derechos morales de quien traduce sobre su traducción: ¿Es una traducción una "lectura imperfecta" (Sisson 43) de un texto original, o es "una obra por derecho propio" (Armitage 12)?
 
-Para una discusión más profunda sobre la posición única de quien traduce entre emisor y receptores de comunicación, consulta el texto sobre el que hablamos en nuestras actividades introductorias en semana 1: ["The Hidden Life of Translators"](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad1/semana1/referencias/Fraser-TitchenBeeth_HiddenLifeOfTranslators_2001.pdf) de Bill Fraser y Helen Titchen Beeth. En semana 1, nos preguntamos: ¿De dónde viene y qué ideología transmite la idea de que las y los traductores son canales transparentes de las y los autores que traducen?
+Para una discusión más profunda sobre la posición única de quien traduce entre emisor y receptores de comunicación, consulta el texto sobre el que hablamos en nuestras actividades introductorias en semana 1: ["The Hidden Life of Translators"](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad1/semana1/referencias/Fraser-TitchenBeeth_HiddenLifeOfTranslators_2001.pdf) de Bill Fraser y Helen Titchen Beeth. En semana 1, nos preguntamos: ¿De dónde viene y qué ideología transmite la idea de que las y los traductores son canales transparentes de las y los autores que traducen?
 
 ---
 
@@ -142,7 +142,7 @@ La traducción literaria requiere no solo competencia lingüística sino tambié
 ---
 
 ## 📥 Descarga este Contenido
-Encuentra este archivo [en nuestro repositorio](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad5/semana13/traducción-literaria.md) y descárgalo.
+Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad5/semana13/traducción-literaria.md) y descárgalo.
 
 ### 🤖 Prompts de Estudio con IAG
 Copia el contenido descargado y prueba estos prompts:

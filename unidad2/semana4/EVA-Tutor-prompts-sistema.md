@@ -51,4 +51,4 @@ Un ejemplo de un prompt del sistema elaborado se presenta en la Figura 1 donde s
 
 ---
 
-**Fuente:** Levchuk, O. (2024). *[Diseño y evaluación de un tutor inteligente basado en Inteligencia Artificial Generativa para la adquisición de habilidades de programación](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad2/semana4/referencias/Levchuk_Tesis-TutorIAGparaProgramación_2024.pdf)*. Tesis de Maestría, CICESE.
+**Fuente:** Levchuk, O. (2024). *[Diseño y evaluación de un tutor inteligente basado en Inteligencia Artificial Generativa para la adquisición de habilidades de programación](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad2/semana4/referencias/Levchuk_Tesis-TutorIAGparaProgramación_2024.pdf)*. Tesis de Maestría, CICESE.

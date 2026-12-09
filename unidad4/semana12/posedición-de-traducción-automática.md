@@ -32,7 +32,7 @@ De manera individual o en grupo, selecciona una de las lecturas que presentan pe
 
 ### Opción 1: ATA Position Paper
 
-**Enlace:** [ATA_OnMachineTranslation.pdf](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad4/semana12/referencias/ATA_OnMachineTranslation.pdf)
+**Enlace:** [ATA_OnMachineTranslation.pdf](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad4/semana12/referencias/ATA_OnMachineTranslation.pdf)
 
 **Preguntas de Discusión:**
 - ¿Qué argumentos se presentan sobre la traducción automática en el documento de posición de la ATA y por qué?
@@ -41,14 +41,14 @@ De manera individual o en grupo, selecciona una de las lecturas que presentan pe
 
 ### Opción 2: Teaching Post-editing
 
-**Enlace:** [O-Brien_TeachingPostEditing.pdf](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad4/semana12/referencias/O-Brien_TeachingPostEditing.pdf)
+**Enlace:** [O-Brien_TeachingPostEditing.pdf](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad4/semana12/referencias/O-Brien_TeachingPostEditing.pdf)
 
 **Pregunta de Discusión:**
 - ¿En qué difiere la capacitación en PEMT de la capacitación en traducción tradicional?
 
 ### Opción 3: ISO 18587
 
-**Enlace:** [ISO-18587-Demystified.pdf](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad4/semana12/referencias/ISO-18587-Demystified.pdf)
+**Enlace:** [ISO-18587-Demystified.pdf](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad4/semana12/referencias/ISO-18587-Demystified.pdf)
 
 **Preguntas de Discusión:**
 - ¿Qué parámetros y requisitos establece ISO para la posedición de traducción automática?
@@ -56,7 +56,7 @@ De manera individual o en grupo, selecciona una de las lecturas que presentan pe
 
 ### Opción 4: Diversification into MT
 
-**Enlace:** [Brandt_DiversificationIntoMachineTranslation.pdf](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad4/semana12/referencias/Brandt_DiversificationIntoMachineTranslation.pdf)
+**Enlace:** [Brandt_DiversificationIntoMachineTranslation.pdf](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad4/semana12/referencias/Brandt_DiversificationIntoMachineTranslation.pdf)
 
 **Preguntas de Discusión:**
 - Según el artículo, ¿qué tipos de trabajo relacionados con la traducción automática pueden realizar las traductoras y los traductores?
@@ -64,7 +64,7 @@ De manera individual o en grupo, selecciona una de las lecturas que presentan pe
 
 ### Opción 5: TAUS Guidelines
 
-**Enlace:** [TAUS_PostEditingGuidelines.pdf](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad4/semana12/referencias/TAUS_PostEditingGuidelines.pdf)
+**Enlace:** [TAUS_PostEditingGuidelines.pdf](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad4/semana12/referencias/TAUS_PostEditingGuidelines.pdf)
 
 **Preguntas de Discusión:**
 - ¿Qué elementos textuales se deben revisar durante la PEMT?
@@ -159,7 +159,7 @@ Reflexiona sobre las siguientes preguntas después de completar las actividades 
 ---
 
 ## 📥 Descarga este Contenido
-Encuentra este archivo [en nuestro repositorio](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad4/semana12/posedicion-traduccion-automatica.md) y descárgalo.
+Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad4/semana12/posedicion-traduccion-automatica.md) y descárgalo.
 
 ### 🤖 Prompts de Estudio con IAG
 Copia el contenido descargado y prueba estos prompts:

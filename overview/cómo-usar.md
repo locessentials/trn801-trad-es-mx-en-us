@@ -32,7 +32,7 @@ Como se ha indicado anteriormente, todo el contenido del curso está escrito en 
 
 Para descargar cualquier lección como archivo markdown para usar con herramientas de IAG:
 
-1. **Visita nuestro repositorio del curso**: [github.com/alainamb/uic_tr18-trad-inversa-es-en](https://github.com/alainamb/uic_tr18-trad-inversa-es-en)
+1. **Visita nuestro repositorio del curso**: [github.com/locessentials/trn801-trad-es-mx-en-us](https://github.com/locessentials/trn801-trad-es-mx-en-us)
 2. **Navega a cualquier archivo de lección** (archivos que terminan en `.md`)
 3. **Haz clic en el nombre del archivo** para abrirlo
 4. **Haz clic en los tres puntos** en la esquina superior derecha
@@ -63,7 +63,7 @@ GitHub no solo te permite descargar materiales, sino también contribuir al desa
 ### Cómo Hacer Fork del Repositorio
 
 1. **Has una cuenta en GitHub:** [https://github.com/](https://github.com/)
-2. **Visita el repositorio del curso**: [github.com/alainamb/uic_tr18-trad-inversa-es-en](https://github.com/alainamb/uic_tr18-trad-inversa-es-en)
+2. **Visita el repositorio del curso**: [github.com/locessentials/trn801-trad-es-mx-en-us](https://github.com/locessentials/trn801-trad-es-mx-en-us)
 3. **Haz clic en el botón "Fork"** en la esquina superior derecha
 4. **Confirma la creación** de tu copia personal
 5. **Personaliza tu fork** según tus necesidades educativas o de aprendizaje

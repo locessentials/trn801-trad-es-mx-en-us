@@ -25,7 +25,7 @@ Traducirás el documento del Instituto Nacional de Migración sobre permisos de 
 ## Proceso de traducción
 
 ### 1. Preparación
-- **Descarga el archivo** [INM-PermisoDeTrabajar.md](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad1/semana1/INM-PermisoDeTrabajar.md) para trabajar con una copia local
+- **Descarga el archivo** [INM-PermisoDeTrabajar.md](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad1/semana1/INM-PermisoDeTrabajar.md) para trabajar con una copia local
 
 ### 2. Investigación
 Antes de comenzar la traducción:
@@ -93,7 +93,7 @@ Después de completar tu traducción, considera estas preguntas para la discusi�
 ---
 
 ## 📥 Descarga este Contenido
-Encuentra este archivo [en nuestro repositorio](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad1/semana1/proyecto1-INM.md) y descárgalo.
+Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad1/semana1/proyecto1-INM.md) y descárgalo.
 
 ### 🤖 Prompts de Estudio con IAG
 Copia el contenido descargado y prueba estos prompts:

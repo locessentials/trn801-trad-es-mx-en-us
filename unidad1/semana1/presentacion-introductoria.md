@@ -51,7 +51,7 @@ La presentación cubre los siguientes temas principales:
 
 ## Instrucciones
 
-1. **Descarga y revisa la presentación** que se encuentra en la carpeta de [referencias](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/tree/main/unidad1/semana1/referencias) para semana 1 de nuestro sitio del curso.
+1. **Descarga y revisa la presentación** que se encuentra en la carpeta de [referencias](https://github.com/locessentials/trn801-trad-es-mx-en-us/tree/main/unidad1/semana1/referencias) para semana 1 de nuestro sitio del curso.
 
 2. **Lee cada sección** de la presentación, tomando notas sobre los conceptos clave.
 
@@ -69,7 +69,7 @@ La presentación cubre los siguientes temas principales:
 
 ## Recursos consultados
 
-Las obras consultadas mencionadas en la presentación están disponibles a través de un enlace o en la carpeta [referencias](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/tree/main/unidad1/semana1/referencias) para referencia adicional:
+Las obras consultadas mencionadas en la presentación están disponibles a través de un enlace o en la carpeta [referencias](https://github.com/locessentials/trn801-trad-es-mx-en-us/tree/main/unidad1/semana1/referencias) para referencia adicional:
 
 - [ISO 17100 Translation Services-Requirements for Translation Services](https://www.iso.org/obp/ui/en/#iso:std:iso:17100:ed-1:v1:en)
 - [Interagency Language Roundtable - Language Skill Level Descriptions](https://govtilr.org/Skills/ILRscale4.htm)
@@ -80,7 +80,7 @@ Las obras consultadas mencionadas en la presentación están disponibles a trav�
 ---
 
 ## 📥 Descarga este Contenido
-Encuentra este archivo [en nuestro repositorio](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad1/semana1/presentacion-introductoria.md) y descárgalo.
+Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad1/semana1/presentacion-introductoria.md) y descárgalo.
 
 ### 🤖 Prompts de Estudio con IAG
 Copia el contenido descargado y prueba estos prompts:

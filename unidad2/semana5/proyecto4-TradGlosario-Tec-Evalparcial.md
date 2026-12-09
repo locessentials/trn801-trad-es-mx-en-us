@@ -21,7 +21,7 @@ Trabajando en el grupo asignado, traducirán un texto técnico sobre ética en e
 ### Recursos de apoyo
 - **Guía teórica:** [Traducción Técnica e IAG](../semana4/traduccion-tecnica.md)
 - **Marco de evaluación:** [Marco MQM para Evaluación de Traducción](../semana4/marco-mqm.md)
-- **Referencia académica:** Aguerre et al. (2022) - documento fuente completo disponible en carpeta de [referencias](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/tree/main/unidad2/semana5/referencias)
+- **Referencia académica:** Aguerre et al. (2022) - documento fuente completo disponible en carpeta de [referencias](https://github.com/locessentials/trn801-trad-es-mx-en-us/tree/main/unidad2/semana5/referencias)
 
 ### Organización grupal
 - **Grupos asignados en clase:** No pueden cambiar de grupo sin autorización
@@ -30,7 +30,7 @@ Trabajando en el grupo asignado, traducirán un texto técnico sobre ética en e
 
 ## Proceso del proyecto
 
-**Descarga el archivo** [GuIA.ai-ética.md](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad2/semana5/GuIA.ai-ética.md) para trabajar con una copia local
+**Descarga el archivo** [GuIA.ai-ética.md](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad2/semana5/GuIA.ai-ética.md) para trabajar con una copia local
 
 #### Fase 1: Investigación terminológica colaborativa 
 1. **Análisis del texto fuente:** Identifica las especificaciones y los conceptos especializados en ética de IA
@@ -147,7 +147,7 @@ Después de evaluar los errores individuales en la traducción, tu texto recibir
 ---
 
 ## 📥 Descarga este Contenido
-Encuentra este archivo [en nuestro repositorio](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad2/semana5/proyecto4-TradGlosario-Tec-Evalparcial.md) y descárgalo.
+Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad2/semana5/proyecto4-TradGlosario-Tec-Evalparcial.md) y descárgalo.
 
 ### 🤖 Prompts de Estudio con IAG
 Copia el contenido descargado y prueba estos prompts:

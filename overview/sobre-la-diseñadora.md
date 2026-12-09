@@ -19,7 +19,7 @@ Puedes conectar conmigo en LinkedIn: [https://www.linkedin.com/in/alainambrandt/
 
 ## Agradecimientos
 
-El curso TR18: Traducción Inversa A > B (Español > Inglés) fue comisionado originalmente para ser impartido en el programa de licenciatura en Traducción, Localización e Interpretación de la [Universidad Intercontinental](https://www.uic.mx/licenciaturas/traduccion-localizacion-e-interpretacion/) en Ciudad de México por primera vez en la primavera de 2025. 
+El curso Trn801: Traducción Inversa A > B (Español > Inglés) fue comisionado originalmente para ser impartido en el programa de licenciatura en Traducción, Localización e Interpretación de la [Universidad Intercontinental](https://www.uic.mx/licenciaturas/traduccion-localizacion-e-interpretacion/) en Ciudad de México por primera vez en la primavera de 2025. 
 
 El esquema se estableció basándose en versiones anteriores del curso en combinación con recomendaciones del Dr. George Henson sobre los temas, el número de textos a traducir y referencias para el curso. Dado su posición como traductor de varios autores mexicanos como Elena Poniatowska, Sergio Pitol y Alberto Chimal, el Dr. Henson también contribuyó una entrevista grabada para nuestra unidad sobre la traducción literaria.
 

@@ -1,4 +1,4 @@
-# TR18: Traducción Inversa A > B (Español > Inglés)
+# Trn801: Traducción Inversa A > B (Español > Inglés)
 
 ## Motivación
 
@@ -55,7 +55,7 @@ Este proyecto refleja la creencia de que las barreras educativas deben ser minim
 
 ### Navegación
 
-- **Sitio Web del Curso**: [https://alainamb.github.io/uic_tr18-trad-inversa-es-en/](https://alainamb.github.io/uic_tr18-trad-inversa-es-en/)
+- **Sitio Web del Curso**: [http://trn801.locessentials.com/](http://trn801.locessentials.com/)
 - **Archivos Markdown Crudos**: Todos los archivos de contenido están disponibles en su formato Markdown crudo para copiado fácil
 - **Instrucciones de Descarga**: Cada página incluye enlaces a los archivos del repositorio de GitHub para descarga fácil
 - **Integración con IAG**: Copia cualquier contenido de archivo .md directamente en ChatGPT, Claude, o tu sistema de IAG preferido

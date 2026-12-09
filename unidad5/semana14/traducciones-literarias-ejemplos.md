@@ -49,7 +49,7 @@ Pueden compartir sus recomendaciones en el idioma que prefieran: español, ingl�
 
 | Edición en español | Edición en inglés |
 |:------------------:|:-----------------:|
-| ![El mono gramático de Octavio Paz](https://raw.githubusercontent.com/alainamb/uic_tr18-trad-inversa-es-en/main/unidad5/semana14/imagenes/El-Mono-Gramatico-OctavioPaz.jpg) | ![The Monkey Grammarian de Octavio Paz](https://raw.githubusercontent.com/alainamb/uic_tr18-trad-inversa-es-en/main/unidad5/semana14/imagenes/TheMonkeyGrammarian-OctavioPaz.jpg) |
+| ![El mono gramático de Octavio Paz](https://raw.githubusercontent.com/locessentials/trn801-trad-es-mx-en-us/main/unidad5/semana14/imagenes/El-Mono-Gramatico-OctavioPaz.jpg) | ![The Monkey Grammarian de Octavio Paz](https://raw.githubusercontent.com/locessentials/trn801-trad-es-mx-en-us/main/unidad5/semana14/imagenes/TheMonkeyGrammarian-OctavioPaz.jpg) |
 
 *Portadas de **El mono gramático** de Octavio Paz y la traducción al inglés del español mexicano de Helen R. Lane, **The Monkey Grammarian**.*
 
@@ -65,7 +65,7 @@ I'm drawn to _El mono gramático_ and Lane's translation because they embody the
 **Attachments:**
 - [El mono gramático de Octavio Paz - Capítulo 9](https://archive.org/details/el-mono-gramatico-octavio-paz/page/33/mode/2up)
 - [The Monkey Grammarian by Octavio Paz, Translated by Helen R. Lane - Chapter 9](https://sphinxlibrary.com/Calibre/Octavio%20Paz/The%20Monkey%20Grammarian%20(7392)/The%20Monkey%20Grammarian%20-%20Octavio%20Paz.pdf)
-- [Brandt_DeconstructionistMonkeyGrammarian_2012.pdf](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad5/semana14/referencias/Brandt_DeconstructionistMonkeyGrammarian_2012.pdf)
+- [Brandt_DeconstructionistMonkeyGrammarian_2012.pdf](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad5/semana14/referencias/Brandt_DeconstructionistMonkeyGrammarian_2012.pdf)
 
 El último adjunto es un ensayo que escribí sobre _El mono gramático_, la teoría deconstruccionista, y la traducción como lectura y escritura.
 

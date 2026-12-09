@@ -20,7 +20,7 @@ Este proyecto simula flujos de trabajo profesionales de traducción donde trabaj
 
 Trabajarán traduciendo un texto adaptado del artículo académico "Manglares frente al cambio climático: ¿tropicalización global del Golfo de México?". 
 
-- **Texto completo del artículo:** [ManglaresFrenteElCambioClimático.pdf](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad3/semana7/referencias/ManglaresFrenteElCambioClimático.pdf)
+- **Texto completo del artículo:** [ManglaresFrenteElCambioClimático.pdf](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad3/semana7/referencias/ManglaresFrenteElCambioClimático.pdf)
 - **Texto para traducir:** [manglares-frente-al-cambio-climatico.md](../semana7/manglares-frente-al-cambio-climatico.md)
 
 ## Flujo de trabajo en Lilt
@@ -77,7 +77,7 @@ Este archivo debe ser accesible para todo el equipo durante el proyecto.
    
    b. Hacer clic en `+ New Entry`
    
-   ![Agregar entrada en fuente de datos](https://raw.githubusercontent.com/alainamb/uic_tr18-trad-inversa-es-en/main/unidad3/semana8/imagenes/Lilt_AddDataSourceEntry.png)
+   ![Agregar entrada en fuente de datos](https://raw.githubusercontent.com/locessentials/trn801-trad-es-mx-en-us/main/unidad3/semana8/imagenes/Lilt_AddDataSourceEntry.png)
    
    c. Llenar el cuadro de diálogo con:
       - **Type of entry:** Termbase
@@ -85,7 +85,7 @@ Este archivo debe ser accesible para todo el equipo durante el proyecto.
       - **Target text [en]:** término meta
       - **Approval status:** Reviewed
    
-   ![Agregar nueva entrada](https://raw.githubusercontent.com/alainamb/uic_tr18-trad-inversa-es-en/main/unidad3/semana8/imagenes/Lilt_AddNewEntry.png)
+   ![Agregar nueva entrada](https://raw.githubusercontent.com/locessentials/trn801-trad-es-mx-en-us/main/unidad3/semana8/imagenes/Lilt_AddNewEntry.png)
 
 **Requisito mínimo:** Al menos 5 términos en el glosario.
 
@@ -235,7 +235,7 @@ Respondan a las siguientes preguntas:
 ---
 
 ## 📥 Descarga este Contenido
-Encuentra este archivo [en nuestro repositorio](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad3/semana8/proyecto6-TradClima-ColabFlujo-Entrega.md) y descárgalo.
+Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad3/semana8/proyecto6-TradClima-ColabFlujo-Entrega.md) y descárgalo.
 
 ### 🤖 Prompts de Estudio con IAG
 Copia el contenido descargado y prueba estos prompts:

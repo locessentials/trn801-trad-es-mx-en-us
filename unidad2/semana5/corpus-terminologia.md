@@ -132,7 +132,7 @@ Compara la frecuencia del término en:
    - Verifica contextos de uso
    - Compara frecuencias entre lenguas
 
-**Guía de trabajo**: Consulta [Automatic Terminology Extraction with Sketch Engine](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad2/semana5/referencias/AutoTermExtractionWithSketchEngine.pdf) para instrucciones detalladas.
+**Guía de trabajo**: Consulta [Automatic Terminology Extraction with Sketch Engine](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad2/semana5/referencias/AutoTermExtractionWithSketchEngine.pdf) para instrucciones detalladas.
 
 ## Aplicación Práctica para Estudiantes
 
@@ -185,7 +185,7 @@ Compara la frecuencia del término en:
 
 ## 📥 Descarga este Contenido
 
-Encuentra este archivo [en nuestro repositorio](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad2/semana5/corpus-terminologia.md) y descárgalo.
+Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad2/semana5/corpus-terminologia.md) y descárgalo.
 
 ### 🤖 Prompts de Estudio con IAG
 Copia el contenido descargado y prueba estos prompts:

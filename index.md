@@ -4,14 +4,16 @@ title: Inicio
 nav_order: 1
 ---
 
-# TR18: Traducción de español al inglés (MX>US)
+# Trn801: Traducción de español al inglés (MX>US)
 
-Les damos la bienvenida a TR18: Traducción Inversa A>B (Español-MX>Inglés-US), un curso diseñado para desarrollar las competencias necesarias para navegar las diferencias lingüísticas y culturales entre el español y el inglés. Trabajarás con textos de diversos campos, siguiendo flujos de trabajo profesionales y utilizando tecnologías actuales de traducción.
+<img src="https://raw.githubusercontent.com/locessentials/eng401-business-english-us/main/images/UIC_ClassCover.png" alt="Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background">
 
-## 📱 Comunicación del Curso
-**Profesora**: Alaina Brandt
+Les damos la bienvenida a Trn801: Traducción Inversa A>B (Español-MX>Inglés-US), un curso diseñado para desarrollar las competencias necesarias para navegar las diferencias lingüísticas y culturales entre el español y el inglés. Trabajarás con textos de diversos campos, siguiendo flujos de trabajo profesionales y utilizando tecnologías actuales de traducción.
 
-**LinkedIn**: [linkedin.com/in/alainambrandt/](https://www.linkedin.com/in/alainambrandt/)<br>
+## 📱 Diseño del Curso
+**Professor Alaina Brandt** of [LocEssentials](https://locessentials.com)  
+**Email**: [alaina@locessentials.com](mailto:alaina@locessentials.com)  
+**LinkedIn**: [linkedin.com/in/alainambrandt/](https://www.linkedin.com/in/alainambrandt/)  
 
 ## 🎯 Objetivos del Aprendizaje
 Al finalizar esta asignatura, podrás:
@@ -76,5 +78,5 @@ Todo el contenido del curso está escrito en [**formato Markdown**](https://docs
 
 ---
 
-### 🚀 ¿Listas y listos para aprender más sobre el curso?
+### 🚀 ¿Todo listo para aprender más sobre el curso?
 Revisa la [Descripción General del Curso](overview/overview.md) incluyendo políticas y detalles del proyecto final, o comienza directamente con la [Unidad 1: Traducción Inversa y Textos Generales](unidad1/unidad1-intro.md).

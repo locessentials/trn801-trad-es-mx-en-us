@@ -134,7 +134,7 @@ Este es el momento para plantear cualquier pregunta sobre:
 
 ### Para verificación y consulta
 - Fuentes primarias científicas en ambos idiomas
-- Artículo completo de referencia: [ManglaresFrenteElCambioClimático.pdf](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad3/semana7/referencias/ManglaresFrenteElCambioClimático.pdf)
+- Artículo completo de referencia: [ManglaresFrenteElCambioClimático.pdf](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad3/semana7/referencias/ManglaresFrenteElCambioClimático.pdf)
 - Recursos de [esta unidad](../semana7/traduccion-cientifica.md) sobre traducción técnica y científica
 
 ## Preparación para la entrega final
@@ -152,7 +152,7 @@ Recuerden que cada rol en el flujo de trabajo tiene responsabilidades específic
 ---
 
 ## 📥 Descarga este Contenido
-Encuentra este archivo [en nuestro repositorio](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad3/semana8/traducción-cambio-climático.md) y descárgalo.
+Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad3/semana8/traducción-cambio-climático.md) y descárgalo.
 
 ### 🤖 Prompts de Estudio con IAG
 Copia el contenido descargado y prueba estos prompts:

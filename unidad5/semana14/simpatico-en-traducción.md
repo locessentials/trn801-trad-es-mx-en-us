@@ -24,7 +24,7 @@ Esta idea plantea preguntas críticas: ¿Debe quien traduce literatura queer ide
 
 ## Lectura Principal
 - Lawrence Venuti, 2008, "Simpatico" en *The Translator's Invisibility: A History of Translation*
-  - [Capítulo específico](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad5/semana14/referencias/Venuti_Simpatico_2008.pdf)
+  - [Capítulo específico](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad5/semana14/referencias/Venuti_Simpatico_2008.pdf)
   - [Texto completo](https://www.parhamti.com/wp-content/uploads/2023/06/The-Translators-Invisibility-–-A-History-of-Translation-2nd-ed.pdf)
 
 ---
@@ -150,7 +150,7 @@ Lo más importante es desarrollar una práctica reflexiva que reconozca:
 ---
 
 ## 📥 Descarga este Contenido
-Encuentra este archivo [en nuestro repositorio](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad5/semana14/simpático-en-traducción.md) y descárgalo.
+Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad5/semana14/simpático-en-traducción.md) y descárgalo.
 
 ### 🤖 Prompts de Estudio con IAG
 Copia el contenido descargado y prueba estos prompts:

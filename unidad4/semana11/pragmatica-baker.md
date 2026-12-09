@@ -14,7 +14,7 @@ Cuando traduces del español mexicano al inglés estadounidense, especialmente e
 
 ## Lectura Requerida
 
-Lee el capítulo "Pragmatic Equivalence" de Mona Baker del libro *In Other Words* (2011). Puedes encontrar el capítulo aquí: [Baker_PragmaticEquivalence_AB-highlights_2011-compressed.pdf](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad4/semana11/referencias/Baker_PragmaticEquivalence_AB-highlights_2011-compressed.pdf)
+Lee el capítulo "Pragmatic Equivalence" de Mona Baker del libro *In Other Words* (2011). Puedes encontrar el capítulo aquí: [Baker_PragmaticEquivalence_AB-highlights_2011-compressed.pdf](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad4/semana11/referencias/Baker_PragmaticEquivalence_AB-highlights_2011-compressed.pdf)
 
 Mientras lees, considera cómo los conceptos que Baker presenta—cohesión, coherencia, el principio cooperativo, las implicaturas—se manifiestan de manera diferente en el español mexicano y el inglés estadounidense, particularmente en los textos oficiales y periodísticos que estás traduciendo esta semana.
 
@@ -47,7 +47,7 @@ Puedes descargar una versión en Word de este cuestionario desde Teams para trab
 ---
 
 ## 📥 Descarga este Contenido
-Encuentra este archivo [en nuestro repositorio](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad4/semana11/pragmatica-baker.md) y descárgalo.
+Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad4/semana11/pragmatica-baker.md) y descárgalo.
 
 ### 🤖 Prompts de Estudio con IAG
 Copia el contenido descargado y prueba estos prompts:

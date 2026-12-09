@@ -12,7 +12,7 @@ nav_order: 2
 
 Las diferencias gramaticales entre español e inglés presentan desafíos específicos en la traducción técnica. A diferencia de otros géneros textuales, los textos técnicos requieren precisión y claridad absoluta, lo que amplifica el impacto de las decisiones gramaticales en la transmisión efectiva de información especializada.
 
-**Recurso principal:** Baker, M. (2011). "[Grammatical Equivalence](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad2/semana5/referencias/Baker_GrammaticalEquivalence-compressed.pdf)" en *In Other Words* (págs. 92-129)
+**Recurso principal:** Baker, M. (2011). "[Grammatical Equivalence](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad2/semana5/referencias/Baker_GrammaticalEquivalence-compressed.pdf)" en *In Other Words* (págs. 92-129)
 
 ## Actividad: Análisis Grupal de Diferencias Gramaticales
 
@@ -106,7 +106,7 @@ Después de las presentaciones, considera:
 
 ## 📥 Descarga este Contenido
 
-Encuentra este archivo [en nuestro repositorio](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad2/semana5/contraste-gramatico-es-en.md) y descárgalo.
+Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad2/semana5/contraste-gramatico-es-en.md) y descárgalo.
 
 ### 🤖 Prompts de Estudio con IAG
 Copia el contenido descargado y prueba estos prompts:

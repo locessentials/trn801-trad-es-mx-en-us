@@ -27,11 +27,11 @@ Un aspecto importante del etiquetado de errores es que las y los evaluadores ide
 ### Documentos del Proyecto
 
 - **Texto fuente**:
-   - Texto completo: [CONANP_LogrosProyectoResiliencia.pdf](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad3/semana9/referencias/CONANP_LogrosProyectoResiliencia.pdf)
-   - Adaptado para esta tarea: [ResilenciaMéxico_ES.pdf](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad3/semana9/referencias/ResilenciaMéxico_ES.pdf)
+   - Texto completo: [CONANP_LogrosProyectoResiliencia.pdf](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad3/semana9/referencias/CONANP_LogrosProyectoResiliencia.pdf)
+   - Adaptado para esta tarea: [ResilenciaMéxico_ES.pdf](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad3/semana9/referencias/ResilenciaMéxico_ES.pdf)
 - **Texto meta**:
-   - Texto completo: [CONANP_ProyectoResilienciaAcheivements.pdf](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad3/semana9/referencias/CONANP_ProyectoResilienciaAcheivements.pdf)
-   - Adaptado para esta tarea: [ResilenciaMéxico_EN.pdf](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad3/semana9/referencias/ResilenciaMéxico_EN.pdf)
+   - Texto completo: [CONANP_ProyectoResilienciaAcheivements.pdf](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad3/semana9/referencias/CONANP_ProyectoResilienciaAcheivements.pdf)
+   - Adaptado para esta tarea: [ResilenciaMéxico_EN.pdf](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad3/semana9/referencias/ResilenciaMéxico_EN.pdf)
 - **Especificaciones del proyecto**: Documento compartido completado en clase (disponible en Teams)
 
 ## Tu Asignación
@@ -236,7 +236,7 @@ Las habilidades que desarrollaste—identificar errores sistemáticamente, categ
 
 ## 📥 Descarga este Contenido
 
-Encuentra este archivo [en nuestro repositorio](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad3/semana9/proyecto7-AnotaciónCONANP.md) y descárgalo.
+Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad3/semana9/proyecto7-AnotaciónCONANP.md) y descárgalo.
 
 ### 🤖 Prompts de Estudio con IAG
 Copia el contenido descargado y prueba estos prompts:

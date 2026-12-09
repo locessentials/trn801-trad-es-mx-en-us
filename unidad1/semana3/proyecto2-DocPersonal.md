@@ -17,7 +17,7 @@ Trabajando en grupo asignado, traducirán un documento personal (expediente acad
 ### Documento fuente para traducir
 **Archivo:** `CertificadoTec1_Redacted.pdf`
 
-**Ubicación:** [Carpeta de referencias](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/tree/main/unidad1/semana3/referencias)
+**Ubicación:** [Carpeta de referencias](https://github.com/locessentials/trn801-trad-es-mx-en-us/tree/main/unidad1/semana3/referencias)
 
 ### Recursos de apoyo
 - **Guía de estilo:** [Documentos Personales - Guía de Estilo](./docs-personales-estilo.md)
@@ -114,7 +114,7 @@ Tu traducción será evaluada según su **efectividad** - es decir, qué tan bie
 ---
 
 ## 📥 Descarga este Contenido
-Encuentra este archivo [en nuestro repositorio](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad1/semana3/proyecto2-DocPersonal.md) y descárgalo.
+Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad1/semana3/proyecto2-DocPersonal.md) y descárgalo.
 
 ### 🤖 Prompts de Estudio con IAG
 Copia el contenido descargado y prueba estos prompts:

@@ -12,7 +12,7 @@ nav_order: 1
 
 La traducción técnica representa uno de los campos más demandados y especializados en la industria de la traducción. A diferencia de otros géneros, los textos técnicos requieren precisión terminológica, consistencia y conocimiento del campo específico. Esta semana nos enfocamos en textos sobre inteligencia artificial generativa (IAG), un área en rápida expansión que presenta desafíos únicos para las y los traductores.
 
-**Recurso principal:** Haywood, Thompson & Hervey (2009): "[Scientific and Technical Translation](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad2/semana4/referencias/Haywood_ES-EN-ScientificAndTechnicalTranslationwCallouts.pdf)" en *Thinking Spanish Translation*
+**Recurso principal:** Haywood, Thompson & Hervey (2009): "[Scientific and Technical Translation](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad2/semana4/referencias/Haywood_ES-EN-ScientificAndTechnicalTranslationwCallouts.pdf)" en *Thinking Spanish Translation*
 
 ## Características Distintivas de la Traducción Técnica
 
@@ -157,7 +157,7 @@ Haywood, Thompson y Hervey destacan la tensión entre:
 ---
 
 ## 📥 Descarga este Contenido
-Encuentra este archivo [en nuestro repositorio](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad2/semana4/traduccion-tecnica.md) y descárgalo.
+Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad2/semana4/traduccion-tecnica.md) y descárgalo.
 
 ### 🤖 Prompts de Estudio con IAG
 Copia el contenido descargado y prueba estos prompts:

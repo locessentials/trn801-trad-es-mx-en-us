@@ -33,7 +33,7 @@ Para esta sesión de entrenamiento tecnológico, trabajarán con un texto breve 
 - **Navegación**: Cómo moverse entre tareas y guardar su trabajo
 - **Controles básicos**: Cómo marcar texto, asignar categorías y agregar comentarios
 
-**Archivo de referencia:** [Valor de los Manglares_ES-MX_2026-1.pdf](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad3/semana9/referencias/Valor%20de%20los%20Manglares_ES-MX_2026-1.pdf)
+**Archivo de referencia:** [Valor de los Manglares_ES-MX_2026-1.pdf](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad3/semana9/referencias/Valor%20de%20los%20Manglares_ES-MX_2026-1.pdf)
 
 **Importante:** Este es un ejercicio de práctica que se completa en clase. No necesitan entregar nada de esta actividad de entrenamiento tecnológico.
 
@@ -87,9 +87,9 @@ Los resúmenes de artículos académicos se adaptaron de los artículos citados 
 
 | **Nombre del Proyecto** | **Descripción** | **Contenido Fuente** | **Contenido Meta** |
 | ----------------------- | --------------- | -------------------- | ------------------ |
-| **Carbono en Manglares** | Estudio sobre dinámica del carbono (almacenes y flujos) en manglares mexicanos, evaluando el papel de estos ecosistemas en el ciclo del carbono | [CarbonoEnManglares-Extended_ES-MX.pdf](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad3/semana9/referencias/CarbonoEnManglares-Extended_ES-MX.pdf) | [CarbonoEnManglares-Extended_EN-US.pdf](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad3/semana9/referencias/CarbonoEnManglares-Extended_EN-US.pdf) |
-| **Manglares: ecosistema centinela** | Investigación sobre manglares como indicadores del cambio climático en el Golfo de México y la tropicalización de la región | [Manglares-EcosistemaCentinela-Extended_ES-MX.pdf](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad3/semana9/referencias/Manglares-EcosistemaCentinela-Extended_ES-MX.pdf) | [Manglares-EcosistemaCentinela-Extended_EN-US.pdf](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad3/semana9/referencias/Manglares-EcosistemaCentinela-Extended_EN-US.pdf) |
-| **Reserva de carbono** | Análisis de cambios en reservas de carbono en manglares del norte de México durante 35 años, evaluando impactos de presiones antrópicas | [ReservaDeCarbono-Extended_ES-MX.pdf](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad3/semana9/referencias/ReservaDeCarbono-Extended_ES-MX.pdf) | [ReservaDeCarbono-Extended_EN-US.pdf](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad3/semana9/referencias/ReservaDeCarbono-Extended_EN-US.pdf) |
+| **Carbono en Manglares** | Estudio sobre dinámica del carbono (almacenes y flujos) en manglares mexicanos, evaluando el papel de estos ecosistemas en el ciclo del carbono | [CarbonoEnManglares-Extended_ES-MX.pdf](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad3/semana9/referencias/CarbonoEnManglares-Extended_ES-MX.pdf) | [CarbonoEnManglares-Extended_EN-US.pdf](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad3/semana9/referencias/CarbonoEnManglares-Extended_EN-US.pdf) |
+| **Manglares: ecosistema centinela** | Investigación sobre manglares como indicadores del cambio climático en el Golfo de México y la tropicalización de la región | [Manglares-EcosistemaCentinela-Extended_ES-MX.pdf](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad3/semana9/referencias/Manglares-EcosistemaCentinela-Extended_ES-MX.pdf) | [Manglares-EcosistemaCentinela-Extended_EN-US.pdf](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad3/semana9/referencias/Manglares-EcosistemaCentinela-Extended_EN-US.pdf) |
+| **Reserva de carbono** | Análisis de cambios en reservas de carbono en manglares del norte de México durante 35 años, evaluando impactos de presiones antrópicas | [ReservaDeCarbono-Extended_ES-MX.pdf](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad3/semana9/referencias/ReservaDeCarbono-Extended_ES-MX.pdf) | [ReservaDeCarbono-Extended_EN-US.pdf](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad3/semana9/referencias/ReservaDeCarbono-Extended_EN-US.pdf) |
 
 **Selección de proyecto:** Durante el entrenamiento lingüístico en clase, pueden elegir cualquiera de estos tres proyectos para practicar. El objetivo es familiarizarse con el proceso de identificar y categorizar errores usando MQM, no completar todos los proyectos.
 
@@ -172,7 +172,7 @@ La experiencia que adquieran durante estos entrenamientos será fundamental para
 
 ## 📥 Descarga este Contenido
 
-Encuentra este archivo [en nuestro repositorio](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad3/semana9/intro-a-label-studio.md) y descárgalo.
+Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad3/semana9/intro-a-label-studio.md) y descárgalo.
 
 ### 🤖 Prompts de Estudio con IAG
 Copia el contenido descargado y prueba estos prompts:

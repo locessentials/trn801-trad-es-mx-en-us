@@ -51,7 +51,7 @@ Mientras trabajas en Lilt, documenta mentalmente:
 ```
 [Tu Nombre Completo]
 Traducción Híbrida con Lilt
-TR18 - 2026-1
+Trn801 - 2026-1
 UIC
 ```
 
@@ -83,7 +83,7 @@ En cada diferencia, considera:
 
 ## Paso 3: Completa el Proyecto en Lilt
 
-![Completar Traducción en Lilt](https://raw.githubusercontent.com/alainamb/uic_tr18-trad-inversa-es-en/main/unidad2/semana6/imagenes/Lilt_CompleteTranslation.png)
+![Completar Traducción en Lilt](https://raw.githubusercontent.com/locessentials/trn801-trad-es-mx-en-us/main/unidad2/semana6/imagenes/Lilt_CompleteTranslation.png)
 
 ### Finalización del Trabajo
 
@@ -114,7 +114,7 @@ Esta experiencia te proporciona perspectiva directa sobre:
 ---
 
 ## 📥 Descarga este Contenido
-Encuentra este archivo [en nuestro repositorio](https://github.com/alainamb/uic_tr18-trad-inversa-es-en/blob/main/unidad2/semana6/proyecto5-TradHíbrida-Tec.md) y descárgalo.
+Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad2/semana6/proyecto5-TradHíbrida-Tec.md) y descárgalo.
 
 ### 🤖 Prompts de Estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
