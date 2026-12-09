@@ -135,10 +135,10 @@ Después de evaluar los errores individuales en la traducción, tu texto recibir
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad4/semana10/proyecto8-TradMexUS-ColabConsistencia.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "¿Cuáles son las convenciones de traducción para discursos presidenciales del español al inglés?"
 - "Analiza este fragmento de discurso político y sugiere cómo mantener el equilibrio entre oralidad y formalidad: [fragmento específico]"

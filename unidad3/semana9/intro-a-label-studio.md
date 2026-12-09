@@ -173,11 +173,11 @@ La experiencia que adquieran durante estos entrenamientos será fundamental para
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad3/semana9/intro-a-label-studio.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Explica las ventajas de evaluar textos completos versus pares de oraciones en evaluación de calidad de traducción"
 - "¿Cómo puedo determinar si un error debería categorizarse como 'Precisión' o 'Estilo' en el marco MQM?"

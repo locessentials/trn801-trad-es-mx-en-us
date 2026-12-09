@@ -114,10 +114,10 @@ La siguiente lista de parámetros está adaptada de *ASTM F2575: Guía Estándar
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad1/semana2/tranquality-spex-esp.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Explica cómo aplicar los parámetros de Tranquality [1-5] al análisis de [texto específico que estés traduciendo]"
 - "¿Cómo se diferencia el parámetro 7 (audiencia meta) del parámetro 3 (audiencia fuente) en proyectos de localización?"

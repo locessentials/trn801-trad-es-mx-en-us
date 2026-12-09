@@ -46,10 +46,10 @@ Puedes descargar una versión en Word de este cuestionario desde Teams para trab
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad4/semana11/pragmatica-baker.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Explica la diferencia entre cohesión y coherencia con ejemplos de traducción español-inglés"
 - "¿Cómo se manifiesta el principio cooperativo de manera diferente en textos oficiales mexicanos versus estadounidenses?"

@@ -186,10 +186,10 @@ La carpeta final debe incluir **todos** los siguientes elementos:
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/proyecto-final/proyecto-final-evaluacion.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a crear una estrategia de revisión basada en los criterios MQM para mi traducción"
 - "¿Cómo puedo asegurarme de que mi justificación demuestre conciencia crítica?"

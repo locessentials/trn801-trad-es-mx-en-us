@@ -220,10 +220,10 @@ Una vez que hayas escrito tu código:
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad5/semana15/spa-to-eng-código-de-X.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a desarrollar principios éticos específicos para traducción del español al inglés como lengua no nativa"
 - "¿Cómo puedo articular un principio ético de manera que sea específico pero no rígido?"

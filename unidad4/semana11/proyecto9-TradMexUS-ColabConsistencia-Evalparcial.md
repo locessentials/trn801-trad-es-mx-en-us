@@ -158,10 +158,10 @@ Después de evaluar los errores individuales en la traducción, sus textos recib
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad4/semana11/proyecto9-TradMexUS-ColabConsistencia-Evalparcial.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "¿Cómo puedo mantener consistencia terminológica cuando múltiples personas traducen diferentes documentos del mismo proyecto?"
 - "Analiza las diferencias de registro entre documentos oficiales mexicanos (cartas presidenciales, decretos) y artículos periodísticos, y sugiere estrategias de traducción"

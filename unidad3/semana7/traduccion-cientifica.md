@@ -128,10 +128,10 @@ Esta complejidad ilustra cómo la traducción científica debe navegar entre pre
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad3/semana7/traduccion-cientifica.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Analiza las diferencias terminológicas entre 'calentamiento global' y 'cambio climático' desde una perspectiva de traducción científica"
 - "¿Cómo puedo verificar la precisión de términos científicos especializados al traducir textos sobre cambio climático?"

@@ -149,10 +149,10 @@ Lo más importante es desarrollar una práctica reflexiva que reconozca:
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad5/semana14/simpático-en-traducción.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Explica la diferencia entre traducción 'transparente' y traducción 'resistente' según Venuti. ¿Cuáles son las implicaciones políticas de cada enfoque?"
 - "Analiza el caso de Amanda Gorman desde múltiples perspectivas. ¿Cuáles son los argumentos más fuertes a favor y en contra de que traductoras y traductores compartan identidades con personas autoras?"

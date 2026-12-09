@@ -60,10 +60,10 @@ Tus competencias especializadas en traducción científica y evaluación de cali
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad3/unidad3-conclusion.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a reflexionar sobre mi aprendizaje de la Unidad 3 e identificar áreas de mejora en evaluación de calidad"
 - "Crea un plan de estudio para integrar las competencias de MQM con textos especializados de la Unidad 4"

@@ -90,10 +90,10 @@ Añade un documento a tu zip con la siguiente información:
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/proyecto-final/proyecto-final-checkpoint3.md) y descárgalo
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a identificar fuentes apropiadas para mi corpus bilingüe en [tu área temática]"
 - "¿Cómo puedo evaluar la calidad y relevancia de textos para mi corpus de referencia?"

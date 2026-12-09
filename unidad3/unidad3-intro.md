@@ -65,10 +65,10 @@ Esta unidad te introduce a metodologías de evaluación de calidad utilizadas ta
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad3/unidad3-intro.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a entender cómo el marco MQM se utiliza en la evaluación profesional de traducciones"
 - "Crea un plan de estudio para dominar la traducción de textos científicos sobre cambio climático"

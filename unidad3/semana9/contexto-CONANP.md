@@ -234,10 +234,10 @@ Antes de su evaluación, reflexionen sobre:
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad3/semana9/contexto-CONANP.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "¿Por qué es importante entender el contexto institucional de CONANP antes de evaluar traducciones de sus documentos?"
 - "Explica cómo las especificaciones de proyecto afectan qué se considera un 'error' en traducción"

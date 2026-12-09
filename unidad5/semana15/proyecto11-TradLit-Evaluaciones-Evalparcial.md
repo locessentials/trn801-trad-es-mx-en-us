@@ -309,10 +309,10 @@ Tu comentario final debe ofrecer una evaluación holística:
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad5/semana15/proyecto11-TradLit-Evaluaciones-Evalparcial.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "¿Cómo puedo proporcionar retroalimentación constructiva sobre una traducción sin sonar condescendiente o excesivamente crítico?"
 - "Dame ejemplos de comentarios específicos sobre [aspecto de traducción] que serían útiles para quien tradujo"

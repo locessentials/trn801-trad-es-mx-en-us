@@ -147,10 +147,10 @@ Después de evaluar los errores individuales en la traducción, tu texto recibir
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad2/semana5/proyecto4-TradGlosario-Tec-Evalparcial.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a crear un proceso sistemático de investigación terminológica para textos sobre ética en inteligencia artificial"
 - "¿Cuáles son las mejores fuentes académicas y profesionales para verificar terminología en ética de IA?"

@@ -97,10 +97,10 @@ El traductor o la traductora profesional evoluciona de ser únicamente productor
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad2/semana6/intro-lilt.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts
 - "Explica las ventajas y desafíos de la traducción automática neural adaptativa para traductores profesionales"
 - "¿Cómo puede un traductor desarrollar competencias en gestión de modelos de IAG personalizados?"

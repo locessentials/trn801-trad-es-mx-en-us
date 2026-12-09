@@ -101,10 +101,10 @@ Recuerden, los códigos son hechos por personas. Antes de adoptar cualquier cód
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad5/semana15/etica-en-trad_lectura.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "¿Cuántas versiones del código de ética de la ATA ha habido? Por favor proporciona un enlace a cada una si es posible."
 - "Encuéntrame algunos ejemplos de publicaciones que describen el proceso de escribir y adoptar un código de ética."

@@ -185,11 +185,11 @@ Compara la frecuencia del término en:
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad2/semana5/corpus-terminologia.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a crear un proceso sistemático para investigar terminología especializada usando corpus"
 - "¿Cuáles son los mejores criterios para evaluar la calidad de un corpus especializado en [tu área de interés]?"

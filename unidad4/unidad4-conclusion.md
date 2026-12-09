@@ -60,10 +60,10 @@ Tu experiencia con textos especializados y metodologías avanzadas te prepara pa
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad4/unidad4-conclusion.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a reflexionar sobre mi aprendizaje de tecnologías de traducción e identificar áreas de mejora"
 - "Crea un plan de desarrollo profesional que integre las competencias de la Unidad 4"

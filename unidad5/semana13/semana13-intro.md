@@ -34,10 +34,10 @@ Esta semana nos enfocamos en la traducción de textos literarios mexicanos para 
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad5/semana13/semana13-intro.md) y descárgalo
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a entender las particularidades de traducir literatura mexicana para audiencias estadounidenses"
 - "¿Cuáles son las características que debo buscar en un texto literario mexicano para traducir?"

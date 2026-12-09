@@ -60,10 +60,10 @@ Tu sólida formación en traducción literaria y los principios éticos de la tr
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad5/unidad5-conclusion.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a reflexionar sobre mi aprendizaje de traducción literaria e identificar fortalezas y áreas de mejora"
 - "Crea un plan de síntesis para integrar todas las competencias del curso en mi proyecto final"

@@ -158,10 +158,10 @@ Siguiendo las mejores prácticas de Marina Ilari:
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad3/semana7/proyecto6-TradClima-ColabFlujo-Seguimiento) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a redactar un reporte de seguimiento claro y específico basado en esta información: [proporciona detalles de tu progreso]"
 - "Convierte esta duda vaga en una consulta profesional y bien formulada para un query tracker: [describe tu duda]"

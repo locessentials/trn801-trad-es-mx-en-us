@@ -124,10 +124,10 @@ Si deseas, publica tu traducción en el canal de Mexicanismos en Teams con el si
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad5/semana13/traducción-mexicanismos.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a encontrar un texto con el que pueda trabajar para practicar la traducción de modismos."
 - "¿Cuáles son otros ejemplos de historias basadas en Romeo y Julieta de Shakespeare?"

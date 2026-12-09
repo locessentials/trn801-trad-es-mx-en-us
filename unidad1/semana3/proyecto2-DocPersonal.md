@@ -113,10 +113,10 @@ Tu traducción será evaluada según su **efectividad** - es decir, qué tan bie
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad1/semana3/proyecto2-DocPersonal.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a investigar la terminología específica de [institución educativa mexicana específica del documento] para traducción a inglés profesional"
 - "¿Cuáles son las mejores prácticas para recrear documentos académicos complejos en Microsoft Word usando tablas?"

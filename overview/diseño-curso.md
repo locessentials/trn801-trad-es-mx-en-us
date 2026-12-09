@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Sobre la Diseñadora
+title: Diseño del curso
 parent: Descripción General
 nav_order: 4
 ---

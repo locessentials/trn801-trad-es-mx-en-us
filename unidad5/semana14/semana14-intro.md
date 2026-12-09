@@ -34,10 +34,10 @@ Esta semana nos enfocamos en uno de los desafíos más distintivos de la traducc
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad5/semana14/semana14-intro.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Explica las diferencias entre domesticación y extranjerización al traducir modismos mexicanos al inglés"
 - "¿Cómo puedo traducir expresiones coloquiales mexicanas manteniendo autenticidad sin crear estereotipos?"

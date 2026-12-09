@@ -65,10 +65,10 @@ Esta unidad representa la culminación de tu aprendizaje en traducción inversa,
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad5/unidad5-intro.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a entender las diferencias entre traducción literaria y otros tipos de traducción"
 - "Crea un plan de estudio para dominar la traducción de literatura mexicana al inglés"

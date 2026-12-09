@@ -34,10 +34,10 @@ Esta semana nos enfocamos en la evaluación de traducciones utilizando el marco 
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad3/semana9/semana9-intro.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Explica cómo funciona el marco MQM para evaluación de calidad en traducción profesional"
 - "¿Cuáles son los tipos de errores más comunes según la tipología MQM?"

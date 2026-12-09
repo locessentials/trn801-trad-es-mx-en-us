@@ -141,10 +141,10 @@ La traducción literaria requiere no solo competencia lingüística sino tambié
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad5/semana13/traducción-literaria.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Explica las diferencias fundamentales entre la traducción gramatical y la retórica en la Roma antigua. ¿Cómo se relacionan estos enfoques con los debates contemporáneos sobre domesticación vs. extranjerización?"
 - "¿Cuáles son los argumentos principales en el debate sobre si las traducciones son obras 'originales' o 'secundarias'? ¿Qué implica este debate para los derechos morales de quien traduce?"

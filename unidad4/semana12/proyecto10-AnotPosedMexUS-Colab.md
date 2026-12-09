@@ -216,10 +216,10 @@ La calidad de los comentarios de evaluación determinará en gran medida qué ta
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad4/semana12/proyecto10-AnotPosedMexUS-Colab.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "¿Cómo puedo escribir comentarios de evaluación de traducción que sean claros, específicos y accionables para que otra persona pueda implementar las correcciones?"
 - "Ayúdame a entender la diferencia entre identificar un error (rol de evaluador/a) e implementar la corrección (rol de revisor/a)"

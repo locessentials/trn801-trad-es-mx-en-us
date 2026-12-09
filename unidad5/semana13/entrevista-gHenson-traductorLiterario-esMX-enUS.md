@@ -97,10 +97,10 @@ También se recomienda repasar las "Production Notes" que acompañan el video en
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad5/semana13/entrevista-gHenson-traductorLiterario-esMX-enUS.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Resume los puntos principales que el Dr. Henson hace sobre la importancia de la especialización en traducción literaria. ¿Qué ejemplos específicos da para apoyar su argumento?"
 - "El Dr. Henson discute varios enfoques de traducción literaria (extranjerización vs. domesticación, fidelidad al texto fuente, etc.). Crea una tabla comparativa que muestre estas diferentes filosofías de traducción con ejemplos específicos de la entrevista."

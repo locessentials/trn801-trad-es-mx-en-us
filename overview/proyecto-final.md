@@ -1,17 +1,17 @@
 ---
 layout: default
-title: Proyecto Final
+title: Proyecto final
 parent: Descripción General
 nav_order: 1
 ---
 
-# Proyecto Final: Flujo de Trabajo Completo de Traducción
+# Proyecto final: flujo de trabajo completo de traducción
 
 El proyecto final te dará la oportunidad de demostrar tu dominio de las tareas relacionadas con la traducción que has aprendido en este curso. A lo largo del curso, seleccionarás el texto fuente y comenzarás los preparativos, que incluyen la creación de especificaciones, un corpus pequeño y un glosario de términos clave. Después, realizarás la traducción y escribirás un ensayo sobre tu proceso de toma de decisiones.
 
-Aprende más sobre el proyecto final aquí: [Proyecto Final: Traducción Profesional Completa](../proyecto-final/proyecto-final-intro.md)
+Aprende más sobre el proyecto final aquí: [Proyecto final: traducción profesional completa](../proyecto-final/proyecto-final-intro.md)
 
-## 🎯 Objetivo del Proyecto
+## 🎯 Objetivo del proyecto
 
 El objetivo de este proyecto es que demuestres tu dominio de las tareas relacionadas con la traducción que has aprendido en este curso a través de un **flujo de trabajo profesional completo**.
 
@@ -21,17 +21,17 @@ Al finalizar este proyecto, podrás:
 - **Incluir este trabajo en tu portafolio profesional** como muestra de traducción inversa español-inglés
 - **Completar el curso** al obtener una calificación aprobatoria en todos los componentes
 
-**Puntuación Total del Proyecto**: 10 puntos (10% de la calificación final)
+**Puntuación total del proyecto**: 10 puntos (10% de la calificación final)
 
-## 📋 Instrucciones Generales
+## 📋 Instrucciones generales
 
 Seleccionarás un texto para tu proyecto, y al recibir la aprobación de la maestra, desarrollarás los recursos lingüísticos necesarios antes de llevar a cabo la traducción. Al final, entregarás un paquete con tus recursos lingüísticos, la traducción y las observaciones que has escrito para explicar tu toma de decisiones durante la traducción.
 
-## 🗓️ Hitos de Desarrollo Recomendados
+## 🗓️ Hitos de desarrollo recomendados
 
 Aunque solo entregarás el proyecto completo al final del semestre, te recomendamos trabajar gradualmente siguiendo estos hitos:
 
-| **Checkpoint** | **Componente** | **Semana Recomendada** |
+| **Checkpoint** | **Componente** | **Semana recomendada** |
 |---------------|---------------|----------------------|
 | **Checkpoint 1** | Selección de texto | Semana 7 |
 | **Checkpoint 2** | Especificaciones | Semana 9 |
@@ -44,9 +44,9 @@ Aunque solo entregarás el proyecto completo al final del semestre, te recomenda
 
 ---
 
-## 📝 Componentes del Proyecto
+## 📝 Componentes del proyecto
 
-### Checkpoint 1: Selección de Texto
+### Checkpoint 1: selección de Texto
 **Puntos**: 1 punto
 **Evaluación**: Aprobado/No aprobado
 
@@ -63,7 +63,7 @@ También escribirás una justificación de unas 3-5 frases que describa por qué
 
 ---
 
-### Checkpoint 2: Especificaciones
+### Checkpoint 2: especificaciones
 **Puntos**: 1 punto  
 **Evaluación**: Inadecuado e incompleto (0 puntos) / Adecuado y completo (1 punto)
 
@@ -77,7 +77,7 @@ Redactarás las especificaciones para la traducción de tu texto original que ha
 
 ---
 
-### Checkpoint 3: Corpus
+### Checkpoint 3: corpus
 **Puntos**: 1 punto  
 **Evaluación**: Inadecuado y no útil (0 puntos) / Adecuado y útil (1 punto)
 
@@ -91,7 +91,7 @@ Seleccionarás un corpus inicial muy pequeño de carácter bilingüe. Teniendo e
 
 ---
 
-### Checkpoint 4: Glosario
+### Checkpoint 4: glosario
 **Puntos**: 1 punto  
 **Evaluación**: Incompleto y sin correspondencia (0 puntos) / Completo y alta correspondencia (1 punto)
 
@@ -104,7 +104,7 @@ Crearás un glosario bilingüe inicial que refleje la terminología importante q
 - **Base de datos**: Registra términos, definiciones, citas de las definiciones y notas
 - **Correspondencia**: Las definiciones de los términos españoles e ingleses deben coincidir para que los términos se consideren correspondientes
 
-### Checkpoint 5: Traducción
+### Checkpoint 5: traducción
 **Puntos**: 5 puntos  
 **Evaluación**: 
 - Traducción: Efectiva (4 puntos) / Mayormente efectiva (3 puntos) / Algo inefectiva (2 puntos) / Inefectiva (1 punto) / Incompleta (0 puntos)
@@ -123,14 +123,14 @@ También, escribirás un ensayo con tus observaciones de la traducción en el qu
 
 ---
 
-## 🎯 Entrega Final: Traducción y Justificación + Paquete Completo
+## 🎯 Entrega final: traducción y justificación + paquete completo
 
-### Paquete de Entrega Final (1 punto)
+### Paquete de entrega final (1 punto)
 **Evaluación**: Entrega incompleta y descuidada (0 puntos) / Entrega completa y refinada (1 punto)
 
 Reúne todos los componentes de tu proyecto para la entrega final. Si has recibido comentarios sobre áreas de mejora de los recursos que has desarrollado, asegúrate de incorporarlos a tus productos finales.
 
-#### Elementos del Paquete Final
+#### Elementos del paquete final
 - Justificación de selección del texto fuente
 - Texto fuente
 - Especificaciones
@@ -141,7 +141,7 @@ Reúne todos los componentes de tu proyecto para la entrega final. Si has recibi
 
 ---
 
-## 🛠️ Recursos y Herramientas
+## 🛠️ Recursos y herramientas
 
 Durante el desarrollo de tu proyecto, utilizarás:
 
@@ -151,8 +151,8 @@ Durante el desarrollo de tu proyecto, utilizarás:
 - **Herramientas de investigación terminológica**
 - **Marco MQM** para evaluación de calidad
 
-Aprende más sobre el proyecto final aquí: [Proyecto Final: Traducción Profesional Completa](../proyecto-final/proyecto-final-intro.md)
+Aprende más sobre el proyecto final aquí: [Proyecto final: traducción profesional completa](../proyecto-final/proyecto-final-intro.md)
 
 ---
 
-**Siguiente:** Revisa las [Políticas del Curso](politicas.md) para entender las expectativas sobre asistencia, entrega de tareas, e integridad académica.
+**Siguiente:** Revisa las [Políticas del curso](politicas.md) para entender las expectativas sobre asistencia, entrega de tareas e integridad académica.

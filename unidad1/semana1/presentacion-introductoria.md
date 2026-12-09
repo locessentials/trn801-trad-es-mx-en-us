@@ -79,10 +79,10 @@ Las obras consultadas mencionadas en la presentación están disponibles a trav�
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad1/semana1/presentacion-introductoria.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Basándome en las justificaciones para la traducción inversa, ¿qué estrategias específicas puedo desarrollar para [mi área de especialización] como traductor hispanohablante?"
 - "¿Cómo han evolucionado las expectativas del mercado para traductores no nativos del inglés en los últimos 5 años?"

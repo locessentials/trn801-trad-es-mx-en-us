@@ -58,10 +58,10 @@ Tu sólida base en traducción inversa y textos generales te prepara para la Uni
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad1/unidad1-conclusion.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a reflexionar sobre mi aprendizaje de la Unidad 1 e identificar áreas de mejora"
 - "Crea un plan de estudio para reforzar mis habilidades de la Unidad 1 mientras aprendo la Unidad 2"

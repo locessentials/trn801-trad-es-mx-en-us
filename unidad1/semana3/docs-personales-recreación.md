@@ -106,10 +106,10 @@ El formateo profesional no es solo una cuestión estética—es una demostració
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad1/semana3/docs-personales-recreación.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "¿Cuáles son las mejores prácticas para mantener formato profesional al traducir [tipo específico de documento personal]?"
 - "¿Cómo puedo asegurar que mi traducción formatizada se vea bien tanto en pantalla como impresa?"

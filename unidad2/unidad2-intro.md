@@ -69,10 +69,10 @@ Las competencias que desarrolles aquí te prepararán para las unidades posterio
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad2/unidad2-intro.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a entender cómo la IAG está transformando la profesión de la traducción"
 - "Crea un plan de estudio para dominar la traducción técnica y el uso de corpus especializados"  

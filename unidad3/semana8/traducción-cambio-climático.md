@@ -151,10 +151,10 @@ Recuerden que cada rol en el flujo de trabajo tiene responsabilidades específic
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad3/semana8/traducción-cambio-climático.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a analizar este término del corpus de cambio climático y sus colocaciones más frecuentes en inglés vs. español: [término]"
 - "¿Qué estrategias puedo usar para verificar si una estructura nominal en español debe reformularse en inglés científico?"

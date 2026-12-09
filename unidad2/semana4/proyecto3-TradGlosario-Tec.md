@@ -109,10 +109,10 @@ Considerando tus puntuaciones de Correspondencia General y Legibilidad, puedes d
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad2/semana4/proyecto3-TradGlosario-Tec.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a crear un proceso sistemático de investigación terminológica para textos técnicos sobre [subcampo específico de IAG]"
 - "¿Cuáles son las mejores fuentes académicas y profesionales para verificar terminología técnica en inteligencia artificial generativa?"

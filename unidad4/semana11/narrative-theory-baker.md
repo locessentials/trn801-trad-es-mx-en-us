@@ -97,11 +97,11 @@ A medida que trabajas con los contenidos del curso esta semana, reflexiona sobre
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad4/semana11/narrative-theory.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Explica cómo las narrativas ontológicas y colectivas interactúan en el trabajo de traducción entre español mexicano e inglés estadounidense"
 - "¿Cómo pueden quienes traducen identificar y navegar metanarrativas conflictivas al trabajar con textos políticos México-Estados Unidos?"

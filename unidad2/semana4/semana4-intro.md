@@ -32,10 +32,10 @@ Esta semana nos introducimos al mundo de la traducción técnica, enfocándonos 
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad2/semana4/semana4-intro.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a crear un glosario efectivo para textos técnicos sobre inteligencia artificial"
 - "¿Cuáles son las características específicas de la traducción técnica vs. la traducción general?"

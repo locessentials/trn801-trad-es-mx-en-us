@@ -150,10 +150,10 @@ Prepárate para compartir brevemente tu trabajo con la clase:
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad5/semana15/etica-en-trad_ejercicios.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a analizar las implicaciones éticas de [situación de traducción específica que enfrentaste]"
 - "¿Cuáles son las diferencias clave entre ética deontológica y ética de la virtud aplicadas a traducción?"

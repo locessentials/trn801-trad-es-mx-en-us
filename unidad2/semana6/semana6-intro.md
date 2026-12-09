@@ -31,10 +31,10 @@ Esta semana exploramos el futuro de la traducción profesional a través de Lilt
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad2/semana6/semana6-intro.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a estructurar un ensayo comparativo entre traducción humana y traducción híbrida con IAG"
 - "¿Cuáles son las competencias clave que necesitan los traductores en la era de la IAG?"

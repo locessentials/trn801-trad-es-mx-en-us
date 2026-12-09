@@ -104,10 +104,10 @@ Antes de la próxima actividad, considera:
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad1/semana3/docs-personales-intro.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "¿Cuáles son las diferencias principales entre traducción de documentos personales versus traducción de textos informativos generales?"
 - "Como traductor, ¿cómo debo balance la fidelidad al original con la necesidad de que evaluadores entiendan contenido académico de [país específico]?"

@@ -113,10 +113,10 @@ Esta experiencia te proporciona perspectiva directa sobre:
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad2/semana6/proyecto5-TradHíbrida-Tec.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a analizar objetivamente las diferencias entre traducción humana y automática en términos de precisión, naturalidad y registro"
 - "¿Qué criterios profesionales debo usar para evaluar la calidad comparativa de traducciones humanas vs. IAG?"

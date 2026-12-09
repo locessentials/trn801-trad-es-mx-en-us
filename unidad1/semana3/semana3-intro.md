@@ -32,10 +32,10 @@ Esta semana nos enfocamos en la traducción de documentos personales para proces
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad1/semana3/semana3-intro.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "¿Cuáles son las características específicas de los documentos personales para inmigración?"
 - "Ayúdame a entender el marco de errores que se usa para evaluar traducciones"

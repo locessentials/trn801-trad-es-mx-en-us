@@ -106,10 +106,10 @@ Selecciona un texto de una autora o autor que disfrutes, en un género que te in
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad5/semana13/proyecto11-TradLit-Selección.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a buscar autoras y autores mexicanos contemporáneos cuya obra no ha sido traducida al inglés. ¿Qué recursos puedo usar para verificar si un texto ya ha sido traducido?"
 - "Estoy considerando traducir [título del texto] de [autora/autor]. ¿Qué desafíos de traducción específicos debería anticipar basándome en [género/tema/estilo]?"

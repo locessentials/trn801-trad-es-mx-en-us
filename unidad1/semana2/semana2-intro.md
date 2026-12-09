@@ -37,10 +37,10 @@ Esta semana nos enfocamos en las especificaciones y guías de estilo para traduc
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad1/semana2/semana2-intro.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Explica las diferencias morfosintácticas más importantes entre español e inglés para traductores"
 - "¿Cómo debo aplicar las especificaciones ASTM en mis proyectos de traducción?"

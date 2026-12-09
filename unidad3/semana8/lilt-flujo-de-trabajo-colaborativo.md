@@ -116,10 +116,10 @@ Al documentar claramente cómo realizar tareas específicas, estás:
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad3/semana8/lilt-flujo-de-trabajo-colaborativo.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "¿Cómo puedo identificar las funcionalidades más críticas para dominar en una herramienta TAO profesional?"
 - "Crea una plantilla para documentar técnicamente un proceso específico en software de traducción"

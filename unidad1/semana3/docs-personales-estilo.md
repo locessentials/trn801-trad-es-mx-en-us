@@ -145,11 +145,11 @@ Recuerda que tu trabajo será utilizado por evaluadores profesionales para tomar
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad1/semana3/docs-personales-estilo.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "¿Cómo debo traducir este término académico específico de una institución mexicana: [término]?"
 - "Analiza las mejores opciones para traducir este programa de estudios manteniendo precisión profesional: [nombre de programa]"

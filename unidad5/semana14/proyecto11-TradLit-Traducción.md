@@ -136,10 +136,10 @@ Si decides usar herramientas de traducción automática o IAG:
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad5/semana14/proyecto11-TradLit-Traducción.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Estoy traduciendo [género literario] del español al inglés. ¿Qué estrategias específicas debo considerar para mantener [elemento estilístico] del original?"
 - "¿Cómo puedo abordar la traducción de [elemento cultural/lingüístico específico] en mi texto literario? ¿Qué opciones de domesticación vs. extranjerización tendría?"

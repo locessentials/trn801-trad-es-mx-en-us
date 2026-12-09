@@ -69,10 +69,10 @@ Si participas en una clase en que Lilt está disponible, empezarás tu trabajo e
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad2/semana6/lilt-invitacion.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "¿Qué ventajas ofrece el acceso estudiantil a herramientas profesionales de traducción como Lilt?"
 - "Explica cómo las plataformas de traducción híbrida están transformando la educación en traducción"

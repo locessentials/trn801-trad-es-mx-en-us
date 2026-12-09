@@ -65,10 +65,10 @@ Tu dominio de la traducción técnica y herramientas híbridas te prepara excele
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad2/unidad2-conclusion.md) y descárgalo
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a reflexionar sobre mi desarrollo en traducción técnica e identificar próximos pasos de mejora"
 - "Crea un plan de práctica para consolidar mis habilidades con herramientas de traducción híbrida"

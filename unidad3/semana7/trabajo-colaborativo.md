@@ -214,11 +214,11 @@ Es importante distinguir entre estos dos tipos de documentación:
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad3/semana7/trabajo-colaborativo.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a analizar este problema de traducción y determinar si debería documentarlo en un rastreador de consultas o escalarlo directamente: [describe el problema específico]"
 - "¿Cuáles son las mejores prácticas para mantener la comunicación efectiva en equipos de traducción distribuidos geográficamente?"

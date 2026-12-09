@@ -35,10 +35,10 @@ Esta semana nos enfocamos en las técnicas de posedición de traducción automá
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad4/semana12/semana12-intro.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Explica las diferencias entre posedición light y full según las guías TAUS"
 - "Crea estrategias para desarrollar acuerdo entre evaluadores en clasificación de errores"

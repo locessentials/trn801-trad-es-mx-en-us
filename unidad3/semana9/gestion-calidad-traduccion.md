@@ -160,11 +160,11 @@ Familiarizarse con estos estándares les ayudará a comprender las mejores prác
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad3/semana9/translation-quality-mgmt.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Explica la diferencia entre evaluación analítica (MQM) y evaluación holística (H-Quest) en gestión de calidad de traducción"
 - "¿Cómo pueden las y los traductores usar retroalimentación de evaluaciones de calidad para mejorar su trabajo?"

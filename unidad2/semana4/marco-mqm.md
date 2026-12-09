@@ -102,10 +102,10 @@ El marco MQM no es solo una herramienta de evaluación, sino también una guía 
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad2/semana4/marco-mqm.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a crear un sistema personal para identificar y categorizar errores de traducción usando el marco MQM"
 - "¿Cómo puedo desarrollar una lista de verificación de autoevaluación basada en la tipología MQM?"

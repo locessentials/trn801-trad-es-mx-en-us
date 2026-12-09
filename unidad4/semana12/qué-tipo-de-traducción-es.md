@@ -137,10 +137,10 @@ Mientras trabajas con los materiales de esta página, reflexiona sobre lo siguie
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad5/semana13/qué-tipo-de-traducción-es.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a generar una lista de situaciones de bajo riesgo en las que es apropiado usar traducción automática."
 - "¿Podrías decirme qué valor agregan los traductores y traductoras humanos al proceso de traducción que los sistemas automáticos no pueden cubrir?"

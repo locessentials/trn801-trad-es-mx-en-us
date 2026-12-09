@@ -65,10 +65,10 @@ Esta unidad ampliará significativamente tus oportunidades profesionales al desa
 
 ---
 
-## 📥 Descarga este Contenido
+## 📥 Descarga este contenido
 Encuentra este archivo [en nuestro repositorio](https://github.com/locessentials/trn801-trad-es-mx-en-us/blob/main/unidad4/unidad4-intro.md) y descárgalo.
 
-### 🤖 Prompts de Estudio con IAG
+### 🤖 Prompts de estudio con IAG
 Copia el contenido descargado y prueba estos prompts:
 - "Ayúdame a entender las diferencias entre posedición light y full para traducción automática"
 - "Crea un plan de estudio para dominar los objetivos de la Unidad 4 en 3 semanas"
