@@ -20,6 +20,8 @@ Mi correo: [alaina@locessentials.com](mailto:alaina@locessentials.com)
 
 ## El currículo de LocEssentials
 
+<img src="https://raw.githubusercontent.com/locessentials/eng401-business-english-us/main/images/LocCapTransparentTilted.png" alt="Two toned baseball cap in blue with the phrase Loc in white lettering enclosed in a white square on the crown tilted up" width="100" align="left" style="margin-right: 20px; margin-bottom: 10px;">
+
 **Trn801: Traducción de español al inglés (MX>US)** forma parte del [currículo de LocEssentials](https://locessentials.com/courses/), con cursos sobre traducción, localización y tecnología. También ofrecemos servicios adicionales que puedes adquirir junto con tu trabajo en nuestros cursos de acceso abierto, como constancias de aprobación y asesoría personalizada. Te invitamos cordialmente a explorar el resto de nuestros cursos. Si tienes alguna pregunta, no dudes en [ponerte en contacto](https://www.google.com/search?q=mailto%3Aalaina%40locessentials.com).
 
 ## Agradecimientos

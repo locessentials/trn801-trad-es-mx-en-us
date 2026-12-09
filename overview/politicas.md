@@ -47,7 +47,7 @@ La entrega tardía crónica sin justificación no será acomodada en esta clase.
 
 ## Política de Trabajo en Grupo
 
-La mayoría de las tareas en este curso son grupales, y frecuentemente habrá actividades colaborativas y discusiones grupales durante las clases.
+Se puede completar las tareas en este curso individualmente o en grupos, y hay actividades y discusiones colaborativas que implican el trabajo en grupo durante las clases.
 
 **Expectativas del Trabajo en Grupo**
 - **Asistir a todas las reuniones grupales** durante las clases y contribuir significativamente al trabajo del equipo
