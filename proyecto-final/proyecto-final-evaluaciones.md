@@ -9,100 +9,78 @@ nav_order: 8
 
 El proyecto final se evalúa a través de **cinco checkpoints** y **una entrega final** que pueden distribuir a lo largo del semestre.
 
+---
+
 ## Distribución de Puntos
 
 | Checkpoint | Componente | Puntos | Criterios de la Evaluación |
 |------------|------------|---------|-------------------|
-| 1 | Selección de texto | 1 | Aprobado/No aprobado |
+| 1 | Selección de texto | 1 | Aprobado/no aprobado |
 | 2 | Especificaciones | 1 | Adecuado y completo o no |
 | 3 | Corpus | 1 | Adecuado y útil no |
 | 4 | Glosario | 1 | Completo y con alta correspondencia o no |
-| 5 | Traducción + Observaciones | 5 | Efectiva o no; Completa |
+| 5 | Traducción + Observaciones | 5 | Efectiva o no; completa o no |
 | Final | Entrega final | 1 | Completa y refinada o no |
-| **Total** | | **10 puntos** | |
+|  | **Total** | **10 puntos** | |
 
-## Criterios Detallados de Evaluación
+---
 
-### Checkpoint 1: Selección de Texto
+## Criterios detallados de evaluación
 
-#### Aprobado
-- El texto cumple con los requisitos técnicos (900-1200 palabras, español > inglés)
-- El texto no ha sido traducido anteriormente
-- La justificación demuestra autoconocimiento, conocimiento del mercado y análisis crítico
-- La selección es razonable y viable para el nivel del curso
+### Checkpoint 1: selección de texto
 
-#### No Aprobado
-- El texto no cumple con los requisitos técnicos
-- La justificación carece de análisis crítico suficiente
-- La selección no es apropiada para los objetivos del curso
+#### Aprobado (1 punto)
+- El texto cumple con los requisitos técnicos (900-1200 palabras, español > inglés).
+- El texto no ha sido traducido anteriormente.
+- La justificación demuestra autoconocimiento, conocimiento del mercado y análisis crítico.
+- La selección es razonable y viable para el nivel del curso.
 
-### Checkpoints 2-4: Retroalimentación Formativa
+#### No aprobado (0 puntos)
+- El texto no cumple con los requisitos técnicos.
+- La justificación carece de análisis crítico suficiente.
+- La selección no es apropiada para los objetivos del curso.
+
+### Checkpoints 2-4: preparación
 
 #### Especificaciones (Checkpoint 2)
-- **1 punto**: Adecuado y completo - especificaciones claras que reflejan comprensión del contexto
-- **0 puntos**: Inadecuado e incompleto - especificaciones vagas o inapropiadas
+- **1 punto**: adecuado y completo - especificaciones claras que reflejan comprensión del contexto
+- **0 puntos**: inadecuado e incompleto - especificaciones vagas o inapropiadas
 
 #### Corpus (Checkpoint 3)
-- **1 punto**: Adecuado y útil - textos relevantes que servirán como referencia profesional
-- **0 puntos**: Inadecuado y no útil - textos irrelevantes o de baja calidad
+- **1 punto**: adecuado y útil - textos relevantes que servirán como referencia profesional
+- **0 puntos**: inadecuado y no útil - textos irrelevantes o de baja calidad
 
 #### Glosario (Checkpoint 4)
-- **1 punto**: Completo y alta correspondencia - terminología bien documentada con equivalencias precisas
-- **0 puntos**: Incompleto y sin correspondencia - terminología mal documentada o equivalencias inexactas
+- **1 punto**: completo y alta correspondencia - terminología bien documentada con equivalencias precisas
+- **0 puntos**: incompleto y sin correspondencia - terminología mal documentada o equivalencias inexactas
 
-### Checkpoint 5: Evaluación Sumativa
+### Checkpoint 5: traducción y observaciones - una evaluación sumativa (5 puntos)
 
-## Traducción (5 puntos)
+#### Marco de Evaluación: MQM (Multidimensional Quality Metrics)
 
-### Marco de Evaluación: MQM (Multidimensional Quality Metrics)
+Tu traducción será evaluada según la **tipología básica de MQM** en seis áreas principales.
 
-Tu traducción será evaluada según la **tipología básica de MQM** en seis áreas principales:
+| | Área | Características de una buena traducción |
+|---|------|-----------------------------------------|
+| 1 | Terminología | - Uso consistente y apropiado de términos especializados<br>- Aplicación correcta del glosario desarrollado<br>- Coherencia terminológica a lo largo del texto |
+| 2 | Precisión | - Transferencia exacta y completa del contenido<br>- Ausencia de omisiones o adiciones inapropiadas<br>- Fidelidad al mensaje del texto fuente |
+| 3 | Convenciones lingüísticas | - Gramática y sintaxis correctas en inglés<br>- Uso idiomático apropiado<br>- Estructuras lingüísticas naturales |
+| 4 | Estilo | - Registro apropiado para la audiencia meta<br>- Tono consistente con las especificaciones<br>- Coherencia estilística |
+| 5 | Convenciones locales | - Aspectos culturales apropiados<br>- Consideraciones regionales relevantes<br>- Adaptación cultural apropiada |
+| 6 | Adecuación del público | - Cumplimiento con las especificaciones de audiencia<br>- Apropiado para el propósito establecido<br>- Accesibilidad para la audiencia meta |
 
-#### 1. Terminología
-- Uso consistente y apropiado de términos especializados
-- Aplicación correcta del glosario desarrollado
-- Coherencia terminológica a lo largo del texto
+#### Calidad del texto como una unidad
 
-#### 2. Precisión
-- Transferencia exacta y completa del contenido
-- Ausencia de omisiones o adiciones inapropiadas
-- Fidelidad al mensaje del texto fuente
+Basado en parte a los criterios MQM, también se evaluará la calidad de **la traducción como una unidad**, es decir, a nivel del documento completo, calificando su correspondencia al texto fuente y su legibilidad como contenido independiente en general.
 
-#### 3. Convenciones Lingüísticas
-- Gramática y sintaxis correctas en inglés
-- Uso idiomático apropiado
-- Estructuras lingüísticas naturales
+| **Correspondencia** | **Legibilidad** |
+| ------------------------------- | ------------------------------ |
+| - Fidelidad global al texto fuente<br>- Mantenimiento del propósito comunicativo<br>- Preservación del contenido esencial | - Naturalidad en el idioma meta<br>- Fluidez y coherencia textual<br>- Apropiado para lectores nativos del inglés |
+{: .columnas-iguales }
 
-#### 4. Estilo
-- Registro apropiado para la audiencia meta
-- Tono consistente con las especificaciones
-- Coherencia estilística
+#### Escala de calificación para traducción (4 puntos)
 
-#### 5. Convenciones Locales
-- Aspectos culturales apropiados
-- Consideraciones regionales relevantes
-- Adaptación cultural apropiada
-
-#### 6. Adecuación del Público
-- Cumplimiento con las especificaciones de audiencia
-- Apropiado para el propósito establecido
-- Accesibilidad para la audiencia meta
-
-### Calidad del Texto en su Conjunto
-
-Además de los criterios MQM, se evaluará:
-
-#### Correspondencia
-- Fidelidad global al texto fuente
-- Mantenimiento del propósito comunicativo
-- Preservación del contenido esencial
-
-#### Legibilidad
-- Naturalidad en el idioma meta
-- Fluidez y coherencia textual
-- Apropiado para lectores nativos del inglés
-
-### Escala de Calificación para Traducción
+Después de la evaluación MQM y tomando en cuenta su correspondencia y legibilidad, se asignará una calificación a la traducción.
 
 | Puntos | Calificación | Descripción |
 |---------|-------------|-------------|
@@ -112,34 +90,26 @@ Además de los criterios MQM, se evaluará:
 | 1 | Inefectiva | No permite comprensión adecuada |
 | 0 | Incompleta | Está significativamente incompleta |
 
-## Observaciones (1 punto)
+#### Observaciones (1 punto)
 
-### Estructura Requerida
+**Estructura requerida**
 Para compartir sus observaciones sobre la traducción, escribe un ensayo que incluye estos **cinco párrafos**:
 
-1. **Introducción**: Características del texto y overview de la justificación
-2. **Retos**: Desafíos específicos enfrentados durante la traducción
-3. **Opciones**: Decisiones de traducción vinculadas a las especificaciones
-4. **Pérdidas y Ganancias**: Navegación estratégica de limitaciones y beneficios
-5. **Conclusión**: Reflexión sobre el aprendizaje del proyecto
+1. **Introducción**: características del texto y overview de la justificación
+2. **Retos**: desafíos específicos enfrentados durante la traducción
+3. **Opciones**: decisiones de traducción vinculadas a las especificaciones
+4. **Pérdidas y Ganancias**: navegación estratégica de limitaciones y beneficios
+5. **Conclusión**: reflexión sobre el aprendizaje del proyecto
 
-### Criterios de Evaluación
+**Criterios de Evaluación**
 
-#### Completa y con Conciencia Crítica (1 punto)
-- Todos los párrafos están presentes y bien desarrollados
-- Demuestra reflexión profunda sobre el proceso de traducción
-- Conecta decisiones específicas con principios teóricos
-- Muestra conciencia de las implicaciones de las decisiones tomadas
+| **Calificación** | **Características** |
+| ------------------------------- | ------------------------------ |
+| **Completa y con conciencia crítica (1 punto)** | - Todos los párrafos están presentes y bien desarrollados<br>- Demuestra reflexión profunda sobre el proceso de traducción<br>- Conecta decisiones específicas con principios teóricos<br>- Muestra conciencia de las implicaciones de las decisiones tomadas |
+| **Incompleta y sin conciencia crítica (0 puntos)** | - Párrafos faltantes o superficialmente desarrollados<br>- Falta de reflexión sobre el proceso de traducción<br>- No conecta decisiones con principios teóricos<br>- No demuestra conciencia de las implicaciones de las decisiones |
 
-#### Incompleta y sin Conciencia Crítica (0 puntos)
-- Párrafos faltantes o superficialmente desarrollados
-- Falta de reflexión sobre el proceso de traducción
-- No conecta decisiones con principios teóricos
-- No demuestra conciencia de las implicaciones de las decisiones
+### Entrega Final (1 punto)
 
-## Entrega Final (1 punto)
-
-### Componentes Requeridos
 La carpeta final debe incluir **todos** los siguientes elementos:
 
 1. Justificación de selección del texto fuente
@@ -150,35 +120,30 @@ La carpeta final debe incluir **todos** los siguientes elementos:
 6. Traducción final
 7. Justificación de toma de decisiones en el texto meta
 
-**Recordatorio: Cada vez que entregues, debes incluir todos los componentes del proyecto completados hasta ese momento en la misma carpeta comprimida (.zip)**
+**Recordatorio: cada vez que entregues, debes incluir todos los componentes del proyecto completados hasta ese momento en la misma carpeta comprimida (.zip)**
 
-### Criterios de Evaluación
+**Criterios de Evaluación**
 
-#### Entrega Completa y Refinada (1 punto)
-- Todos los componentes están presentes
-- Los materiales incorporan retroalimentación formativa
-- Presentación profesional y organizada
-- Nomenclatura de archivos correcta
+| **Calificación** | **Características** |
+| ------------------------------- | ------------------------------ |
+| **Entrega Completa y Refinada (1 punto)** | - Todos los componentes están presentes<br>- Los materiales incorporan retroalimentación formativa<br>- Presentación profesional y organizada<br>- Nomenclatura de archivos correcta |
+| **Entrega Incompleta y Descuidada (0 puntos)** | - Componentes faltantes<br>- No incorpora retroalimentación recibida<br>- Presentación descuidada o desorganizada<br>- Nomenclatura de archivos incorrecta |
 
-#### Entrega Incompleta y Descuidada (0 puntos)
-- Componentes faltantes
-- No incorpora retroalimentación recibida
-- Presentación descuidada o desorganizada
-- Nomenclatura de archivos incorrecta
+---
 
-## Estrategias para el Éxito
+## Estrategias para el éxito
 
-### Durante el Proceso
+### Durante el proceso
 - **Actualiza tus especificaciones** para reflejar nuevos conocimientos sobre el proyecto
 - **Mantén consistencia** con tus especificaciones establecidas
 - **Consulta regularmente** tu corpus y glosario durante la traducción
 
-### Para tus Observaciones
+### Para tus observaciones
 - **Conecta decisiones específicas** con principios de traducción
 - **Demuestra pensamiento crítico** sobre tu proceso
 - **Reflexiona honestamente** sobre tu aprendizaje
 
-### Para la Entrega Final
+### Para la entrega final
 - **Revisa múltiples veces** tu traducción antes de entregar
 - **Verifica completitud** de todos los componentes
 - **Asegura calidad profesional** en la presentación
