@@ -1,14 +1,24 @@
 ---
 layout: default
-title: Parámetros de Traducción Estandarizados - Tranquality
+title: Especificaciones estandarizadas - Tranquality
 parent: Semana 2
 grand_parent: Unidad 1
 nav_order: 3
 ---
 
-# Parámetros de Traducción Estandarizados - Tranquality
+# Especificaciones de traducción estandarizadas de Tranquality
 
 Estas [especificaciones de Tranquality](https://www.tranquality.info/specs/) serán nuestro marco de trabajo durante todo el semestre para establecer parámetros claros en cada proyecto de traducción. Es fundamental que comprendas cada sección a fondo, ya que aplicaremos estos 21 parámetros consistentemente para definir audiencia, propósito, registro, y todos los aspectos técnicos de nuestras traducciones profesionales.
+
+![Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background ]({{ '/images/UIC_ClassCover-AsCircle.png' | relative_url }}){: .tip-circle }
+
+*Esta página es una recreación de las especificaciones estandarizadas encontradas aquí: [https://www.tranquality.info/specs/](https://www.tranquality.info/specs/). La recreación de las especificaciones de Tranquality también está disponible en formato de una plantilla de Word.*
+
+***[Accede a la plantilla de las especificaciones de Tranquality en formato Word](referencias/Tranquality-Especificaciones-Plantilla_ES-MX.zip)***
+
+*Contenido traducido por Alaina Brandt y Adela Campos Espinosa de los Monteros con revisiones basadas en conversaciones con estudiantes en una rendición de esta clase.*
+
+<span class="clear"></span>
 
 ## Parámetros de Traducción Estandarizados
 
@@ -107,10 +117,6 @@ La siguiente lista de parámetros está adaptada de *ASTM F2575: Guía Estándar
    2. **Comunicación** (canales y modo de contacto entre las personas de contacto dentro de las organizaciones solicitantes y proveedores)
 
 **Notas:** En 1, 7 y 8: la audiencia y propósito pueden ser plurales en algunos casos. Las tareas en 14c (verificación, revisión y corrección) que pueden seguir a la traducción inicial se toman de la ISO 17100.
-
-*Esta página es una recreación de las especificaciones encontradas aquí: [https://www.tranquality.info/specs/](https://www.tranquality.info/specs/)*
-
-*Traducido por Alaina Brandt y Adela Campos Espinosa de los Monteros con revisiones basadas en conversaciones con estudiantes en una rendición de esta clase.*
 
 ---
 

@@ -15,7 +15,17 @@ Al completar este checkpoint, habrás:
 - Definido claramente la audiencia meta y el propósito de tu traducción
 - Establecido las especificaciones técnicas que guiarán tu trabajo de traducción
 
-## Herramienta de Trabajo
+---
+
+## Parámetros de traducción estandarizados de Tranquality
+
+Para el proyecto final, trabajarás con la misma plantilla de especificaciones estandarizadas de Tranquality con la que hemos trabajado desde el principio del curso.
+
+![Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background ]({{ '/images/UIC_ClassCover-AsCircle.png' | relative_url }}){: .tip-circle }
+
+La **hoja de trabajo "Evaluaciones de compañeros"** es una plantilla con la que tienes que trabajar para esta tarea. Asegúrate de rellenar todo en la plantilla, ya que entregar un documento completo vale en tu nota para esta tarea.
+
+**[Accede la plantilla para tu tarea](Plantilla_EvaluacionesDeCompañeros.zip)**
 
 ### Parámetros de Traducción Estandarizados por Tranquality - Plantilla
 Trabajarás con la plantilla oficial que hemos utilizado durante el curso. Esta herramienta profesional te permitirá definir sistemáticamente todos los aspectos técnicos de tu proyecto de traducción.
