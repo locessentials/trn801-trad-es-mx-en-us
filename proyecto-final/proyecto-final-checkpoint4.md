@@ -51,7 +51,7 @@ Incluye términos que:
 | Fuentes | - **Cita apropiadamente** todas las definiciones<br>- Incluye autor, título, y año cuando sea posible<br>- Comparte un URL a cada fuente<br>- Utiliza fuentes profesionales y académicas reconocidas |
 | Notas | - Incluye información adicional relevante<br>- Documenta variantes regionales o contextuales<br>- Registra observaciones sobre el uso profesional |
 
-### Criterio de Correspondencia
+### Criterio de Correspondencia (IMPORTANTE)
 
 Cuando términos en dos idiomas se vinculan en una entrada de un glosario, deben tener una verdadera equivalencia.
 
@@ -84,7 +84,7 @@ Las definiciones de los términos españoles e ingleses deben **coincidir** para
 - **Mínimo 5 entradas** (filas de términos)
 - **Máximo 10 entradas** para cada idioma para mantener enfoque y calidad
 
-**Información administrativa**
+**Información administrativa**  
 Añade una pestaña al base de datos con la siguiente información:
 - **Nombres** de las personas que desarrollaron los términos
 - **Discusión sobre correspondencia** para los términos con más matices
