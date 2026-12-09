@@ -199,4 +199,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¿Listas y listos para concluir tu experiencia de aprendizaje?** Al completar tu proyecto final, continúa con la [Conclusión del Curso](../conclusion/trad-inversa-conclusion.md) para reflexionar sobre tu desarrollo profesional completo.
+**¿Todo listo para concluir tu experiencia de aprendizaje?** Al completar tu proyecto final, continúa con la [Conclusión del Curso](../conclusion/trad-inversa-conclusion.md) para reflexionar sobre tu desarrollo profesional completo.

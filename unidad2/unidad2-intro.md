@@ -82,4 +82,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¿Listas y listos para comenzar?** Inicia con la [Semana 4: Traducción Técnica, IAG y MQM](semana4/semana4-intro.md) para dominar la traducción especializada en la era de la inteligencia artificial.
+**¿Todo listo para comenzar?** Inicia con la [Semana 4: Traducción Técnica, IAG y MQM](semana4/semana4-intro.md) para dominar la traducción especializada en la era de la inteligencia artificial.

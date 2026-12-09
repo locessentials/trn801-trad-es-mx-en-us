@@ -78,4 +78,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¿Listas y listos para comenzar** Inicia con la [Semana 10: Relaciones Internacionales entre México y EUA](semana10/semana10-intro.md) para dominar la traducción de tratados internacionales y tecnologías avanzadas de traducción.
+**¿Todo listo para comenzar** Inicia con la [Semana 10: Relaciones Internacionales entre México y EUA](semana10/semana10-intro.md) para dominar la traducción de tratados internacionales y tecnologías avanzadas de traducción.

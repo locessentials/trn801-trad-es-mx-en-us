@@ -103,4 +103,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¿Listas y listos para el siguiente paso?** Continúa con el [Checkpoint 4: Glosario](proyecto-final-checkpoint4.md) para desarrollar tu base de datos terminológica.
+**¿Todo listo para el siguiente paso?** Continúa con el [Checkpoint 4: Glosario](proyecto-final-checkpoint4.md) para desarrollar tu base de datos terminológica.

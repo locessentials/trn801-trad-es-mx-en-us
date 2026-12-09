@@ -78,4 +78,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¿Listas y listos para comenzar?** Inicia con la [Semana 13: Traducción Literaria y Perspectivas Profesionales](semana13/semana13-intro.md) para explorar el fascinante mundo de la traducción literaria mexicana.
+**¿Todo listo para comenzar?** Inicia con la [Semana 13: Traducción Literaria y Perspectivas Profesionales](semana13/semana13-intro.md) para explorar el fascinante mundo de la traducción literaria mexicana.

@@ -45,30 +45,6 @@ Estas competencias tecnológicas y metodológicas te posicionan favorablemente e
 
 - **El manejo efectivo de diferencias pragmáticas entre idiomas mejora significativamente la calidad** de la traducción en contextos especializados.
 
-## Lista de Autoevaluación
-
-Califica tu confianza (escala 1-5) en estas competencias de la Unidad 4:
-
-### Traducción Especializada
-- [ ] Traducir tratados comerciales manteniendo precisión terminológica
-- [ ] Manejar registro jurídico-comercial en español e inglés
-- [ ] Adaptar traducción según audiencias México-Estados Unidos
-
-### Tecnologías de Traducción
-- [ ] Usar efectivamente herramientas de traducción automática
-- [ ] Trabajar con traducción híbrida en plataformas como Lilt
-- [ ] Evaluar la calidad de diferentes métodos de traducción
-
-### Posedición Profesional
-- [ ] Realizar posedición light según especificaciones TAUS
-- [ ] Ejecutar posedición full para estándares humanos
-- [ ] Seleccionar el nivel de posedición apropiado para cada proyecto
-
-### Análisis Pragmático
-- [ ] Identificar diferencias pragmáticas español-inglés en textos comerciales
-- [ ] Resolver problemas de equivalencia cultural
-- [ ] Escribir análisis críticos de métodos de traducción
-
 ## Preguntas de Reflexión
 
 Considera estas preguntas mientras avanzas en el curso:
@@ -97,4 +73,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¿Listas y listos para el siguiente desafío?** Continúa con la [Unidad 5: Traducción de Textos Literarios](../unidad5/unidad5-intro.md) para explorar la traducción creativa y las dimensiones artísticas de nuestra profesión.
+**¿Todo listo para el siguiente desafío?** Continúa con la [Unidad 5: Traducción de Textos Literarios](../unidad5/unidad5-intro.md) para explorar la traducción creativa y las dimensiones artísticas de nuestra profesión.

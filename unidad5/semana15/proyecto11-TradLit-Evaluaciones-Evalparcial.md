@@ -10,13 +10,11 @@ nav_order: 4
 
 **Puntos:** 10
 
-**Modalidad:** Individual
-
-**Fecha de entrega:** Domingo, 23 de noviembre a las 11:59pm
+**Modalidad:** Evaluaciones individuales completada dentro de un grupo que ha producido varias traducciones
 
 ## Descripción general
 
-Esta evaluación parcial te invita a ejercer el rol de evaluadora o evaluador de traducciones literarias, aplicando todo lo que has aprendido sobre traducción español-inglés en un contexto profesional real. A diferencia de otros proyectos del curso, **este trabajo debe completarse de manera individual**. Tu perspectiva única como persona que traduce es invaluable para este ejercicio colaborativo de aprendizaje.
+Esta evaluación parcial te invita a ejercer el rol de evaluador de traducciones literarias, aplicando todo lo que has aprendido sobre traducción español-inglés en un contexto profesional real. A diferencia de otros proyectos del curso, **este trabajo debe completarse de manera individual**. Tu perspectiva única como persona que traduce es invaluable para este ejercicio colaborativo de aprendizaje.
 
 ## Objetivos de aprendizaje
 
@@ -30,15 +28,15 @@ Al completar esta evaluación, podrás:
 
 ---
 
-## Parte 1: Preparación de tu carpeta en Teams
+## Parte 1: Preparación para las evaluaciones en grupo
 
 ### Instrucciones para organizar tu trabajo
 
 **Antes de comenzar las evaluaciones**, debes preparar y compartir tu propia traducción:
 
-#### 1. Crear tu carpeta en el canal Trad-Lit
+#### 1. Crea una carpeta que luego puedes compartir en el plataforma de chat del grupo
 
-En el canal **Trad-Lit** de Teams, crea una carpeta con el siguiente formato de nombre:
+En un canal como **Trad-Lit**, crea una carpeta con el siguiente formato de nombre:
 
 ```
 ApellidoAutor TítuloAbreviado - TuNombre
@@ -74,7 +72,7 @@ Una vez que tu carpeta esté completa, crea una **publicación en el canal Trad-
 **Resumen:** [1-2 oraciones describiendo el texto y su importancia]
 **Mayor desafío de traducción:** [Descripción breve del desafío más significativo que enfrentaste al traducir esta obra]
 
-📚 [Enlace a tu carpeta en Teams]
+📚 [Enlace a tu carpeta]
 ```
 
 **Ejemplo de publicación:**
@@ -159,7 +157,7 @@ Este comentario debe abordar:
 
 ### Hoja de trabajo de reflexión
 
-Después de completar las 3 evaluaciones, completa la **hoja de trabajo "Tercer parcial - Evaluaciones de compañeros"** disponible en Teams.
+Después de completar las 3 evaluaciones, completa la **hoja de trabajo "[Tercer parcial - Evaluaciones de compañeros](referencias/Baker_TercerParcial_EvaluacionesDeCompañeros.pdf)"**.
 
 #### Estructura de la hoja de trabajo
 
@@ -292,106 +290,22 @@ Tu comentario final debe ofrecer una evaluación holística:
 
 ### Desglose detallado por evaluación (3 puntos cada una)
 
-**Comentarios específicos (1.5 puntos):**
+**Comentarios específicos (1.5 puntos x 3 evaluaciones = 4.5 puntos):**
 - Excelente: Mínimo 3 comentarios sustantivos, específicos, con razonamiento claro y sugerencias constructivas
 - Satisfactorio: 3 comentarios presentes pero algunos carecen de especificidad o profundidad
 - Básico: Comentarios vagos o superficiales ("buen trabajo", "esto está mal") sin elaboración
 - Insuficiente: Menos de 3 comentarios o comentarios que no aportan valor
 
-**Comentario general (1.5 puntos):**
+**Comentario general (1.5 puntos x 3 evaluaciones = 4.5 puntos):**
 - Excelente: Evaluación holística bien desarrollada que aborda experiencia lectora, voz narrativa, fortalezas principales y áreas de oportunidad con especificidad
 - Satisfactorio: Comentario general presente pero incompleto—omite elementos clave o carece de profundidad
 - Básico: Comentario muy breve o superficial que no ofrece evaluación significativa
 - Insuficiente: Sin comentario general o comentario inadecuado
 
-**Hoja de trabajo (1 punto):**
+**Hoja de trabajo (con un resumen de las 3 evaluaciones - 1 punto):**
 - Completa: Reflexiones sustantivas para cada evaluación + respuestas completas a preguntas generales
 - Parcial: Algunos elementos faltantes o respuestas superficiales
 - Insuficiente: Hoja de trabajo sustancialmente incompleta
-
----
-
-## Estrategias para el éxito
-
-### Antes de comenzar
-
-- ✅ Prepara tu propia carpeta en el canal Trad-Lit con todos los archivos requeridos
-- ✅ Crea tu publicación en el canal con toda la información solicitada
-- ✅ Revisa las traducciones disponibles antes de registrarte
-- ✅ Selecciona textos diversos que te ofrezcan diferentes perspectivas de traducción
-- ✅ Registra tus selecciones en la base de datos antes de que se llenen los espacios
-
-### Durante las evaluaciones
-
-- ✅ Lee cada texto completo antes de comenzar a comentar
-- ✅ Toma notas mientras lees sobre patrones que observas
-- ✅ Revisa qué comentarios ya dejaron otras personas antes de agregar los tuyos
-- ✅ Sé específico—cita pasajes concretos en tus comentarios
-- ✅ Equilibra retroalimentación positiva con sugerencias constructivas
-- ✅ Pregúntate: "¿Este comentario ayudará a quien tradujo a mejorar?"
-
-### Al escribir comentarios
-
-- ✅ Usa la función de comentarios de Word correctamente
-- ✅ Firma cada comentario con tu nombre
-- ✅ Sé respetuoso y constructivo en tu tono
-- ✅ Ofrece alternativas cuando identifiques áreas de oportunidad
-- ✅ Explica tu razonamiento—no solo qué cambiar, sino por qué
-- ✅ Reconoce logros específicos con la misma atención que áreas mejorables
-
-### Al completar la hoja de trabajo
-
-- ✅ Reflexiona honestamente sobre tu proceso de evaluación
-- ✅ Conecta tus observaciones con conceptos del curso
-- ✅ Identifica patrones entre las tres traducciones que evaluaste
-- ✅ Articula claramente qué aprendiste del proceso
-- ✅ Revisa que todas las secciones estén completas antes de entregar
-
-### Gestión de tiempo
-
-- ✅ No dejes todo para última hora—cada evaluación requiere tiempo y atención
-- ✅ Dedica al menos 45-60 minutos por traducción (lectura + comentarios)
-- ✅ Programa tiempo adicional para completar la hoja de trabajo reflexivamente
-- ✅ Revisa tu trabajo antes de entregar para asegurar calidad
-
----
-
-## Preguntas frecuentes
-
-### Sobre la preparación
-
-**P: ¿Qué pasa si trabajé en grupo en la traducción?**  
-R: Todas las personas del grupo deben aparecer como traductoras en tu publicación del canal. Sin embargo, cada persona debe completar las evaluaciones de manera individual.
-
-**P: ¿Puedo evaluar la traducción de mi compañera o compañero de grupo?**  
-R: No, debes seleccionar traducciones de otras personas para mantener la objetividad.
-
-### Sobre la selección
-
-**P: ¿Qué hago si todos los textos que me interesan ya tienen 4 evaluadores?**  
-R: Explora otras opciones—esta es una oportunidad de exponerte a géneros o estilos que no habrías elegido inicialmente. A menudo, estas evaluaciones resultan ser las más instructivas.
-
-**P: ¿Puedo cambiar mi selección después de registrarme?**  
-R: Contacta a tu instructora lo antes posible si necesitas hacer un cambio. Los cambios solo se permiten en circunstancias excepcionales.
-
-### Sobre los comentarios
-
-**P: ¿Qué hago si ya hay muchos comentarios en el documento?**  
-R: Busca aspectos que aún no se hayan abordado. Puedes enfocarte en elementos diferentes: ritmo, registro, consistencia terminológica, efectos literarios, etc.
-
-**P: ¿Está bien estar en desacuerdo con un comentario de otra persona?**  
-R: Sí, pero hazlo respetuosamente. Puedes responder al comentario explicando tu perspectiva alternativa. Las diferencias de opinión enriquecen el aprendizaje.
-
-**P: ¿Qué tan crítico puedo ser?**  
-R: Sé honesto pero constructivo. El objetivo es ayudar a quien tradujo a mejorar, no desalentarle. Equilibra crítica con reconocimiento de fortalezas.
-
-### Sobre la hoja de trabajo
-
-**P: ¿Qué tan extensas deben ser mis reflexiones?**  
-R: Cada reflexión sobre una evaluación debe ser un párrafo sustantivo (150-300 palabras) que aborde todas las preguntas guía.
-
-**P: ¿Las respuestas a las preguntas generales deben estar separadas?**  
-R: Sí, responde cada pregunta general por separado con al menos un párrafo completo para cada una.
 
 ---
 

@@ -50,36 +50,6 @@ Estas competencias te posicionan a la vanguardia de la profesión, preparándote
 
 - **La aplicación de estrategias adecuadas para manejar las diferencias gramaticales** entre español e inglés resulta en traducciones más naturales y efectivas, especialmente crucial en textos técnicos donde la precisión y fluidez deben coexistir.
 
-## Lista de Autoevaluación
-
-Califica tu confianza (escala 1-5) en estas competencias de la Unidad 2:
-
-### Traducción Técnica
-- [ ] Traducir textos sobre inteligencia artificial generativa con precisión terminológica
-- [ ] Adaptar el registro técnico a diferentes audiencias especializadas
-- [ ] Mantener coherencia conceptual en textos técnicos complejos
-
-### Metodología de Corpus y Glosarios
-- [ ] Crear glosarios terminológicos especializados de manera sistemática
-- [ ] Utilizar corpus bilingües para validar equivalencias terminológicas
-- [ ] Aplicar glosarios estratégicamente durante el proceso de traducción
-
-### Contraste Gramatical Avanzado
-- [ ] Resolver diferencias gramaticales específicas de textos técnicos
-- [ ] Adaptar estructuras sintácticas según convenciones del inglés técnico
-- [ ] Lograr naturalidad sin comprometer precisión terminológica
-
-### Traducción Híbrida con IAG
-- [ ] Utilizar Lilt efectivamente para proyectos de traducción profesional
-- [ ] Evaluar críticamente outputs de traducción generados por IAG
-- [ ] Decidir estratégicamente cuándo usar traducción humana vs. híbrida
-- [ ] Optimizar flujos de trabajo que integran herramientas múltiples
-
-### Competencia Profesional
-- [ ] Desempeñarme efectivamente bajo condiciones de traducción cronometrada
-- [ ] Reflexionar críticamente sobre mi proceso y resultados de traducción
-- [ ] Integrar retroalimentación para mejora continua de mis competencias
-
 ## Preguntas de Reflexión
 
 Considera estas preguntas mientras integras tu aprendizaje:
@@ -108,4 +78,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¿Listas y listos para el siguiente desafío?** Continúa con la [Unidad 3: Traducción de Textos Científicos](../unidad3/unidad3-intro.md) para explorar la traducción especializada en cambio climático y sostenibilidad, donde aplicarás tus competencias técnicas a contextos científicos de alta complejidad.
+**¿Todo listo para el siguiente desafío?** Continúa con la [Unidad 3: Traducción de Textos Científicos](../unidad3/unidad3-intro.md) para explorar la traducción especializada en cambio climático y sostenibilidad, donde aplicarás tus competencias técnicas a contextos científicos de alta complejidad.

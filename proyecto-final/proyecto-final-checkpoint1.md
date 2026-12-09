@@ -113,4 +113,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¿Listas y listos para el siguiente paso?** Continúa con el [Checkpoint 2: Especificaciones](proyecto-final-checkpoint2.md) para desarrollar las especificaciones técnicas de tu proyecto.
+**¿Todo listo para el siguiente paso?** Continúa con el [Checkpoint 2: Especificaciones](proyecto-final-checkpoint2.md) para desarrollar las especificaciones técnicas de tu proyecto.

@@ -143,4 +143,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¿Listas y listos para tu proyecto final?** Comienza con las [Instrucciones Generales del Proyecto](proyecto-final-instrucciones.md) para entender el proceso completo.
+**¿Todo listo para tu proyecto final?** Comienza con las [Instrucciones Generales del Proyecto](proyecto-final-instrucciones.md) para entender el proceso completo.

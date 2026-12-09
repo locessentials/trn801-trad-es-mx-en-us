@@ -120,4 +120,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¿Listas y listos para la entrega final?** Revisa las [Instrucciones de Entrega Final](proyecto-final-entrega.md) para compilar todos los componentes de tu proyecto.
+**¿Todo listo para la entrega final?** Revisa las [Instrucciones de Entrega Final](proyecto-final-entrega.md) para compilar todos los componentes de tu proyecto.

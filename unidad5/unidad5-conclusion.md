@@ -45,30 +45,6 @@ Este conocimiento corona tu formación en traducción inversa y representa la s�
 
 - **Es esencial mantener principios éticos**, comprender el género literario y establecer criterios de calidad específicos para cada contexto de traducción.
 
-## Lista de Autoevaluación
-
-Califica tu confianza (escala 1-5) en estas competencias de la Unidad 5:
-
-### Traducción Literaria
-- [ ] Traducir textos literarios mexicanos para audiencias estadounidenses
-- [ ] Preservar estilo y voz cultural en traducción inversa
-- [ ] Aplicar técnicas de escritura creativa en traducción profesional
-
-### Competencia Profesional
-- [ ] Comprender el trabajo de traductores literarios especializados
-- [ ] Identificar oportunidades en el mercado de traducción literaria
-- [ ] Aplicar técnicas profesionales de traductores reconocidos
-
-### Ética Profesional
-- [ ] Aplicar principios éticos en traducción literaria
-- [ ] Considerar responsabilidades específicas de la traducción inversa
-- [ ] Actuar según códigos profesionales de asociaciones internacionales
-
-### Evaluación y Retroalimentación
-- [ ] Evaluar críticamente traducciones literarias
-- [ ] Proporcionar retroalimentación constructiva a colegas
-- [ ] Aplicar criterios de calidad específicos para textos literarios
-
 ## Preguntas de Reflexión
 
 Considera estas preguntas mientras te preparas para el proyecto final:
@@ -96,4 +72,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¿Listas y listos para el desafío final?** Continúa con el [Proyecto Final](../proyecto-final/proyecto-final-intro.md) para demostrar la síntesis completa de todas las competencias de traducción inversa desarrolladas a lo largo del curso.
+**¿Todo listo para el desafío final?** Continúa con el [Proyecto Final](../proyecto-final/proyecto-final-intro.md) para demostrar la síntesis completa de todas las competencias de traducción inversa desarrolladas a lo largo del curso.

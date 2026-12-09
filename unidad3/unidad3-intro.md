@@ -78,4 +78,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¿Listas y listos para comenzar?** Inicia con la [Semana 7: Traducción Científica y Reportes de Seguimiento](semana7/semana7-intro.md) para dominar las competencias avanzadas en traducción colaborativa de textos científicos.
+**¿Todo listo para comenzar?** Inicia con la [Semana 7: Traducción Científica y Reportes de Seguimiento](semana7/semana7-intro.md) para dominar las competencias avanzadas en traducción colaborativa de textos científicos.

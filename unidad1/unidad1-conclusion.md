@@ -43,30 +43,6 @@ Este conocimiento servirá como base sólida para las siguientes unidades del cu
 
 - **La traducción profesional requiere estrategias específicas** que van más allá de la traducción literal, considerando las diferencias estructurales entre español e inglés.
 
-## Lista de Autoevaluación
-
-Califica tu confianza (escala 1-5) en estas competencias de la Unidad 1:
-
-### Fundamentos Profesionales
-- [ ] Identificar oportunidades laborales en traducción inversa
-- [ ] Justificar la importancia profesional de la traducción español-inglés
-- [ ] Comprender el mercado de traducción en contexto México-Estados Unidos
-
-### Especificaciones Técnicas
-- [ ] Aplicar parámetros de Tranquality en proyectos de traducción
-- [ ] Utilizar normas ASTM F2575 para práctica profesional
-- [ ] Adaptar especificaciones a diferentes tipos de texto
-
-### Competencia Lingüística
-- [ ] Resolver diferencias morfosintácticas español-inglés
-- [ ] Aplicar estrategias de traducción apropiadas para textos generales
-- [ ] Evaluar la calidad de traducciones según marcos profesionales
-
-### Traducción Aplicada
-- [ ] Traducir documentos informativos del ámbito migratorio
-- [ ] Manejar documentos personales para procesos de inmigración
-- [ ] Producir traducciones que cumplan estándares profesionales
-
 ## Preguntas de Reflexión
 
 Considera estas preguntas mientras avanzas en el curso:
@@ -94,4 +70,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¿Listas y listos para el siguiente desafío?** Continúa con la [Unidad 2: Traducción de Textos Técnicos](../unidad2/unidad2-intro.md) para explorar la traducción especializada en inteligencia artificial generativa y tecnologías de traducción híbrida.
+**¿Todo listo para el siguiente desafío?** Continúa con la [Unidad 2: Traducción de Textos Técnicos](../unidad2/unidad2-intro.md) para explorar la traducción especializada en inteligencia artificial generativa y tecnologías de traducción híbrida.

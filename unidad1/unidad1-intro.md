@@ -80,4 +80,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¿Listas y listos para comenzar?** Inicia con la [Semana 1: Fundamentos de la Traducción Inversa](semana1/semana1-intro.md) para dominar los conceptos fundamentales de la traducción profesional español-inglés.
+**¿Todo listo para comenzar?** Inicia con la [Semana 1: Fundamentos de la Traducción Inversa](semana1/semana1-intro.md) para dominar los conceptos fundamentales de la traducción profesional español-inglés.

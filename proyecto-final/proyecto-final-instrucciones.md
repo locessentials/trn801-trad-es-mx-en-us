@@ -152,4 +152,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¿Listas y listos para comenzar?** Procede al [Checkpoint 1: Selección de Texto](proyecto-final-checkpoint1.md) para dar el primer paso en tu proyecto final.
+**¿Todo listo para comenzar?** Procede al [Checkpoint 1: Selección de Texto](proyecto-final-checkpoint1.md) para dar el primer paso en tu proyecto final.

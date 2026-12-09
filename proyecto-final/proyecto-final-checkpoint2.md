@@ -84,4 +84,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¿Listas y listos para el siguiente paso?** Continúa con el [Checkpoint 3: Corpus](proyecto-final-checkpoint3.md) para desarrollar tus textos de referencia.
+**¿Todo listo para el siguiente paso?** Continúa con el [Checkpoint 3: Corpus](proyecto-final-checkpoint3.md) para desarrollar tus textos de referencia.

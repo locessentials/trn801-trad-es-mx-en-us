@@ -45,30 +45,6 @@ Este conocimiento te posiciona para participar en proyectos de traducción cient
 
 - **Este proceso de evaluación también ayuda a mejorar las habilidades de traducción** al desarrollar una mayor conciencia de los tipos de errores más comunes y sus soluciones.
 
-## Lista de Autoevaluación
-
-Califica tu confianza (escala 1-5) en estas competencias de la Unidad 3:
-
-### Traducción Científica
-- [ ] Traducir textos sobre cambio climático manteniendo precisión conceptual
-- [ ] Utilizar corpus especializados para validación terminológica
-- [ ] Crear glosarios técnicos para proyectos científicos
-
-### Marco MQM y Evaluación
-- [ ] Aplicar tipologías MQM apropiadas para diferentes tipos de texto
-- [ ] Clasificar errores de traducción según estándares internacionales
-- [ ] Desarrollar consenso con otros evaluadores sobre clasificación de errores
-
-### Herramientas Profesionales
-- [ ] Utilizar Label Studio para etiquetado profesional de contenido
-- [ ] Implementar metodologías de control de calidad sistemático
-- [ ] Participar en procesos de armonización de criterios
-
-### Contraste Lingüístico
-- [ ] Aplicar normas de puntuación español-inglés en textos científicos
-- [ ] Adaptar presentación tipográfica según audiencias específicas
-- [ ] Resolver diferencias estilísticas entre sistemas lingüísticos
-
 ## Preguntas de Reflexión
 
 Considera estas preguntas mientras avanzas en el curso:
@@ -96,4 +72,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¿Listas y listos para textos especializados?** Continúa con la [Unidad 4: Traducción de Textos Especializados](../unidad4/unidad4-intro.md) para explorar documentos gubernamentales emitidos para adelantar las relaciones internacionales y desarrollar competencias en traducción jurídica especializada.
+**¿Todo listo para textos especializados?** Continúa con la [Unidad 4: Traducción de Textos Especializados](../unidad4/unidad4-intro.md) para explorar documentos gubernamentales emitidos para adelantar las relaciones internacionales y desarrollar competencias en traducción jurídica especializada.

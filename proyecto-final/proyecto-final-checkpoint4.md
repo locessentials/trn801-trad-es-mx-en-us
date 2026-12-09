@@ -39,11 +39,6 @@ Incluye términos que:
 
 | Term - ES | Definición | Fuente | Notas | Term - EN | Definición | Fuente | Notas |
 |-----------|------------|---------|--------|-----------|------------|---------|--------|
-
-### Ejemplo de Entrada
-
-| Term - ES | Definición | Fuente | Notas | Term - EN | Definición | Fuente | Notas |
-|-----------|------------|---------|--------|-----------|------------|---------|--------|
 | traducción | acto de... | Autor | ABC | translation | act of... | Author | XYZ |
 
 ## Contenido de Cada Campo
@@ -128,4 +123,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¿Listas y listos para el paso final?** Continúa con el [Checkpoint 5: Traducción + Observaciones](proyecto-final-checkpoint5.md) para completar tu proyecto.
+**¿Todo listo para el paso final?** Continúa con el [Checkpoint 5: Traducción + Observaciones](proyecto-final-checkpoint5.md) para completar tu proyecto.
