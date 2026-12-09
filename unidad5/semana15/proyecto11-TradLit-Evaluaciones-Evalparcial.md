@@ -153,39 +153,43 @@ Este comentario debe abordar:
 
 ---
 
-## Parte 4: Documentación de tu trabajo
+## Parte 4: documentación de tu trabajo
 
 ### Hoja de trabajo de reflexión
 
-Después de completar las 3 evaluaciones, completa la **hoja de trabajo "[Evaluaciones de compañeros](referencias/Plantilla_EvaluacionesDeCompañeros.zip)"**.
+Después de completar las 3 evaluaciones, completa la **hoja de trabajo "Evaluaciones de compañeros"**.
+
+![Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background ]({{ '/images/UIC_ClassCover-AsCircle.png' | relative_url }}){: .tip-circle }
+
+La **hoja de trabajo "Evaluaciones de compañeros"** es una plantilla con la que tienes que trabajar para esta tarea. Asegúrate de rellenar todo en la plantilla, ya que entregar un documento completo vale en tu nota para esta tarea.
+
+**[Accede la plantilla para tu tarea](referencias/Plantilla_EvaluacionesDeCompañeros.zip)**
+
+<span class="clear"></span>
 
 #### Estructura de la hoja de trabajo
 
-Para cada una de las 3 evaluaciones:
+Para cada una de las 3 evaluaciones, hay que responder con la siguiente información.
 
-**Información básica:**
-- Nombre de quien tradujo
-- Título del texto evaluado
+**Información básica:**  
+- Nombre(s) de quienes tradujeron
+- Título del proyecto evaluado
 
-**Reflexión sobre los comentarios** (párrafo extenso que aborde):
+**Reflexión sobre los comentarios** (párrafo de no más que 7 oraciones que aborde):
 
-1. **Patrones observados:** ¿Qué aspectos específicos llamaron tu atención repetidamente en esta traducción? ¿Por qué decidiste enfocarte en esos elementos?
-
-2. **Criterios de evaluación:** ¿Qué criterios utilizaste para evaluar la calidad global del texto? ¿Cómo determinaste qué aspectos eran fortalezas y cuáles eran áreas de oportunidad?
-
-3. **Fortalezas identificadas:** ¿Cuáles fueron los logros más significativos de esta traducción? ¿Qué hizo que funcionara bien?
-
-4. **Áreas de oportunidad:** ¿Qué aspectos podrían mejorarse? ¿Por qué identificaste esos elementos específicamente?
-
-5. **Impacto de tu retroalimentación:** ¿Cómo podrían tus observaciones ayudar a quien tradujo a mejorar su práctica?
-
-6. **Tu aprendizaje:** ¿Qué aprendiste al analizar estos elementos específicos de la traducción?
+1. **Patrones observados:** ¿qué aspectos específicos llamaron tu atención repetidamente en este proyecto? ¿por qué decidiste enfocarte en esos elementos?
+2. **Criterios de evaluación:** ¿qué criterios utilizaste para evaluar la calidad del proyecto? ¿cómo determinaste qué aspectos eran fortalezas y cuáles eran áreas de oportunidad?
+3. **Fortalezas identificadas:** ¿cuáles fueron los logros más significativos de este proyecto? ¿qué aspectos funcionaron especialmente bien?
+4. **Áreas de oportunidad:** ¿qué aspectos podrían mejorarse? ¿por qué identificaste esos elementos específicamente?
+5. **Impacto de tu retroalimentación:** ¿cómo podrían tus observaciones ayudar a quienes tradujeron a mejorar su práctica profesional?
+6. **Tu aprendizaje:** ¿qué aprendiste al analizar este proyecto que puedes aplicar a tu propio trabajo de traducción?
 
 #### Preguntas generales (al final de la hoja)
 
-**Pregunta 1:** ¿Cuáles fueron los desafíos más comunes que observaste en las traducciones que evaluaste?
+También hay que responder a estas dos preguntas generales al final de la hoja.
 
-**Pregunta 2:** ¿Qué aprendiste al evaluar las traducciones de tus compañeras y compañeros que te será útil para tus propias traducciones futuras?
+- **Pregunta 1:** ¿cuáles fueron los desafíos más comunes que observaste en los proyectos que evaluaste? ¿cómo se relacionan estos desafíos con los conceptos del curso?
+- **Pregunta 2:** ¿qué aprendiste al evaluar los proyectos de tus compañeras y compañeros que te será útil para tus propios proyectos de traducción futuros?
 
 ### Entrega de la hoja de trabajo
 
@@ -238,7 +242,7 @@ Comenta sobre elementos estilísticos:
 - **Imágenes:** "Esta traducción de la metáfora visual es ingeniosa—funciona en inglés sin sonar forzada."
 - **Ritmo:** "El ritmo rápido de este diálogo captura la urgencia del original."
 
-### Comentario general: Elementos clave
+### Comentario general: elementos clave
 
 Tu comentario final debe ofrecer una evaluación holística:
 
@@ -269,10 +273,10 @@ Tu comentario final debe ofrecer una evaluación holística:
 
 ### Ejemplos de comentarios generales efectivos
 
-**Ejemplo 1 - Equilibrado y constructivo:**
+**Ejemplo 1 - equilibrado y constructivo:**
 > "Esta traducción captura efectivamente la melancolía del cuento original con elecciones léxicas evocativas y un ritmo contemplativo. La voz de la narradora adolescente suena auténtica en inglés—particularmente impresionante en los diálogos. Las referencias culturales están bien manejadas, con suficiente contexto para lectores angloparlantes sin sobreexplicación. El mayor logro es mantener la ambigüedad poética del final. Sin embargo, algunos pasajes en la mitad del texto se vuelven sintácticamente complejos de manera que entorpece el flujo. Simplificar esas estructuras sin perder matices fortalecería la fluidez general. En conjunto, una traducción sólida que honra el espíritu del original." - [Tu nombre]
 
-**Ejemplo 2 - Enfocado en logros específicos:**
+**Ejemplo 2 - enfocado en logros específicos:**
 > "Lo más impresionante de esta traducción es cómo maneja el humor. El juego de palabras que depende de doble sentido en español se transformó creativamente en un juego de palabras equivalente en inglés—eso requiere verdadera destreza. El tono satírico se mantiene consistente, y las referencias a la burocracia universitaria mexicana se adaptaron inteligentemente para ser comprensibles sin notas al pie. Hay algunas inconsistencias menores en tiempo verbal en los últimos párrafos que merecen revisión, pero no afectan significativamente la experiencia lectora. Esta traducción demuestra comprensión profunda tanto del texto como de ambas culturas." - [Tu nombre]
 
 ---
@@ -283,29 +287,29 @@ Tu comentario final debe ofrecer una evaluación holística:
 
 | **Componente** | **Descripción** | **Puntos** |
 |----------------|-----------------|------------|
-| **Evaluación 1** | Calidad y profundidad de comentarios específicos (mín. 3) + comentario general completo y reflexivo | 3 puntos |
-| **Evaluación 2** | Calidad y profundidad de comentarios específicos (mín. 3) + comentario general completo y reflexivo | 3 puntos |
-| **Evaluación 3** | Calidad y profundidad de comentarios específicos (mín. 3) + comentario general completo y reflexivo | 3 puntos |
+| **Evaluación 1** | Calidad y profundidad de comentarios específicos (mín. 2) + comentario general completo y reflexivo | 3 puntos |
+| **Evaluación 2** | Calidad y profundidad de comentarios específicos (mín. 2) + comentario general completo y reflexivo | 3 puntos |
+| **Evaluación 3** | Calidad y profundidad de comentarios específicos (mín. 2) + comentario general completo y reflexivo | 3 puntos |
 | **Hoja de trabajo** | Reflexiones completas para cada evaluación + respuestas a preguntas generales | 1 punto |
 
 ### Desglose detallado por evaluación (3 puntos cada una)
 
-**Comentarios específicos (1.5 puntos x 3 evaluaciones = 4.5 puntos):**
-- Excelente: Mínimo 3 comentarios sustantivos, específicos, con razonamiento claro y sugerencias constructivas
-- Satisfactorio: 3 comentarios presentes pero algunos carecen de especificidad o profundidad
-- Básico: Comentarios vagos o superficiales ("buen trabajo", "esto está mal") sin elaboración
-- Insuficiente: Menos de 3 comentarios o comentarios que no aportan valor
+**Comentarios específicos (1 punto por comentario, 2 comentarios requeridos x 3 evaluaciones = 6 puntos):**
+- Excelente: mínimo 2 comentarios sustantivos, específicos, con razonamiento claro y sugerencias constructivas
+- Satisfactorio: 2 comentarios presentes pero algunos carecen de especificidad o profundidad
+- Básico: comentarios vagos o superficiales ("buen trabajo", "esto está mal") sin elaboración
+- Insuficiente: menos de 2 comentarios o comentarios que no aportan valor
 
-**Comentario general (1.5 puntos x 3 evaluaciones = 4.5 puntos):**
-- Excelente: Evaluación holística bien desarrollada que aborda experiencia lectora, voz narrativa, fortalezas principales y áreas de oportunidad con especificidad
-- Satisfactorio: Comentario general presente pero incompleto—omite elementos clave o carece de profundidad
-- Básico: Comentario muy breve o superficial que no ofrece evaluación significativa
-- Insuficiente: Sin comentario general o comentario inadecuado
+**Comentario general (1 punto por comentario x 3 evaluaciones = 3 puntos):**
+- Excelente: evaluación holística bien desarrollada que aborda experiencia lectora, voz narrativa, fortalezas principales y áreas de oportunidad con especificidad
+- Satisfactorio: comentario general presente pero incompleto, omite elementos clave o carece de profundidad
+- Básico: comentario muy breve o superficial que no ofrece evaluación significativa
+- Insuficiente: sin comentario general o comentario inadecuado
 
-**Hoja de trabajo (con un resumen de las 3 evaluaciones - 1 punto):**
-- Completa: Reflexiones sustantivas para cada evaluación + respuestas completas a preguntas generales
-- Parcial: Algunos elementos faltantes o respuestas superficiales
-- Insuficiente: Hoja de trabajo sustancialmente incompleta
+**Hoja de trabajo (con tu resumen de las 3 evaluaciones y tus observaciones generales del proceso - 1 punto):**
+- Completa: reflexiones sustantivas para cada evaluación + respuestas completas a preguntas generales
+- Parcial: algunos elementos faltantes o respuestas superficiales
+- Insuficiente: hoja de trabajo sustancialmente incompleta
 
 ---
 
