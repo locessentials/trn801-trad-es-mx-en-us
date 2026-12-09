@@ -9,9 +9,8 @@ nav_order: 2
 
 Para esta primera fase de tu proyecto, seleccionarás el texto fuente que traducirás durante el semestre. Como esta decisión es fundamental para el éxito de tu proyecto, ya que determinará el alcance, la complejidad, y las oportunidades de aprendizaje de todo tu trabajo final, hay que escribir una breve justificación sobre tu elección para esta tarea.
 
-**Objetivos específicos**
-
-Al completar este checkpoint, habrás:
+**Objetivos**  
+Al completar este checkpoint, habrás:  
 - Identificado un texto apropiado para traducción profesional español-inglés
 - Demostrado criterio profesional en la selección de proyectos
 - Establecido las bases para el desarrollo de tu portafolio de traducción

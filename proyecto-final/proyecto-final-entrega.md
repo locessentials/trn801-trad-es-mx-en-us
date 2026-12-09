@@ -7,13 +7,10 @@ nav_order: 7
 
 # Entrega final del proyecto
 
-## Descripción
-
 La entrega final representa la compilación profesional de todos los componentes de tu proyecto de traducción. Esta entrega demuestra tu dominio completo del proceso de traducción inversa español-inglés y constituye una muestra de trabajo profesional para tu portafolio.
 
-## Objetivos
-
-Al completar la entrega final, habrás:
+**Objetivos**  
+Al completar la entrega final, habrás:  
 - Compilado todos los componentes del proyecto en un paquete profesional
 - Incorporado retroalimentación recibida durante el semestre
 - Refinado tu trabajo para presentación profesional

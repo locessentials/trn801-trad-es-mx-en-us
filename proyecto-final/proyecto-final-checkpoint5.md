@@ -7,13 +7,10 @@ nav_order: 6
 
 # Checkpoint 5: traducción y observaciones
 
-## Descripción de la Actividad
-
 En esta fase, realizarás la traducción de tu texto fuente y escribirás observaciones reflexivas sobre tu proceso de toma de decisiones. Este checkpoint integra todo tu trabajo del semestre: especificaciones, corpus y glosario.
 
-## Objetivos Específicos
-
-Al completar este checkpoint, habrás:
+**Objetivos**  
+Al completar este checkpoint, habrás:  
 - Producido una traducción profesional que cumple con tus especificaciones
 - Reflexionado críticamente sobre tu proceso de traducción
 - Integrado todas las competencias desarrolladas durante el curso

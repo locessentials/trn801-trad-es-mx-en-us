@@ -7,13 +7,10 @@ nav_order: 4
 
 # Checkpoint 3: corpus
 
-## Descripción de la Actividad
-
 Para esta tercera fase de tu proyecto, seleccionarás un corpus inicial muy pequeño de carácter bilingüe que servirá como referencia para el uso de terminología y convenciones lingüísticas en tu traducción. Este corpus te proporcionará modelos profesionales para tu área temática específica.
 
-## Objetivos Específicos
-
-Al completar este checkpoint, habrás:
+**Objetivos**  
+Al completar este checkpoint, habrás:  
 - Compilado textos de referencia apropiados para tu área temática
 - Demostrado comprensión del contexto profesional de tu texto fuente
 - Establecido recursos para consulta terminológica y estilística durante la traducción

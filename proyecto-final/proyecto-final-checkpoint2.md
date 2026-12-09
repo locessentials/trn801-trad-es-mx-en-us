@@ -7,13 +7,10 @@ nav_order: 3
 
 # Checkpoint 2: especificaciones
 
-## Descripción de la Actividad
-
 Para esta segunda fase de tu proyecto, redactarás las especificaciones técnicas para la traducción de tu texto original que haya sido aprobado por el profesorado. Este paso es fundamental para establecer los parámetros que guiarán todo el proceso de traducción y asegurarán la calidad profesional de tu trabajo final.
 
-## Objetivos Específicos
-
-Al completar este checkpoint, habrás:
+**Objetivos**  
+Al completar este checkpoint, habrás:  
 - Aplicado los parámetros estandarizados de Tranquality a tu proyecto específico
 - Definido claramente la audiencia meta y el propósito de tu traducción
 - Establecido las especificaciones técnicas que guiarán tu trabajo de traducción

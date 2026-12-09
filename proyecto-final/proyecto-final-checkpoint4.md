@@ -7,13 +7,10 @@ nav_order: 5
 
 # Checkpoint 4: glosario
 
-## Descripción de la Actividad
-
 Para esta cuarta fase de tu proyecto, crearás un glosario bilingüe inicial que refleje la terminología importante utilizada en tu documento original y la terminología relacionada que necesitas entender para traducir tu documento, aunque no se mencione explícitamente en tu texto original.
 
-## Objetivos Específicos
-
-Al completar este checkpoint, habrás:
+**Objetivos**  
+Al completar este checkpoint, habrás:  
 - Identificado y documentado la terminología clave de tu área temática
 - Establecido correspondencias terminológicas precisas entre español e inglés
 - Creado una base de datos profesional para consulta durante la traducción

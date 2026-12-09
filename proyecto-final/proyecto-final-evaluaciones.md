@@ -7,9 +7,8 @@ nav_order: 8
 
 # Proyecto final: la evaluación de tu trabajo
 
-## Resumen de la Evaluación
-
 El proyecto final se evalúa a través de **cinco checkpoints** y **una entrega final** que pueden distribuir a lo largo del semestre.
+
 ## Distribución de Puntos
 
 | Checkpoint | Componente | Puntos | Criterios de la Evaluación |
