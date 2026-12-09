@@ -36,4 +36,4 @@ Después de establecer el esquema en la primavera de 2025, se diseñó este wiki
 
 ---
 
-**¿Todo listo para el primero desafío?** Comienza con la [Unidad 1: Traducción Inversa y Textos Generales](../unidad1/unidad1-intro.md) para iniciar tu viaje en la traducción profesional inversa español-inglés.
+**¿Todo listo para el primero desafío?** Comienza con la [Unidad 1: Traducción inversa y textos generales](../unidad1/unidad1-intro.md) para iniciar tu viaje en la traducción profesional inversa español-inglés.

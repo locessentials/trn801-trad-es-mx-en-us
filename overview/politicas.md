@@ -100,4 +100,4 @@ En este curso la mayoría de las tareas son individuales y debes entregar trabaj
 
 ---
 
-**Siguiente:** Descubre [Cómo Usar estos Contenidos](cómo-usar.md) para aprovechar al máximo estos materiales compatibles con IAG.
+**Siguiente:** Descubre [Cómo usar estos contenidos](cómo-usar.md) para aprovechar al máximo estos materiales compatibles con IAG.
