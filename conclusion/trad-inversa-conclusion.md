@@ -8,7 +8,7 @@ nav_order: 9
 
 ## ¡Felicitaciones!
 
-**¡Felicitaciones por completar Traducción Inversa A > B (Español > Inglés)!** Has navegado exitosamente un recorrido integral de 17 semanas que te ha transformado de estudiante de traducción en un profesional competente equipado con habilidades especializadas para el mercado global de la traducción inversa.
+**¡Felicitaciones por completar Traducción Inversa A>B (ESP-MEX>ENG-USA)!** Has navegado exitosamente un recorrido integral de 17 semanas que te ha transformado de estudiante de traducción en un profesional competente equipado con habilidades especializadas para el mercado global de la traducción inversa.
 
 Tu finalización de este curso representa no solo un logro académico, sino el desarrollo de competencias prácticas del mundo real que te servirán a lo largo de tu carrera como traductor profesional especializado en la dirección español-inglés.
 
@@ -124,6 +124,6 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¡Felicitaciones!** Has completado exitosamente Traducción Inversa A > B y estás listo para aplicar tus habilidades integrales de traducción en contextos profesionales. Continúa construyendo tu experiencia a través de la práctica del mundo real y el desarrollo profesional continuo.
+**¡Felicitaciones!** Has completado exitosamente Traducción Inversa A>B y ahora puedes aplicar tus habilidades integrales de traducción en contextos profesionales. Continúa construyendo tu experiencia a través de la práctica del mundo real y el desarrollo profesional.
 
-**Siguiente:** Visita la [Bibliografía](bibliografia.md) para repasar los recursos y las lecturas recomendadas del curso.
+**Siguiente:** Visita la [Bibliografía](../bibliografia.md) para repasar los recursos y las lecturas recomendadas del curso.
