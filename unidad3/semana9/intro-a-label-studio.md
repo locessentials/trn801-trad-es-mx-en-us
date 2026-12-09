@@ -8,13 +8,15 @@ nav_order: 2
 
 # Introducción a Label Studio
 
-Label Studio es un entorno de anotación profesional de código abierto que profesionales utilizan para anotar los datos que se emplean para entrenar modelos de lenguaje grandes (LLMs). Durante la clase, seguirán a la profesora mientras demuestra cómo crear y anotar (evaluar) proyectos en Label Studio.
+Label Studio es un entorno de anotación profesional de código abierto que profesionales utilizan para anotar los datos que se emplean para entrenar modelos de lenguaje grandes (LLMs). Durante esta semana, aprenderán cómo crear y anotar (evaluar) proyectos en Label Studio.
 
 ## Obtener Acceso a Label Studio
 
-Se les ha proporcionado un enlace privado en Teams para acceder a la plataforma Label Studio. Por favor, sigan ese enlace y creen su cuenta en Label Studio.
+Si te interesa trabajar con Label Studio y no tienes access (incluso si quieres acceso para una clase completo), puedes [ponerte en contacto](mailto:alaina@locessentials.com), y podemos añadirte (y tu grupo) a nuestra instancia privada completa de Label Studio. 
 
-**Nota importante sobre el acceso:** El enlace de invitación les da acceso a la instancia privada completa de Label Studio de la profesora. Por favor, tengan cuidado de no cambiar ninguna configuración importante ni eliminar ningún proyecto una vez que entren al sistema. Si se elimina un proyecto antes de que todas las personas lo hayan completado, todas y todos tendremos que volver a hacer nuestro trabajo. Además, registren sus contraseñas cuidadosamente. No hay forma de que recuperen su cuenta si pierden su contraseña. Pueden comunicarse con la instructora para restablecer su contraseña, y si ella no está disponible para eso, simplemente tendrán que crear una cuenta nueva.
+Si te proporcionamos acceso, por favor, ten cuidado de no cambiar ninguna configuración importante ni eliminar ningún proyecto una vez que entren al sistema. Si se elimina un proyecto antes de que todas las personas lo hayan completado, toda persona tendrá que volver a hacer nuestro trabajo. Además, registre tu contraseñas cuidadosamente. No hay forma de que recuperen tu cuenta si pierdes tu contraseña. Puedes comunicarse con tu instructor para restablecer tu contraseña, y si no está disponible, simplemente tendrás que crear una cuenta nueva.
+
+Mientras trabajas en Label Studio, te servirá tener esta breve guía sobre [cómo usar Label Studio](https://loc401.locessentials.com/#content/esp-mex/anotación-de-errores.md).
 
 ## Entrenamiento Tecnológico
 
@@ -156,6 +158,7 @@ Label Studio está diseñado para evaluar la calidad de la traducción, no la ca
 - [Marco MQM del curso](../../unidad2/semana4/marco-mqm.md)
 
 ### Archivos de Apoyo
+
 Todos los archivos de apoyo para la Semana 9, incluyendo la configuración de la interfaz de etiquetado y materiales de referencia, están disponibles en Teams: **Week 9 Error Annotation Support Files**
 
 ## Preparación para la Evaluación Real

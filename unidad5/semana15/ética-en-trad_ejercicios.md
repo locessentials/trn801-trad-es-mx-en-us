@@ -16,25 +16,6 @@ Esta actividad te prepara para escribir tu propio Código de Ética para la trad
 
 ---
 
-## Instrucciones generales
-
-### Trabajo en el cuaderno compartido de Teams
-
-Todas las actividades se completarán en el cuaderno compartido de Teams de la clase. Sigue estos pasos:
-
-**Crear tu sección del cuaderno**
-1. Haz clic en **+ Agregar sección** en el cuaderno
-2. Nombra tu sección según tu(s) nombre(s)
-3. Cambia el color de la pestaña si lo deseas
-
-**Copiar las plantillas**
-1. Haz clic derecho en las páginas de plantilla en la sección "Template"
-2. Selecciona **Mover/Copiar**
-3. Copia las páginas a tu sección
-4. Completa las actividades según las instrucciones
-
----
-
 ## Parte 1: Reflexión sobre textos de ética en traducción
 
 ### Lectura de Baker: "Beyond equivalence: ethics and morality"
@@ -111,11 +92,9 @@ Busca un código de ética de un campo relacionado con la traducción (subtitula
 
 ### Instrucciones para Parte 3
 
-1. Copia la página **"Example Code"** de la sección Template a tu sección
-2. Busca un código de ética de un campo relacionado
-   - **Importante**: No puedes compartir un código que otro grupo ya haya compartido
-   - Revisa el trabajo de otras personas en el cuaderno antes de elegir
-3. Completa todos los campos de la plantilla:
+1. Busca un código de ética de un campo relacionado
+   - **Importante**: No puedes compartir un código que otro grupo ya haya compartido (si estás en una clase)
+2. Documenta los datos sobre el código:
    - Título del código
    - Fecha de publicación
    - Autores/organizaciones
@@ -145,7 +124,7 @@ Busca códigos que:
 
 ## Parte 4: Reflexión final sobre códigos de ética
 
-Después de completar las Partes 1-3, responde estas preguntas de reflexión final en tu página "Worksheet":
+Después de completar las Partes 1-3, responde estas preguntas de reflexión final:
 
 1. ¿Crees que es necesario seguir códigos de ética en nuestro trabajo como traductores/as? ¿Son útiles los códigos que examinaste?
 
@@ -168,14 +147,6 @@ Prepárate para compartir brevemente tu trabajo con la clase:
 - Baker, M. (2011). "Beyond equivalence: ethics and morality" en *In Other Words*
 - Códigos de ética de ATA (2010, 2022)
 - Código de ética de OMT
-
-### Exploración adicional
-
-Si deseas profundizar tu comprensión de ética en traducción, considera estos recursos opcionales:
-
-- TBD
-- TBD
-- TBD
 
 ---
 

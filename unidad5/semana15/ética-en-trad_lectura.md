@@ -86,48 +86,6 @@ En noviembre de 2021 publiqué un "Code of Professional Conduct of Localization 
 - [Code of Ethics and Professional Conduct for Localization Management](https://alainambrandt.locessentials.com/code-of-ethics-and-professional-conduct-for-localization-management/#more-118)
 - [Localizer's Code of Conduct](https://alainambrandt.locessentials.com/localizers-code-of-conduct/)
 
-### Cobertura de Prensa
-- [Creating Code of Ethics for Localizers](https://www.middlebury.edu/institute/advancing-your-career/career-guide/creating-code-ethics-localizers) - Artículo de Middlebury Institute
-- [Creating the Localizer’s Code of Conduct](https://web.archive.org/web/20221006072420/https://www.gala-global.org/knowledge-center/professional-development/articles/creating-localizers-code-conduct) - Artículo de GALA
-
-## Mi Código de Ética como Profesora
-
-Como instructora, solo me ha parecido justo compartir mi código de ética personal si les pido a mis estudiantes que escriban y compartan sus propios códigos personales. Una actividad que pueden completar en este módulo es escribir su código de traducción personal. Como ejemplo, he incluido a continuación el código que escribí y compartí con mis estudiantes al final de mi primer semestre enseñando formalmente traducción y localización. Lo escribí originalmente en 2018 y lo he revisado ahora - los códigos personales, como los profesionales, evolucionan con el tiempo y la experiencia.
-
-```
-Código de Conducta Personal Cómo Profesora
-
-Como profesora, solemnemente juro que…
-
-Aprenderé a escribir instrucciones que sean fáciles de descifrar…
-No complicaré innecesariamente proyectos y tareas.
-Impulsaré a mis estudiantes a producir mucho arte malo,
-sabiendo que el arte producido una y otra vez
-pasa de malo a mejor y mejor en el acto de repetición (Chris Do).
-Aun así, asignaré un volumen de trabajo que sea realista.
-Me quitaré del camino de mis estudiantes cuando sea mejor hacerlo.
-Les daré el micrófono a mis estudiantes.
-Me involucraré en la colaboración con mis estudiantes y
-me sentiré cómoda existiendo dentro de la ambigüedad del proceso de aprendizaje.
-Escucharé la posibilidad en la digestión de nuevas ideas
-en lugar de crecer temerosa de la incertidumbre (Adam Kahane).
-Seré radicalmente sincera, al importarme personalmente y estar abierta
-a recibir mucha retroalimentación radicalmente sincera sobre mi desempeño
-como instructora (Kim Scott).
-Compartiré experiencias profesionales desafiantes (es decir, dolorosas) en mi enseñanza,
-si eso permitirá que mis estudiantes eviten cometer los mismos errores que yo cometí.
-Enfatizaré la importancia de leer la letra pequeña.
-Enfatizaré la importancia de leer la letra pequeña.
-Enfatizaré la importancia de leer la letra pequeña.
-Daré lo mejor de mí, y haré lo que sea realista. No romantizaré el exceso de trabajo.
-Les daré a mis estudiantes la experiencia educativa que merecen.
-También soy humana, imperfecta y muy ocupada en el asunto de sobrevivir.
-Situación: manejada.
-
-Escrito en la primavera de 2018
-Revisado en el invierno de 2025
-```
-
 ## Conclusions
 
 En el capítulo "Beyond equivalence: ethics and morality" ("Más allá de la equivalencia: ética y moralidad"), Mona Baker afirma:

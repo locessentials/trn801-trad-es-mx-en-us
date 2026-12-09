@@ -35,9 +35,9 @@ La **efectividad** es la evaluación holística de si la traducción cumple su p
 - Satisface las necesidades de la audiencia meta
 - Logra el efecto comunicativo deseado
 
-## El Rol de Evaluador/a
+## El Rol de la Persona Evaluadora
 
-Esta semana, asumirán el rol de evaluador/a de calidad de traducción. Este rol es fundamental en flujos de trabajo profesionales porque:
+Esta semana, asumirán el rol del evaluador de calidad de traducción. Este rol es fundamental en flujos de trabajo profesionales porque:
 
 - **Identifica patrones de error**: Permite detectar problemas recurrentes que pueden ser corregidos mediante capacitación o acción preventiva
 - **Proporciona retroalimentación constructiva**: Ayuda a las y los traductores a mejorar su desempeño
@@ -46,9 +46,9 @@ Esta semana, asumirán el rol de evaluador/a de calidad de traducción. Este rol
 
 ## Sistema de Gestión de Calidad de Traducción
 
-Para comprender el marco completo en el que han estado trabajando, necesitan familiarizarse con el repositorio de gestión de calidad de traducción desarrollado para este curso.
+Para comprender el marco completo en el que han estado trabajando, pueden repasar el curso [Loc401: Sistemas de gestión de calidad en traducción basados en MQM](https://loc401.locessentials.com/#content/esp-mex/inicio.md)
 
-**Lectura obligatoria:** [README del repositorio Translation Quality Management de alainamb en GitHub](https://github.com/alainamb/translation-quality-mgmt)
+También podrías familiarizarte con el repositorio de gestión de calidad de traducción desarrollado para este curso, ya que el proceso seguido allí refleja como la diseñadora de Trn801 evaluaría tu trabajo: [README del repositorio Translation Quality Management en GitHub](https://github.com/locessentials/translation-quality-evaluation/blob/main/README.md)
 
 ### Resumen del Sistema
 
