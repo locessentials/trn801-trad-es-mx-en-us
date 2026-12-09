@@ -30,13 +30,13 @@ El proyecto se desarrolla a través de seis checkpoints que puedes completar seg
 ## Componentes del proyecto
 
 ### Fase preparatoria
-1. **[Checkpoint 1: selección de Texto](proyecto-final-checkpoint1.md)**
+1. **[Checkpoint 1: selección de texto y justificación](proyecto-final-checkpoint1.md)**
 2. **[Checkpoint 2: especificaciones](proyecto-final-checkpoint2.md)**
 3. **[Checkpoint 3: corpus](proyecto-final-checkpoint3.md)**
 4. **[Checkpoint 4: glosario](proyecto-final-checkpoint4.md)**
 
 ### Fase de producción
-5. **[Checkpoint 5: traducción y justificación](proyecto-final-checkpoint5.md)**
+5. **[Checkpoint 5: traducción y observaciones](proyecto-final-checkpoint5.md)**
 
 ### Fase de entrega
 6. **[Entrega final](proyecto-final-entrega.md)**

@@ -16,17 +16,17 @@ Al completar este checkpoint, habrás:
 - Integrado todas las competencias desarrolladas durante el curso
 - Documentado tus decisiones de traducción de forma profesional
 
-## Componentes del Checkpoint
+---
 
-### 1. Traducción (5 puntos)
+## Componentes del checkpoint
 
-#### Requisitos de Calidad
+### 1. Traducción (4 puntos)
+
 Deberás realizar la traducción de forma que el texto meta que produzcas sea **adecuado y completo**, teniendo en cuenta:
 - Las especificaciones desarrolladas en el Checkpoint 2
 - El contexto del género establecido por tu corpus del Checkpoint 3
 - La terminología de tu glosario del Checkpoint 4
 
-#### Criterios de Evaluación
 Tu traducción será evaluada según la **tipología básica de MQM** en las áreas de:
 - **Terminología**: Uso apropiado y consistente de términos especializados
 - **Precisión**: Transferencia exacta del contenido del texto fuente
@@ -35,9 +35,12 @@ Tu traducción será evaluada según la **tipología básica de MQM** en las ár
 - **Convenciones locales**: Aspectos culturales y regionales apropiados
 - **Adecuación del público**: Cumplimiento con las especificaciones de audiencia
 
+La evaluación considerará la **calidad del texto en su conjunto** también en las áreas de:
+- **Correspondencia**: Fidelidad al contenido del texto fuente
+- **Legibilidad**: Naturalidad y fluidez en el idioma meta
+
 ### 2. Observaciones (1 punto)
 
-#### Estructura Requerida
 Escribe observaciones de **5 párrafos más la información administrativa** que aborden:
 
 **Párrafo 1: Introducción**
@@ -66,41 +69,40 @@ Además hay que añadir una sección a las observaciones con la siguiente inform
   - **Contribuciones de tiempo** de cada persona a lo largo del proyecto
   - **Análisis de contribuciones**: ¿Están satisfechas con sus contribuciones a lo largo del proyecto?
 
-## Criterios de Evaluación
+---
+
+## Criterios de evaluación
 
 ### Traducción
 
-#### Criterios de Calidad
-La evaluación considerará la **calidad del texto en su conjunto** en las áreas de:
-- **Correspondencia**: Fidelidad al contenido del texto fuente
-- **Legibilidad**: Naturalidad y fluidez en el idioma meta
-
-#### Escala de Calificación
-- **4 puntos**: Efectiva
-- **3 puntos**: Mayormente efectiva
-- **2 puntos**: Algo inefectiva
-- **1 punto**: Inefectiva
-- **0 puntos**: Incompleta
+#### Escala de calificación
+- **4 puntos**: efectiva
+- **3 puntos**: mayormente efectiva
+- **2 puntos**: algo inefectiva
+- **1 punto**: inefectiva
+- **0 puntos**: incompleta
 
 ### Observaciones
-- **1 punto**: Completas y con conciencia crítica
-- **0 puntos**: Incompletas y sin conciencia crítica
+- **1 punto**: completas y con conciencia crítica
+- **0 puntos**: incompletas y sin conciencia crítica
 
-## Entregables del Checkpoint
+---
+
+## Entregables del checkpoint
 
 ### Traducción
-- **Formato**: Archivo MS Word
-- **Nomenclatura**: `[ApellidosDelAutor]_[SusApellidos]_[TítuloAbreviadoDelDocumento]_EN-US.docx`
-- **Ejemplo**: `Aguilar_LaIAenMedicina_EN-US.docx`
+- **Formato**: archivo MS Word
+- **Nomenclatura**: `[ApellidosDelAutor]_[SusApellidos]_[TítuloAbreviadoDelDocumento]_ENG-USA.docx`
+- **Ejemplo**: `Aguilar_LaIAenMedicina_ENG-USA.docx`
 
 ### Observaciones
-- **Formato**: Archivo MS Word
+- **Formato**: archivo MS Word
 - **Nomenclatura**: `[Apellidos]_Traducción-Observaciones.docx`
 - **Ejemplo**:
   - Proyecto individual: `González_Proyecto-Final-Traducción-Observaciones.docx`
   - Proyecto grupal: `González_ReyesMartinéz_Proyecto-Final-Traducción-Observaciones.docx`
 
-**Nota sobre la entrega:** no es necesario crear una carpeta comprimida para este checkpoint. Una vez que completes tu traducción y observaciones, procede directamente a las [Instrucciones de Entrega Final](proyecto-final-entrega.md) para aprender cómo empaquetar todos los componentes de tu proyecto.
+**Recordatorio: cada vez que entregues, debes incluir todos los componentes del proyecto completados hasta ese momento en la misma carpeta comprimida (.zip)**
 
 ---
 
@@ -117,4 +119,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¿Todo listo para la entrega final?** Revisa las [Instrucciones de Entrega Final](proyecto-final-entrega.md) para compilar todos los componentes de tu proyecto.
+**¿Todo listo para la entrega final?** Revisa las [Instrucciones de entrega final](proyecto-final-entrega.md) para compilar todos los componentes de tu proyecto.

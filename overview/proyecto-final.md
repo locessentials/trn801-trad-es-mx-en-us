@@ -40,17 +40,16 @@ Aunque solo entregarás el proyecto completo al final del semestre, te recomenda
 | **Checkpoint 5** | Traducción y observaciones | Semana 16 |
 | **Entrega Final** | Paquete completo | Semana 17 |
 
-⚠️ **Importante**: Estas fechas son **recomendaciones** para ayudarte a distribuir tu trabajo de manera saludable a lo largo del semestre. Solo hay **una entrega obligatoria** en la Semana 17 con el paquete completo.
+⚠️ **Importante**: Estas fechas son **recomendaciones** para ayudarte a distribuir tu trabajo de manera saludable a lo largo del semestre. Solo hay **una entrega obligatoria** en la Semana 17 con el paquete completo, aunque puedes entregar cada checkpoint para recibir retroalimentación y mejorar el proyecto entregado.
 
 ---
 
 ## 📝 Componentes del proyecto
 
-### Checkpoint 1: selección de texto
+### Checkpoint 1: selección de texto y justificación
 **Puntos**: 1 punto  
 **Evaluación**: Aprobado/No aprobado  
 
-#### Descripción
 Seleccionarás tu texto fuente. Tu fuente debe ser un texto de aproximadamente **900-1200 palabras** en español para traducir al inglés. Puedes trabajar con un texto más largo si lo deseas (pero no estás obligado/a a hacerlo), pero no puedes elegir trabajar con un texto con el que ya hayas trabajado en otra clase. 
 
 También escribirás una justificación de unas 3-5 frases que describa por qué has elegido el texto. La justificación debe demostrar autoconocimiento, conocimiento del mercado y análisis crítico.
@@ -61,13 +60,10 @@ También escribirás una justificación de unas 3-5 frases que describa por qué
 - **Relevancia profesional**: Te animamos a que selecciones un texto que represente lo que podría ser un proyecto de traducción profesional que realizarías después de obtener tu título
 - **Citación de fuente**: Asegúrate de citar la fuente de la que has obtenido el texto. Si es posible, incluye una URL al texto fuente
 
----
-
 ### Checkpoint 2: especificaciones
 **Puntos**: 1 punto  
 **Evaluación**: Inadecuado e incompleto (0 puntos) / Adecuado y completo (1 punto)  
 
-#### Descripción
 Redactarás las especificaciones para la traducción de tu texto original que haya sido aprobado por el profesorado. Para completar esta tarea, trabajarás con los **Parámetros de traducción estandarizados por Tranquality - Plantilla**.
 
 #### Requisitos
@@ -75,13 +71,10 @@ Redactarás las especificaciones para la traducción de tu texto original que ha
 - **Requisitos específicos**: Identifica los requisitos específicos que se necesitan para lograr la adecuación a la audiencia y el propósito de tu traducción
 - **Flexibilidad**: Ten en cuenta que podrías necesitar realizar ajustes en este documento a medida que vayas creando más contexto para tu proyecto
 
----
-
 ### Checkpoint 3: corpus
 **Puntos**: 1 punto  
 **Evaluación**: Inadecuado y no útil (0 puntos) / Adecuado y útil (1 punto)  
 
-#### Descripción
 Seleccionarás un corpus inicial muy pequeño de carácter bilingüe. Teniendo en cuenta el texto con el que estás trabajando, selecciona **2-3 textos en español y 2-3 textos en inglés**, para un total de 4-6 textos.
 
 #### Requisitos
@@ -89,13 +82,10 @@ Seleccionarás un corpus inicial muy pequeño de carácter bilingüe. Teniendo e
 - **Calidad**: Busca los mejores documentos posibles que puedan servir de referencia para el uso de la terminología y las convenciones lingüísticas
 - **Contexto**: Los documentos deben servirte para construir tu comprensión del contexto en el que se sitúa tu texto
 
----
-
 ### Checkpoint 4: glosario
 **Puntos**: 1 punto  
 **Evaluación**: Incompleto y sin correspondencia (0 puntos) / Completo y alta correspondencia (1 punto)
 
-#### Descripción
 Crearás un glosario bilingüe inicial que refleje la terminología importante que se utiliza en tu documento original y la terminología relacionada que necesitas entender para traducir tu documento.
 
 #### Requisitos
@@ -104,13 +94,12 @@ Crearás un glosario bilingüe inicial que refleje la terminología importante q
 - **Base de datos**: Registra términos, definiciones, citas de las definiciones y notas
 - **Correspondencia**: Las definiciones de los términos españoles e ingleses deben coincidir para que los términos se consideren correspondientes
 
-### Checkpoint 5: traducción
+### Checkpoint 5: traducción y observaciones
 **Puntos**: 5 puntos  
 **Evaluación**: 
 - Traducción: Efectiva (4 puntos) / Mayormente efectiva (3 puntos) / Algo inefectiva (2 puntos) / Inefectiva (1 punto) / Incompleta (0 puntos)
 - Observaciones: Completo y con conciencia crítica (1 punto) / Incompleto y sin conciencia crítica (0 puntos)
 
-#### Descripción
 Realizarás la traducción de forma que el texto meta que produzcas sea adecuado y completo, teniendo en cuenta las especificaciones, tu terminología y el contexto del género en el que estés trabajando.
 
 También, escribirás un ensayo con tus observaciones de la traducción en el que describas:

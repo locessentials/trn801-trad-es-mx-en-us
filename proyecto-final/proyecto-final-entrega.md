@@ -63,12 +63,10 @@ Organiza tu carpeta de la siguiente manera:
 
 ## Requisitos de calidad
 
-### Incorporación de retroalimentación y sanity check
+### Incorporación de retroalimentación
 
-Si recibiste o buscaste retroalimentación para mejorar tus checkpoints, bien hecho. Deberás haber incorporado cualquier retroalimentación recibida. Si no recibiste y incorporaste retroalimentación, es especialmente importante que hagas un final sanity check, en que verificas:
-- **Especificaciones** (Checkpoint 2): asegúrate de que estén completas y profesionales
-- **Corpus** (Checkpoint 3): verifica que todos los documentos sean relevantes y representativos
-- **Glosario** (Checkpoint 4): confirma que la terminología esté completa y correcta
+Si recibiste o buscaste retroalimentación para mejorar tus checkpoints, bien hecho. Deberás haber incorporado cualquier retroalimentación recibida.
+
 
 ### Presentación profesional
 
@@ -89,13 +87,15 @@ Todos los documentos deben:
   - Proyecto individual: `González_Proyecto-Final.zip`
   - Proyecto grupal: `González-ReyesMartínez_Proyecto-Final.zip`
 
-### Un sanity check más: lista de verificación pre-entrega
+### Sanity check: lista de verificación pre-entrega
 
 Antes de entregar, verifica que:
 - [ ] Todos los componentes estén incluidos
 - [ ] La nomenclatura de archivos sea correcta
 - [ ] La organización de carpetas siga la estructura especificada
 - [ ] Se haya incorporado toda la retroalimentación recibida
+- [ ] Los documentos estén completos, correctos y profesionales
+- [ ] Las referencias sean relevantes y representativos
 - [ ] Los documentos estén en los formatos requeridos
 - [ ] No haya archivos comprimidos dentro de carpetas (descomprime el corpus)
 - [ ] El tamaño total del archivo sea razonable para la entrega
