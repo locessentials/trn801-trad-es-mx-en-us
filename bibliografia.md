@@ -6,7 +6,7 @@ nav_order: 10
 
 # Bibliografía
 
-Esta página contiene las referencias bibliográficas organizadas por categoría para apoyar tu aprendizaje en traducción inversa español-inglés. Los materiales están divididos en bibliografía básica (textos fundamentales) y bibliografía complementaria (recursos especializados y artículos de apoyo).
+Esta página contiene las referencias bibliográficas de este curso organizadas por categoría para apoyar tu aprendizaje en traducción inversa español-inglés. Los materiales están divididos en bibliografía básica (textos fundamentales) y bibliografía complementaria (recursos especializados y artículos de apoyo). 
 
 ## 📚 Bibliografía Básica
 
@@ -133,3 +133,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
+**Por último:** haz una revisión rápida de [la licencia CC BY 4.0](LICENCIA.md) bajo la cual LocEssentials ha publicado este curso para entender cómo puedes usar estos materiales.
