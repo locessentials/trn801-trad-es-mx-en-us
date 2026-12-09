@@ -99,11 +99,13 @@ Añade una pestaña al base de datos con la siguiente información:
 
 **Recordatorio: Cada vez que entregues, debes incluir todos los componentes del proyecto completados hasta ese momento en la misma carpeta comprimida (.zip)**
 
+---
+
 ## Evaluación
 
-### Escala de Calificación
-- **1 punto**: Completo y alta correspondencia en pares bilingües
-- **0 puntos**: Incompleto o sin correspondencia en pares bilingües
+### Escala de calificación
+- **1 punto**: completo y alta correspondencia entre pares bilingües
+- **0 puntos**: incompleto o sin correspondencia entre pares bilingües
 
 ---
 

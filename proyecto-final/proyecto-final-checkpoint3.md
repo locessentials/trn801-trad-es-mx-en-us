@@ -15,12 +15,14 @@ Al completar este checkpoint, habrás:
 - Demostrado comprensión del contexto profesional de tu texto fuente
 - Establecido recursos para consulta terminológica y estilística durante la traducción
 
-## Función del Corpus
+---
 
-### Contexto Amplio
+## Repaso rápido: función del corpus
+
+### Contexto amplio
 Los documentos de tu corpus deben reflejar que entiendes **cómo se sitúa** el texto que has seleccionado en un contexto profesional y cultural mucho más amplio.
 
-### Construcción de Comprensión
+### Construcción de comprensión
 Deben servirte para **construir tu comprensión** del contexto específico en el que funcionará tu traducción, incluyendo:
 - Convenciones del género en ambos idiomas
 - Terminología estándar del área
@@ -79,11 +81,13 @@ Añade un documento a tu zip con la siguiente información:
 
 **Recordatorio: Cada vez que entregues, debes incluir todos los componentes del proyecto completados hasta ese momento en la misma carpeta comprimida (.zip)**
 
+---
+
 ## Evaluación
 
-### Escala de Calificación
-- **1 puntos**: Adecuado y útil
-- **0 puntos**: Inadecuado y no útil
+### Escala de calificación
+- **1 puntos**: adecuado y útil
+- **0 puntos**: enadecuado y no útil
 
 ---
 
