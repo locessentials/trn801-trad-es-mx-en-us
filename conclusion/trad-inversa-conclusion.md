@@ -1,22 +1,20 @@
 ---
 layout: default
-title: Conclusión del Curso
+title: Conclusión del curso
 nav_order: 9
 ---
 
-# Conclusión del Curso: Tu Trayectoria en Traducción Inversa
+# Conclusión del Curso
 
-## ¡Felicitaciones!
-
-**¡Felicitaciones por completar Traducción Inversa A>B (ESP-MEX>ENG-USA)!** Has navegado exitosamente un recorrido integral de 17 semanas que te ha transformado de estudiante de traducción en un profesional competente equipado con habilidades especializadas para el mercado global de la traducción inversa.
+**¡Felicitaciones por completar Traducción inversa A>B (ESP-MEX>ENG-USA)!** Has navegado exitosamente un recorrido integral de 17 semanas que te ha transformado de estudiante de traducción en un profesional competente equipado con habilidades especializadas para el mercado global de la traducción inversa.
 
 Tu finalización de este curso representa no solo un logro académico, sino el desarrollo de competencias prácticas del mundo real que te servirán a lo largo de tu carrera como traductor profesional especializado en la dirección español-inglés.
 
 ---
 
-## Tu Trayectoria de Aprendizaje: Una Revisión Integral
+## Tu trayectoria de aprendizaje
 
-### Unidad 1: Traducción Inversa y Textos Generales - Construyendo Tu Base
+### Unidad 1: traducción inversa y textos generales - construyendo tu base
 Comenzaste este curso dominando los fundamentos de la traducción inversa a través de documentación migratoria. Durante esta unidad desarrollaste:
 
 - **Competencias fundamentales** en traducción inversa y su justificación profesional
@@ -24,9 +22,9 @@ Comenzaste este curso dominando los fundamentos de la traducción inversa a trav
 - **Dominio de diferencias morfosintácticas** entre español e inglés
 - **Traducción de textos generales** con enfoque en documentación oficial
 
-**Logro Clave:** Aprendiste que la traducción inversa requiere no solo competencia lingüística, sino comprensión profunda de las diferencias estructurales entre idiomas y la aplicación de estándares profesionales internacionales.
+**Logro clave:** Aprendiste que la traducción inversa requiere no solo competencia lingüística, sino comprensión profunda de las diferencias estructurales entre idiomas y la aplicación de estándares profesionales internacionales.
 
-### Unidad 2: Traducción de Textos Técnicos - Integración Tecnológica
+### Unidad 2: traducción de textos técnicos - integración tecnológica
 Tu segunda unidad expandió tu experiencia hacia los textos técnicos y la integración de tecnologías de inteligencia artificial generativa. Desarrollaste competencia en:
 
 - **Traducción de textos sobre IAG** con terminología especializada altamente técnica
@@ -35,9 +33,9 @@ Tu segunda unidad expandió tu experiencia hacia los textos técnicos y la integ
 - **Análisis comparativo** entre traducción humana convencional y traducción híbrida
 - **Resolución de diferencias gramaticales** entre español e inglés
 
-**Logro Clave:** Ganaste confianza trabajando con tecnologías de vanguardia que están transformando la industria de la traducción, posicionándote como un profesional adaptable a la evolución tecnológica.
+**Logro clave:** Ganaste confianza trabajando con tecnologías de vanguardia que están transformando la industria de la traducción, posicionándote como un profesional adaptable a la evolución tecnológica.
 
-### Unidad 3: Traducción de Textos Científicos - Excelencia en Evaluación
+### Unidad 3: traducción de textos científicos - excelencia en evaluación
 La tercera unidad te desafió a integrar traducción científica especializada con sistemas avanzados de evaluación de calidad. Tus logros incluyen:
 
 - **Traducción científica sobre cambio climático** con precisión terminológica
@@ -46,9 +44,9 @@ La tercera unidad te desafió a integrar traducción científica especializada c
 - **Armonización de criterios** entre evaluadores profesionales
 - **Manejo de elementos de puntuación** contrastivos español-inglés
 
-**Logro Clave:** Desarrollaste la capacidad de evaluar traducciones con criterios profesionales estandarizados, una habilidad esencial para el control de calidad y la mejora continua en traducción.
+**Logro clave:** Desarrollaste la capacidad de evaluar traducciones con criterios profesionales estandarizados, una habilidad esencial para el control de calidad y la mejora continua en traducción.
 
-### Unidad 4: Traducción de Textos Especializados - Diversificación Profesional
+### Unidad 4: traducción de textos especializados - diversificación profesional
 Tu cuarta unidad se centró en textos altamente especializados del ámbito comercial, ampliando tu repertorio profesional:
 
 - **Traducción de tratados comerciales** con precisión jurídica y terminológica
@@ -57,9 +55,9 @@ Tu cuarta unidad se centró en textos altamente especializados del ámbito comer
 - **Manejo de elementos pragmáticos** contrastivos entre español e inglés
 - **Estrategias de diversificación** en servicios de traducción
 
-**Logro Clave:** Aprendiste que el futuro de la traducción requiere flexibilidad metodológica, sabiendo cuándo aplicar traducción humana, automática o híbrida según las necesidades específicas del proyecto.
+**Logro clave:** Aprendiste que el futuro de la traducción requiere flexibilidad metodológica, sabiendo cuándo aplicar traducción humana, automática o híbrida según las necesidades específicas del proyecto.
 
-### Unidad 5: Traducción de Textos Literarios - El Arte de la Traducción
+### Unidad 5: traducción de textos literarios - el arte de la traducción
 Tu unidad final te preparó para los desafíos más creativos y culturalmente sensibles de la traducción:
 
 - **Traducción literaria mexicana** para audiencias estadounidenses
@@ -68,9 +66,9 @@ Tu unidad final te preparó para los desafíos más creativos y culturalmente se
 - **Ética en la traducción** y responsabilidad cultural
 - **Creatividad lingüística** manteniendo fidelidad al texto original
 
-**Logro Clave:** Desarrollaste sensibilidad cultural y creatividad lingüística necesarias para trasladar no solo significado, sino estilo, tono y elementos culturales entre sistemas lingüísticos.
+**Logro clave:** Desarrollaste sensibilidad cultural y creatividad lingüística necesarias para trasladar no solo significado, sino estilo, tono y elementos culturales entre sistemas lingüísticos.
 
-### Tu Proyecto Final: Demostración de Aprendizaje Integral
+### Tu proyecto final: demostración de aprendizaje integral
 
 Tu proyecto final te permitió demostrar la integración de todas las competencias del curso:
 
@@ -84,9 +82,9 @@ Este proyecto representa trabajo de calidad profesional que demuestra tu prepara
 
 ---
 
-## Síntesis del Aprendizaje: Tu Perfil de Competencia Profesional
+## Síntesis del aprendizaje: tu perfil de competencia profesional
 
-### Desarrollo de Competencia Traductora
+### Desarrollo de competencia traductora
 A lo largo de este curso, has avanzado desde competencia lingüística general hasta maestría especializada en traducción inversa, demostrada a través de:
 
 - **Expansión terminológica** en dominios técnicos, científicos, comerciales y literarios
@@ -94,7 +92,7 @@ A lo largo de este curso, has avanzado desde competencia lingüística general h
 - **Competencia tecnológica** en herramientas de traducción asistida e IAG
 - **Habilidades de evaluación** según marcos profesionales estandarizados
 
-### Integración de Habilidades Profesionales
+### Integración de habilidades profesionales
 Tu trayectoria de aprendizaje ha integrado múltiples competencias profesionales:
 
 - **Pensamiento analítico** para resolución de problemas traductológicos complejos
@@ -102,7 +100,7 @@ Tu trayectoria de aprendizaje ha integrado múltiples competencias profesionales
 - **Alfabetización tecnológica** para entornos digitales contemporáneos
 - **Gestión de proyectos** y habilidades colaborativas para trabajo profesional
 
-### Preparación Profesional
+### Preparación profesional
 Ahora estás preparado para desafíos profesionales en:
 
 - **Traducción inversa especializada** en documentación técnica, científica, comercial y literaria
@@ -124,6 +122,6 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¡Felicitaciones!** Has completado exitosamente Traducción Inversa A>B y ahora puedes aplicar tus habilidades integrales de traducción en contextos profesionales. Continúa construyendo tu experiencia a través de la práctica del mundo real y el desarrollo profesional.
+**¡Felicitaciones!** Has completado exitosamente Traducción inversa A>B y ahora puedes aplicar tus habilidades integrales de traducción en contextos profesionales. Continúa construyendo tu experiencia a través de la práctica del mundo real y el desarrollo profesional.
 
 **Siguiente:** Visita la [Bibliografía](../bibliografia.md) para repasar los recursos y las lecturas recomendadas del curso.

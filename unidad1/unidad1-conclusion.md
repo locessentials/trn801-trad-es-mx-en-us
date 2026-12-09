@@ -1,41 +1,39 @@
 ---
 layout: default
-title: Conclusión de la Unidad 1
+title: Conclusión - Unidad 1
 parent: Unidad 1
 nav_order: 4
 ---
 
-# Conclusión de la Unidad 1: Traducción Inversa y Textos Generales
-
-## Lo Que Has Logrado
+# Conclusión de la unidad 1: traducción inversa y textos generales
 
 Durante esta primera unidad, has desarrollado las competencias fundamentales para la traducción inversa español-inglés en contextos profesionales. Has aprendido a identificar oportunidades laborales en este campo, a aplicar especificaciones técnicas según estándares internacionales, y a manejar las diferencias estructurales entre ambos idiomas en textos del ámbito migratorio.
 
 Este conocimiento servirá como base sólida para las siguientes unidades del curso y representa competencias esenciales para tu futuro desempeño como traductor profesional especializado en traducción inversa.
 
-## Competencias Clave Desarrolladas
+## Competencias clave desarrolladas
 
-### Fundamentos de la Traducción Inversa
+### Fundamentos de la traducción inversa
 - **Comprensión del mercado laboral** especializado en traducción español-inglés
 - **Justificación profesional** de la traducción inversa como área de especialización
 - **Competencias necesarias** para destacar en este campo profesional
 
-### Aplicación de Especificaciones Técnicas
+### Aplicación de especificaciones técnicas
 - **Parámetros estandarizados de Tranquality** para proyectos de traducción
 - **Normas ASTM F2575** para práctica profesional de traducción
 - **Guías de estilo específicas** para textos del área de inmigración México-Estados Unidos
 
-### Contraste Lingüístico Español-Inglés
+### Contraste lingüístico Español-Inglés
 - **Diferencias morfosintácticas** y estrategias para resolverlas
 - **Análisis contrastivo** aplicado a la traducción de textos generales
 - **Técnicas de traducción** apropiadas para documentos migratorios
 
-### Traducción de Textos Generales
+### Traducción de textos generales
 - **Documentos informativos** sobre trámites migratorios
 - **Documentos personales** para procesos de inmigración
 - **Evaluación profesional** según marcos de errores estandarizados
 
-## Conclusiones Principales
+## Conclusiones principales
 
 - **La traducción inversa es una especialidad con demanda creciente**, particularmente en el ámbito migratorio México-Estados Unidos.
 
@@ -43,16 +41,16 @@ Este conocimiento servirá como base sólida para las siguientes unidades del cu
 
 - **La traducción profesional requiere estrategias específicas** que van más allá de la traducción literal, considerando las diferencias estructurales entre español e inglés.
 
-## Preguntas de Reflexión
+## Preguntas de reflexión
 
 Considera estas preguntas mientras avanzas en el curso:
 
-1. **Competencia Profesional:** ¿Cómo ha evolucionado tu comprensión de la traducción inversa como especialidad profesional?
-2. **Aplicación Técnica:** ¿Qué aspectos de las especificaciones técnicas seguirás desarrollando?
-3. **Contraste Lingüístico:** ¿Cuáles son las diferencias español-inglés que más impactan tu trabajo de traducción?
-4. **Contexto Cultural:** ¿Qué aprendiste sobre la importancia del contexto México-Estados Unidos en traducción?
+1. **Competencia profesional:** ¿Cómo ha evolucionado tu comprensión de la traducción inversa como especialidad profesional?
+2. **Aplicación técnica:** ¿Qué aspectos de las especificaciones técnicas seguirás desarrollando?
+3. **Contraste lingüístico:** ¿Cuáles son las diferencias español-inglés que más impactan tu trabajo de traducción?
+4. **Contexto cultural:** ¿Qué aprendiste sobre la importancia del contexto México-Estados Unidos en traducción?
 
-## Mirando Hacia Adelante
+## Mirando hacia adelante
 
 Tu sólida base en traducción inversa y textos generales te prepara para la Unidad 2, donde exploraremos textos técnicos sobre inteligencia artificial generativa. Las competencias de especificación técnica y contraste lingüístico que has desarrollado serán esenciales al trabajar con terminología especializada y herramientas como Lilt.
 
@@ -70,4 +68,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¿Todo listo para el siguiente desafío?** Continúa con la [Unidad 2: Traducción de Textos Técnicos](../unidad2/unidad2-intro.md) para explorar la traducción especializada en inteligencia artificial generativa y tecnologías de traducción híbrida.
+**¿Todo listo para el siguiente desafío?** Continúa con la [Unidad 2: Traducción de textos técnicos](../unidad2/unidad2-intro.md) para explorar la traducción especializada en inteligencia artificial generativa y tecnologías de traducción híbrida.

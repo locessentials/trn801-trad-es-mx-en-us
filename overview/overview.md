@@ -25,31 +25,31 @@ El curso se divide en **cinco unidades** que cubren la traducción de textos gen
 **4 meses en total**  
 **5 unidades** con 3 temas por unidad más el proyecto final
 
-### Unidad 1: Traducción inversa y textos generales
+### Unidad 1: traducción inversa y textos generales
 **Semanas 1-3**
 - Semana 1: Fundamentos de la traducción inversa
 - Semana 2: Especificaciones y contraste morfosintáctico
 - Semana 3: Documentos personales - recreación y guías de estilo
 
-### Unidad 2: Traducción de textos técnicos
+### Unidad 2: traducción de textos técnicos
 **Semanas 4-6**
 - Semana 4: Traducción técnica, IAG y MQM
 - Semana 5: Corpus y terminología, contraste gramatical (PRIMERA EVALUACIÓN PARCIAL)
 - Semana 6: Introducción a Lilt y traducción híbrida
 
-### Unidad 3: Traducción de textos científicos
+### Unidad 3: traducción de textos científicos
 **Semanas 7-9**
 - Semana 7: Traducción científica y reportes de seguimiento
 - Semana 8: Flujo de trabajo colaborativo en Lilt (continuación)
 - Semana 9: Sistemas de gestión de calidad
 
-### Unidad 4: Traducción de textos especializados
+### Unidad 4: traducción de textos especializados
 **Semanas 10-12**
 - Semana 10: Relaciones internacionales entre México y EUA
 - Semana 11: Teoría narrativa y la pragmática (SEGUNDA EVALUACIÓN PARCIAL)
 - Semana 12: Posedición de traducción automática
 
-### Unidad 5: Traducción de textos literarios
+### Unidad 5: traducción de textos literarios
 **Semanas 13-15**
 - Semana 13: Traducción literaria y perspectivas profesionales
 - Semana 14: La traducción de modismos mexicanos
