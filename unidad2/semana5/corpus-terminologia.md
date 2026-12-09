@@ -106,16 +106,18 @@ Compara la frecuencia del término en:
 
 ### Actividad: Extracción Terminológica Práctica
 
-**Corpus de práctica proporcionado** (disponible en Teams)
-- 12 documentos en inglés sobre IAG
-- 12 documentos en español sobre IAG
-- Aproximadamente 20,000 palabras total
+**PAT-GAI-Longform-ESP-419-ENG-USA Corpus** 
+- 100 documentos sobre IAG
+- Aproximadamente 300,000 palabras en español
+- Aproximadamente 20215,000 palabras en inglés
+
+*Nota: Este corpus está disponible en [Resourcery](https://resourcery-ti.com/product/pat-gai-longform-esp-419-eng-usa-comparable-generative-ai-corpus-100-documents/), también puedes ponerte en contacto con [Alaina Brandt](mailto:alaina@locessentials.com) para más información sobre este corpus.*
 
 **Pasos a seguir**
 
 1. **Acceso a [Sketch Engine](https://www.sketchengine.eu)**
    - Regístrate para obtener una cuenta gratuita (30 días)
-   - Descarga el corpus bilingüe proporcionado
+   - Ten el corpus bilingüe proporcionado disponbile
 
 2. **Creación de corpus**
    - Crear un corpus para el español y un corpus para el inglés

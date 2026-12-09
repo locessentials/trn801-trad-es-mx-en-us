@@ -93,6 +93,7 @@ Los nombres de todas las traductoras y traductores, con roles específicos asign
 | Revisión técnica | | | |
 | Corrección final | | | |
 | Documentación y entrega | | | |
+
 **Total de horas del Team Member 1:**  
 **Total de horas del Team Member 2:**  
 **Total de horas del Team Member 3:**  
