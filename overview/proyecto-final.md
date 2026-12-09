@@ -46,9 +46,9 @@ Aunque solo entregarás el proyecto completo al final del semestre, te recomenda
 
 ## 📝 Componentes del proyecto
 
-### Checkpoint 1: selección de Texto
-**Puntos**: 1 punto
-**Evaluación**: Aprobado/No aprobado
+### Checkpoint 1: selección de texto
+**Puntos**: 1 punto  
+**Evaluación**: Aprobado/No aprobado  
 
 #### Descripción
 Seleccionarás tu texto fuente. Tu fuente debe ser un texto de aproximadamente **900-1200 palabras** en español para traducir al inglés. Puedes trabajar con un texto más largo si lo deseas (pero no estás obligado/a a hacerlo), pero no puedes elegir trabajar con un texto con el que ya hayas trabajado en otra clase. 
@@ -65,7 +65,7 @@ También escribirás una justificación de unas 3-5 frases que describa por qué
 
 ### Checkpoint 2: especificaciones
 **Puntos**: 1 punto  
-**Evaluación**: Inadecuado e incompleto (0 puntos) / Adecuado y completo (1 punto)
+**Evaluación**: Inadecuado e incompleto (0 puntos) / Adecuado y completo (1 punto)  
 
 #### Descripción
 Redactarás las especificaciones para la traducción de tu texto original que haya sido aprobado por el profesorado. Para completar esta tarea, trabajarás con los **Parámetros de traducción estandarizados por Tranquality - Plantilla**.
@@ -79,7 +79,7 @@ Redactarás las especificaciones para la traducción de tu texto original que ha
 
 ### Checkpoint 3: corpus
 **Puntos**: 1 punto  
-**Evaluación**: Inadecuado y no útil (0 puntos) / Adecuado y útil (1 punto)
+**Evaluación**: Inadecuado y no útil (0 puntos) / Adecuado y útil (1 punto)  
 
 #### Descripción
 Seleccionarás un corpus inicial muy pequeño de carácter bilingüe. Teniendo en cuenta el texto con el que estás trabajando, selecciona **2-3 textos en español y 2-3 textos en inglés**, para un total de 4-6 textos.

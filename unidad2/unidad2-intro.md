@@ -5,31 +5,31 @@ nav_order: 4
 has_children: true
 ---
 
-# Unidad 2: Traducción de Textos Técnicos
-
-## Bienvenida
+# Unidad 2: traducción de textos técnicos
 
 Te damos la bienvenida a la segunda unidad, donde exploraremos la traducción de textos técnicos, con énfasis en la inteligencia artificial generativa (IAG). Estudiaremos la IAG como herramienta para el trabajo de traducción, utilizando la aplicación Lilt, y aprenderemos cómo los corpus y glosarios mejoran tanto las traducciones humanas como las generadas por IAG. Analizaremos las diferencias gramaticales entre español e inglés a través de ejercicios prácticos.
 
-## Introducción
+Las competencias que desarrolles aquí te prepararán para las unidades posteriores sobre textos científicos, especializados y literarios, donde la precisión terminológica y el uso estratégico de herramientas serán esenciales.
 
 En esta unidad trabajarás con dos textos sobre IAG que representan el estado actual de la tecnología de traducción. Utilizarás un corpus bilingüe especializado para crear un glosario terminológico y mejorar la calidad de tus traducciones. Realizarás tu primera evaluación parcial traduciendo un texto de forma manual, y posteriormente traducirás el mismo texto usando Lilt, una plataforma de traducción híbrida que incorpora IAG. Compararás ambas experiencias en un ensayo reflexivo.
 
 A través de actividades prácticas, análisis terminológico y herramientas de vanguardia, desarrollarás competencias avanzadas para la traducción técnica en la era de la inteligencia artificial.
 
-## Temario de la Unidad
+Esta unidad incluye tu primera evaluación parcial, por lo que el compromiso activo desde el principio será fundamental para tu éxito.
+
+## Temario de la unidad
 
 Durante esta unidad, cubriremos estos temas:
 
-- **Marco MQM**: Norma internacional para la anotación de errores
-- **Traducción de Textos Técnicos sobre IAG**: Características y desafíos específicos
-- **Corpus y Terminología Especializada**: Creación y uso de glosarios técnicos  
-- **Introducción a Lilt**: Plataforma de traducción híbrida humano-IAG
-- **Comparación de Enfoques**: Traducción humana vs. traducción híbrida con IAG
-- **Contraste Gramatical Español-Inglés**: Elementos gramaticales en textos técnicos
-- **Evaluación Parcial 1**: Traducción cronometrada de textos sobre IAG
+- **Marco MQM**: norma internacional para la anotación de errores
+- **Traducción de textos técnicos sobre IAG**: características y desafíos específicos
+- **Corpus y terminología especializada**: creación y uso de glosarios técnicos  
+- **Introducción a Lilt**: plataforma de traducción híbrida humano-IAG
+- **Comparación de enfoques**: traducción humana vs. traducción híbrida con IAG
+- **Contraste gramatical Español-Inglés**: elementos gramaticales en textos técnicos
+- **Evaluación parcial 1**: traducción cronometrada de textos sobre IAG
 
-## Objetivos de Aprendizaje
+## Objetivos de aprendizaje
 
 Al finalizar esta unidad, podrás:
 
@@ -45,24 +45,18 @@ Al finalizar esta unidad, podrás:
 
 - **Evaluar críticamente** cuándo usar traducción humana vs. traducción híbrida según las necesidades del proyecto
 
-## Cronograma Semanal
+## Cronograma semanal
 
-### [Semana 4: Traducción Técnica, IAG y MQM](semana4/semana4-intro.md)
+### Semana 4: Traducción técnica, IAG y MQM
 Fundamentos de traducción técnica, campo de dominio de IAG, y el marco MQM
 
-### [Semana 5: Corpus y Terminología, Contraste Gramatical](semana5/semana5-intro.md)  
+### Semana 5: Corpus y terminología, contraste gramatical
 Corpus bilingüe sobre IAG, terminología especializada, elementos gramaticales español-inglés en textos técnicos, primer evaluación parcial
 
-### [Semana 6: Introducción a Lilt y Traducción Híbrida](semana6/semana6-intro.md)
+### Semana 6: Introducción a Lilt y traducción híbrida
 Capacitación en Lilt, traducción híbrida, y ensayo comparativo entre traducción humana y híbrida.
 
-## Comenzando
-
-Recuerda participar en las clases presenciales, realizar los ejercicios y entregar las actividades en la plataforma. Esta unidad incluye tu primera evaluación parcial, por lo que el compromiso activo desde el principio será fundamental para tu éxito.
-
-Las competencias que desarrolles aquí te prepararán para las unidades posteriores sobre textos científicos, especializados y literarios, donde la precisión terminológica y el uso estratégico de herramientas serán esenciales.
-
-### Recursos Clave de la Unidad
+## Recursos Clave de la Unidad
 - **Marco de evaluación MQM**: Criterios para traducción técnica de calidad
 - **Corpus bilingüe especializado**: Textos sobre inteligencia artificial generativa
 - **Plataforma Lilt**: Cuentas de acceso y capacitación profesional
@@ -82,4 +76,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¿Todo listo para comenzar?** Inicia con la [Semana 4: Traducción Técnica, IAG y MQM](semana4/semana4-intro.md) para dominar la traducción especializada en la era de la inteligencia artificial.
+**¿Todo listo para comenzar?** Inicia con la [Semana 4: Traducción técnica, IAG y MQM](semana4/semana4-intro.md) para dominar la traducción especializada en la era de la inteligencia artificial.

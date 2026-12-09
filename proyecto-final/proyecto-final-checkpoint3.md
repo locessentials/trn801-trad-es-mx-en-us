@@ -1,11 +1,11 @@
 ---
 layout: default
-title: Checkpoint 3 - Corpus
-parent: Proyecto Final
+title: Checkpoint 3 - corpus
+parent: Proyecto final
 nav_order: 4
 ---
 
-# Checkpoint 3: Corpus
+# Checkpoint 3: corpus
 
 ## Descripción de la Actividad
 

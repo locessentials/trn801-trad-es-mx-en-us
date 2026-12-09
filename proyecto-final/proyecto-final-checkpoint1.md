@@ -1,11 +1,11 @@
 ---
 layout: default
-title: Checkpoint 1 - Selección de Texto
-parent: Proyecto Final
+title: Checkpoint 1 - selección de texto
+parent: Proyecto final
 nav_order: 2
 ---
 
-# Checkpoint 1: Selección de Texto
+# Checkpoint 1: selección de texto
 
 ## Descripción de la Actividad
 

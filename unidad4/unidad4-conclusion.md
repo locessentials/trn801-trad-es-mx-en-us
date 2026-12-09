@@ -1,41 +1,39 @@
 ---
 layout: default
-title: Conclusión de la Unidad 4
+title: Conclusión - unidad 4
 parent: Unidad 4
 nav_order: 4
 ---
 
-# Conclusión de la Unidad 4: Traducción de Textos Especializados
-
-## Lo Que Has Logrado
+# Conclusión de la unidad 4: traducción de textos especializados
 
 Durante esta cuarta unidad, has desarrollado competencias avanzadas en la traducción de textos especializados del ámbito comercial, particularmente tratados entre México y Estados Unidos. Has aprendido a evaluar y aplicar diferentes metodologías de traducción, desde la traducción automática tradicional hasta la traducción híbrida con IAG, y has desarrollado habilidades profesionales de posedición según estándares internacionales.
 
 Estas competencias tecnológicas y metodológicas te posicionan favorablemente en un mercado laboral que demanda cada vez más profesionales capaces de integrar herramientas de traducción avanzadas con criterio experto.
 
-## Competencias Clave Desarrolladas
+## Competencias clave desarrolladas
 
-### Traducción de Textos Especializados
+### Traducción de textos especializados
 - **Manejo de terminología comercial** especializada en tratados México-Estados Unidos
 - **Comprensión de registro jurídico-comercial** y sus equivalencias español-inglés
 - **Traducción profesional** de documentos altamente especializados
 
-### Metodologías de Traducción Avanzadas
+### Metodologías de traducción avanzadas
 - **Traducción automática tradicional** y sus aplicaciones apropiadas
 - **Traducción híbrida con IAG** usando plataformas profesionales como Lilt
 - **Evaluación comparativa** de métodos según características del proyecto
 
-### Posedición Profesional
+### Posedición profesional
 - **Posedición light** para publicación inmediata según guías TAUS
 - **Posedición full** para estándares de calidad humana
 - **Criterios de selección** del nivel de posedición apropiado
 
-### Análisis Pragmático Español-Inglés
+### Análisis pragmático Español-Inglés
 - **Diferencias pragmáticas** en contextos comerciales internacionales
 - **Estrategias de equivalencia** cultural en tratados comerciales
 - **Adaptación de registro** según audiencias México-Estados Unidos
 
-## Conclusiones Principales
+## Conclusiones principales
 
 - **La integración de tecnologías de traducción automática e IAG es una realidad profesional** que requiere adaptación y especialización continua.
 
@@ -45,16 +43,16 @@ Estas competencias tecnológicas y metodológicas te posicionan favorablemente e
 
 - **El manejo efectivo de diferencias pragmáticas entre idiomas mejora significativamente la calidad** de la traducción en contextos especializados.
 
-## Preguntas de Reflexión
+## Preguntas de reflexión
 
 Considera estas preguntas mientras avanzas en el curso:
 
-1. **Integración Tecnológica:** ¿Cómo ha evolucionado tu perspectiva sobre el rol de la tecnología en la traducción profesional?
-2. **Metodología Apropiada:** ¿Qué criterios usarías para seleccionar entre traducción automática, híbrida o completamente humana?
-3. **Competencia Pragmática:** ¿Cuáles son las diferencias pragmáticas español-inglés que más impactan la traducción comercial?
-4. **Desarrollo Profesional:** ¿Qué competencias tecnológicas seguirás desarrollando para mantener tu ventaja competitiva?
+1. **Integración tecnológica:** ¿cómo ha evolucionado tu perspectiva sobre el rol de la tecnología en la traducción profesional?
+2. **Metodología apropiada:** ¿qué criterios usarías para seleccionar entre traducción automática, híbrida o completamente humana?
+3. **Competencia pragmática:** ¿cuáles son las diferencias pragmáticas español-inglés que más impactan la traducción comercial?
+4. **Desarrollo profesional:** ¿qué competencias tecnológicas seguirás desarrollando para mantener tu ventaja competitiva?
 
-## Mirando Hacia Adelante
+## Mirando hacia adelante
 
 Tu experiencia con textos especializados y metodologías avanzadas te prepara para la Unidad 5, donde exploraremos la traducción literaria. Las competencias de análisis pragmático y selección metodológica que has desarrollado serán esenciales al trabajar con textos donde la creatividad y la sensibilidad cultural son primordiales.
 
@@ -73,4 +71,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¿Todo listo para el siguiente desafío?** Continúa con la [Unidad 5: Traducción de Textos Literarios](../unidad5/unidad5-intro.md) para explorar la traducción creativa y las dimensiones artísticas de nuestra profesión.
+**¿Todo listo para el siguiente desafío?** Continúa con la [Unidad 5: traducción de textos literarios](../unidad5/unidad5-intro.md) para explorar la traducción creativa y las dimensiones artísticas de nuestra profesión.

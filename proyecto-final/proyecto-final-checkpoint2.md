@@ -1,11 +1,11 @@
 ---
 layout: default
-title: Checkpoint 2 - Especificaciones
-parent: Proyecto Final
+title: Checkpoint 2 - especificaciones
+parent: Proyecto final
 nav_order: 3
 ---
 
-# Checkpoint 2: Especificaciones
+# Checkpoint 2: especificaciones
 
 ## Descripción de la Actividad
 

@@ -1,11 +1,11 @@
 ---
 layout: default
-title: Evaluación del Proyecto Final
-parent: Proyecto Final
+title: Evaluación del proyecto final
+parent: Proyecto final
 nav_order: 8
 ---
 
-# Proyecto Final: La Evaluación de tu Trabajo
+# Proyecto final: la evaluación de tu trabajo
 
 ## Resumen de la Evaluación
 

@@ -1,11 +1,11 @@
 ---
 layout: default
-title: Checkpoint 5 - Traducción y Observaciones
-parent: Proyecto Final
+title: Checkpoint 5 - traducción y observaciones
+parent: Proyecto final
 nav_order: 6
 ---
 
-# Checkpoint 5: Traducción y Observaciones
+# Checkpoint 5: traducción y observaciones
 
 ## Descripción de la Actividad
 

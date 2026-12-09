@@ -1,11 +1,11 @@
 ---
 layout: default
-title: Entrega Final
-parent: Proyecto Final
+title: Entrega final
+parent: Proyecto final
 nav_order: 7
 ---
 
-# Entrega Final del Proyecto
+# Entrega final del proyecto
 
 ## Descripción
 

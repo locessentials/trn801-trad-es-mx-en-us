@@ -1,11 +1,11 @@
 ---
 layout: default
-title: Instrucciones Generales
-parent: Proyecto Final
+title: Instrucciones generales
+parent: Proyecto final
 nav_order: 1
 ---
 
-# Proyecto Final: Instrucciones Generales
+# Proyecto final: instrucciones generales
 
 ## Descripción del Proyecto
 

@@ -1,41 +1,39 @@
 ---
 layout: default
-title: Conclusión de la Unidad 3
+title: Conclusión - unidad 3
 parent: Unidad 3
 nav_order: 4
 ---
 
-# Conclusión de la Unidad 3: Traducción de Textos Científicos
-
-## Lo Que Has Logrado
+# Conclusión de la unidad 3: traducción de textos científicos
 
 Durante esta tercera unidad, has desarrollado competencias especializadas en traducción científica y evaluación de calidad que reflejan las prácticas profesionales más actuales de la industria. Has aprendido a manejar textos complejos sobre cambio climático, a aplicar marcos estandarizados de evaluación como MQM, y a utilizar herramientas profesionales como Label Studio que se emplean tanto en control de calidad de traducción como en entrenamiento de sistemas de inteligencia artificial.
 
 Este conocimiento te posiciona para participar en proyectos de traducción científica de alto nivel y te familiariza con metodologías de evaluación utilizadas en el desarrollo de tecnologías de traducción automática, competencias cada vez más valoradas en el mercado laboral actual.
 
-## Competencias Clave Desarrolladas
+## Competencias clave desarrolladas
 
-### Traducción Científica Especializada
+### Traducción científica especializada
 - **Manejo de terminología técnica** en textos sobre cambio climático
 - **Precisión conceptual** en la traducción de contenido científico
 - **Uso de corpus especializados** para validación terminológica
 
-### Evaluación Profesional de Calidad
+### Evaluación profesional de calidad
 - **Aplicación del marco MQM** para clasificación sistemática de errores
 - **Desarrollo de consenso** entre evaluadores para garantizar consistencia
 - **Armonización de criterios** según estándares internacionales de calidad
 
-### Herramientas Profesionales
+### Herramientas profesionales
 - **Dominio de Label Studio** para etiquetado y análisis de contenido
 - **Metodologías de evaluación** utilizadas en entrenamiento de sistemas de IA
 - **Control de calidad sistemático** según mejores prácticas de la industria
 
-### Contraste Tipográfico Español-Inglés
+### Contraste tipográfico Español-Inglés
 - **Diferencias de puntuación** entre sistemas lingüísticos
 - **Normas internacionales** para presentación de textos científicos
 - **Adaptación estilística** según audiencias y propósitos específicos
 
-## Conclusiones Principales
+## Conclusiones principales
 
 - **Las estrategias para manejar diferencias de puntuación entre español e inglés son clave** para lograr traducciones fluidas que cumplan con normas internacionales de presentación.
 
@@ -45,16 +43,16 @@ Este conocimiento te posiciona para participar en proyectos de traducción cient
 
 - **Este proceso de evaluación también ayuda a mejorar las habilidades de traducción** al desarrollar una mayor conciencia de los tipos de errores más comunes y sus soluciones.
 
-## Preguntas de Reflexión
+## Preguntas de reflexión
 
 Considera estas preguntas mientras avanzas en el curso:
 
-1. **Especialización Científica:** ¿Cómo ha evolucionado tu capacidad para manejar terminología compleja y conceptos científicos?
-2. **Evaluación Sistemática:** ¿Qué aspectos del marco MQM consideras más útiles para tu desarrollo profesional?
-3. **Herramientas Profesionales:** ¿Cómo se compara Label Studio con otras herramientas que has utilizado en el curso?
-4. **Consenso y Calidad:** ¿Qué estrategias desarrollaste para llegar a acuerdos con otros evaluadores?
+1. **Especialización científica:** ¿cómo ha evolucionado tu capacidad para manejar terminología compleja y conceptos científicos?
+2. **Evaluación sistemática:** ¿qué aspectos del marco MQM consideras más útiles para tu desarrollo profesional?
+3. **Herramientas profesionales:** ¿cómo se compara Label Studio con otras herramientas que has utilizado en el curso?
+4. **Consenso y calidad:** ¿qué estrategias desarrollaste para llegar a acuerdos con otros evaluadores?
 
-## Mirando Hacia Adelante
+## Mirando hacia adelante
 
 Tus competencias especializadas en traducción científica y evaluación de calidad te preparan para la Unidad 4, donde exploraremos textos especializados como tratados comerciales internacionales. Las habilidades de evaluación sistemática y trabajo colaborativo que has desarrollado serán esenciales al trabajar con documentos legales complejos y desarrollar consenso sobre interpretaciones jurídicas.
 
@@ -72,4 +70,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¿Todo listo para textos especializados?** Continúa con la [Unidad 4: Traducción de Textos Especializados](../unidad4/unidad4-intro.md) para explorar documentos gubernamentales emitidos para adelantar las relaciones internacionales y desarrollar competencias en traducción jurídica especializada.
+**¿Todo listo para textos especializados?** Continúa con la [Unidad 4: traducción de textos especializados](../unidad4/unidad4-intro.md) para explorar documentos gubernamentales emitidos para adelantar las relaciones internacionales y desarrollar competencias en traducción jurídica especializada.

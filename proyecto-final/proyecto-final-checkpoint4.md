@@ -1,11 +1,11 @@
 ---
 layout: default
-title: Checkpoint 4 - Glosario
-parent: Proyecto Final
+title: Checkpoint 4 - glosario
+parent: Proyecto final
 nav_order: 5
 ---
 
-# Checkpoint 4: Glosario
+# Checkpoint 4: glosario
 
 ## Descripción de la Actividad
 

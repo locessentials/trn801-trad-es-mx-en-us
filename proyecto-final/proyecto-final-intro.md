@@ -1,31 +1,27 @@
 ---
 layout: default
-title: Proyecto Final
+title: Proyecto final
 nav_order: 8
 has_children: true
 ---
 
-# Proyecto Final: Flujo de Trabajo Completo de Traducción
-
-## Bienvenida
+# Proyecto final: flujo de trabajo completo de traducción
 
 Te damos la bienvenida al proyecto final del curso, donde aplicarás todas las competencias desarrolladas durante el semestre en un proyecto de traducción profesional de tu elección. Este proyecto te permitirá demostrar tu dominio de la traducción inversa español-inglés y crear una muestra de trabajo para tu portafolio profesional.
-
-## Introducción
 
 El proyecto final es una oportunidad para que gestiones un proyecto de traducción completo de principio a fin, desde la selección del texto fuente hasta la entrega de la traducción final con su respectiva justificación. Trabajarás de manera gradual en los diferentes componentes del proyecto durante las semanas 7-17, y entregarás el paquete completo al final del semestre.
 
 Este proyecto refleja el tipo de trabajo que realizarás como traductor profesional, incluyendo la investigación preliminar, el desarrollo de especificaciones técnicas, la creación de recursos terminológicos, y la producción de una traducción que cumpla con estándares profesionales de calidad. Como en la práctica profesional, gestionarás tu propio proceso y timeline, y solo presentarás tu trabajo cuando esté completo.
 
-## Descripción General
+## Descripción general
 
 ### Modo de trabajo
 Trabajarás individualmente o en un grupo pequeño para este proyecto.
 
-### Texto Fuente
+### Texto fuente
 Seleccionarás un texto en español de aproximadamente 900-1200 palabras para traducir al inglés. El texto no debe haber sido traducido anteriormente, y debe representar el tipo de proyecto profesional que te interese realizar después de obtener tu título.
 
-### Componentes del Proyecto
+### Componentes del proyecto
 - **Justificación de selección** y el texto fuente
 - **Especificaciones técnicas** según parámetros estandarizados
 - **Corpus bilingüe** de textos de referencia (4-6 documentos)
@@ -33,7 +29,7 @@ Seleccionarás un texto en español de aproximadamente 900-1200 palabras para tr
 - **Traducción final** que cumpla con las especificaciones establecidas
 - **Justificación de decisiones** de traducción (5 párrafos)
 
-## Objetivos de Aprendizaje
+## Objetivos de aprendizaje
 
 Al finalizar este proyecto, podrás:
 
@@ -43,35 +39,35 @@ Al finalizar este proyecto, podrás:
 - **Completar el curso** al entregar este proyecto final
 - **Incluir trabajo profesional** en tu portafolio como muestra de traducción inversa español-inglés
 
-## Cronograma del Proyecto
+## Cronograma del proyecto
 
 Aunque solo entregarás el proyecto completo en la Semana 17, te recomendamos desarrollar los componentes gradualmente.
 
-### Timeline Recomendado
+### Timeline recomendado
 
 | Checkpoint | Semana | Detalles |
 | ---------- | ------ | -------- |
-| [Checkpoint 1: Selección de Texto y Justificación](proyecto-final-checkpoint1.md) | Semana 7 | Selección y justificación del texto fuente para tu proyecto de traducción. |
-| [Checkpoint 2: Especificaciones](proyecto-final-checkpoint2.md) | Semana 9 | Desarrollo de especificaciones técnicas usando parámetros estandarizados de Tranquality. |
-| [Checkpoint 3: Corpus](proyecto-final-checkpoint3.md) | Semana 12 | Creación de un corpus bilingüe de textos de referencia para tu proyecto. |
-| [Checkpoint 4: Glosario](proyecto-final-checkpoint4.md) | Semana 14 | Desarrollo de un glosario terminológico bilingüe especializado. |
-| [Checkpoint 5: Traducción y Observaciones](proyecto-final-checkpoint5.md) | Semana 16 | Producción de la traducción final y observaciones de decisiones. |
-| [Entrega Final](proyecto-final-entrega.md) | Semana 17 | Compilación de todos los componentes y entrega. |
+| [Checkpoint 1: selección de texto y justificación](proyecto-final-checkpoint1.md) | Semana 7 | Selección y justificación del texto fuente para tu proyecto de traducción. |
+| [Checkpoint 2: especificaciones](proyecto-final-checkpoint2.md) | Semana 9 | Desarrollo de especificaciones técnicas usando parámetros estandarizados de Tranquality. |
+| [Checkpoint 3: corpus](proyecto-final-checkpoint3.md) | Semana 12 | Creación de un corpus bilingüe de textos de referencia para tu proyecto. |
+| [Checkpoint 4: glosario](proyecto-final-checkpoint4.md) | Semana 14 | Desarrollo de un glosario terminológico bilingüe especializado. |
+| [Checkpoint 5: traducción y observaciones](proyecto-final-checkpoint5.md) | Semana 16 | Producción de la traducción final y observaciones de decisiones. |
+| [Entrega final](proyecto-final-entrega.md) | Semana 17 | Compilación de todos los componentes y entrega. |
 
-### Una Sola Entrega
+### Una sola entrega
 
 Este proyecto refleja la realidad profesional de la traducción: los clientes no ven tu trabajo hasta que esté completo y listo para uso. Debes gestionar tu propio proceso, timeline y control de calidad. Esta estructura te ayuda a desarrollar:
 
-- **Autonomía profesional**: Capacidad de gestionar proyectos sin supervisión constante
-- **Gestión de tiempo**: Habilidad para distribuir trabajo complejo a lo largo del tiempo
-- **Control de calidad**: Responsabilidad de revisar y refinar tu trabajo antes de entregar
-- **Planificación estratégica**: Competencia para dividir proyectos grandes en fases manejables
+- **Autonomía profesional**: capacidad de gestionar proyectos sin supervisión constante
+- **Gestión de tiempo**: habilidad para distribuir trabajo complejo a lo largo del tiempo
+- **Control de calidad**: responsabilidad de revisar y refinar tu trabajo antes de entregar
+- **Planificación estratégica**: competencia para dividir proyectos grandes en fases manejables
 
-### Aprovecha las Horas de Clase
+### Aprovecha las horas de clase
 
 Aunque no hay entregas intermedias obligatorias, **puedes y debes** utilizar las horas de clase para:
 
-**Semanas 6-7: Selección de Texto y Justificaciones**
+**Semanas 6-7: Selección de texto y justificaciones**
 - Confirmar que tu texto fuente es apropiado en extensión y complejidad
 - Validar que el tema tiene recursos suficientes para corpus y glosario
 - Recibir orientación sobre la viabilidad de tu elección
@@ -96,7 +92,7 @@ Aunque no hay entregas intermedias obligatorias, **puedes y debes** utilizar las
 - Obtener orientación sobre la navegación de pérdidas y ganancias
 - Discutir la aplicación de principios teóricos a tu texto
 
-**Semana 17: Entrega Final**
+**Semana 17: Entrega final**
 - Obtener orientación sobre qué hay que entregar
 - Resolver dudas sobre la organización de los archivos entregables
 - Confirmar la fecha límite para la entrega del proyecto
@@ -107,12 +103,12 @@ El proyecto final representa **10% de tu calificación final del curso** (10 pun
 
 Tu trabajo será evaluado holísticamente considerando:
 
-- **Selección de Texto y Justificaciones** (1 punto): Selección apta y conciencia crítica sobre la selección
-- **Recursos Lingüísticos** (3 puntos): Calidad y completitud de especificaciones, corpus y glosario
-- **Traducción y Observaciones** (5 puntos): Efectividad según marco MQM en terminología, precisión, convenciones lingüísticas, estilo, convenciones locales y adecuación del público y conciencia crítica y reflexión sobre decisiones de traducción
-- **Presentación Profesional** (1 punto): Organización, nomenclatura, completitud del paquete
+- **Selección de texto y justificaciones** (1 punto): selección apta y conciencia crítica sobre la selección
+- **Recursos lingüísticos** (3 puntos): calidad y completitud de especificaciones, corpus y glosario
+- **Traducción y observaciones** (5 puntos): efectividad según marco MQM en terminología, precisión, convenciones lingüísticas, estilo, convenciones locales y adecuación del público y conciencia crítica y reflexión sobre decisiones de traducción
+- **Presentación profesional** (1 punto): organización, nomenclatura, completitud del paquete
 
-### [Ver Criterios de Evaluación Detallados](proyecto-final-evaluaciones.md)
+**[Ver criterios de evaluación detallados](proyecto-final-evaluaciones.md)**
 
 ## Comenzando
 
@@ -143,4 +139,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¿Todo listo para tu proyecto final?** Comienza con las [Instrucciones Generales del Proyecto](proyecto-final-instrucciones.md) para entender el proceso completo.
+**¿Todo listo para tu proyecto final?** Comienza con las [Instrucciones generales del proyecto](proyecto-final-instrucciones.md) para entender el proceso completo.

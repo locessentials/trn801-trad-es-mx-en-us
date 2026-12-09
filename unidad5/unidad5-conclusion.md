@@ -1,41 +1,39 @@
 ---
 layout: default
-title: Conclusión de la Unidad 5
+title: Conclusión - unidad 5
 parent: Unidad 5
 nav_order: 4
 ---
 
-# Conclusión de la Unidad 5: La Traducción de Textos Literarios
-
-## Lo Que Has Logrado
+# Conclusión de la unidad 5: la traducción de textos literarios
 
 Durante esta quinta y última unidad, has desarrollado competencias especializadas en traducción literaria, específicamente enfocadas en llevar la literatura mexicana a audiencias estadounidenses. Has aprendido de la experiencia profesional de George Henson, reflexionado sobre los aspectos éticos de la traducción, y aplicado todas las competencias del curso en el contexto creativo y culturalmente complejo de la traducción literaria.
 
 Este conocimiento corona tu formación en traducción inversa y representa la síntesis de todas las competencias desarrolladas a lo largo del curso, preparándote para enfrentar los desafíos más complejos de la traducción profesional especializada.
 
-## Competencias Clave Desarrolladas
+## Competencias clave desarrolladas
 
-### Traducción Literaria Especializada
+### Traducción literaria especializada
 - **Comprensión de la traducción literaria** mexicana para audiencias estadounidenses
 - **Estrategias específicas** para preservar estilo y voz cultural en traducción inversa
 - **Competencias de escritura creativa** aplicables a diversos campos profesionales
 
-### Perspectivas Profesionales
+### Perspectivas profesionales
 - **Conocimiento del trabajo** de traductores literarios especializados en literatura mexicana
 - **Comprensión del mercado** de traducción literaria español-inglés
 - **Técnicas profesionales** aplicadas por traductores reconocidos internacionalmente
 
-### Ética en la Traducción
+### Ética en la traducción
 - **Principios éticos generales** en la práctica de traducción profesional
 - **Consideraciones específicas** para la traducción inversa y cultural
 - **Responsabilidades profesionales** según códigos de asociaciones internacionales
 
-### Evaluación Colaborativa
+### Evaluación colaborativa
 - **Competencias de evaluación crítica** de traducciones literarias
 - **Habilidades de retroalimentación constructiva** entre profesionales
 - **Criterios de calidad** específicos para traducción literaria
 
-## Conclusiones Principales
+## Conclusiones principales
 
 - **La traducción literaria requiere una creatividad especial** para preservar tanto el contenido como el estilo original, especialmente en el contexto México-Estados Unidos.
 
@@ -45,16 +43,16 @@ Este conocimiento corona tu formación en traducción inversa y representa la s�
 
 - **Es esencial mantener principios éticos**, comprender el género literario y establecer criterios de calidad específicos para cada contexto de traducción.
 
-## Preguntas de Reflexión
+## Preguntas de reflexión
 
 Considera estas preguntas mientras te preparas para el proyecto final:
 
-1. **Competencia Literaria:** ¿Cómo ha evolucionado tu comprensión de los desafíos únicos de la traducción literaria?
-2. **Perspectiva Cultural:** ¿Qué aprendiste sobre la importancia de preservar la voz cultural mexicana para audiencias estadounidenses?
-3. **Ética Profesional:** ¿Cómo influyen los principios éticos en tus decisiones de traducción literaria?
-4. **Síntesis del Curso:** ¿Cómo integra la traducción literaria todas las competencias desarrolladas en las unidades anteriores?
+1. **Competencia literaria:** ¿cómo ha evolucionado tu comprensión de los desafíos únicos de la traducción literaria?
+2. **Perspectiva cultural:** ¿qué aprendiste sobre la importancia de preservar la voz cultural mexicana para audiencias estadounidenses?
+3. **Ética profesional:** ¿cómo influyen los principios éticos en tus decisiones de traducción literaria?
+4. **Síntesis del curso:** ¿cómo integra la traducción literaria todas las competencias desarrolladas en las unidades anteriores?
 
-## Mirando Hacia Adelante
+## Mirando nacia adelante
 
 Tu sólida formación en traducción literaria y los principios éticos de la traducción te preparan para el Proyecto Final, donde demostrarás la síntesis completa de todas las competencias desarrolladas a lo largo del curso. Las habilidades de escritura creativa, evaluación crítica y sensibilidad cultural que has desarrollado serán esenciales para completar exitosamente tu proyecto integrador.
 
@@ -72,4 +70,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¿Todo listo para el desafío final?** Continúa con el [Proyecto Final](../proyecto-final/proyecto-final-intro.md) para demostrar la síntesis completa de todas las competencias de traducción inversa desarrolladas a lo largo del curso.
+**¿Todo listo para el desafío final?** Continúa con el [Proyecto final](../proyecto-final/proyecto-final-intro.md) para demostrar la síntesis completa de todas las competencias de traducción inversa desarrolladas a lo largo del curso.
