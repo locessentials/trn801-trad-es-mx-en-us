@@ -19,20 +19,21 @@ Al completar este checkpoint, habrás:
 
 ## Parámetros de traducción estandarizados de Tranquality
 
-Para el proyecto final, trabajarás con la misma plantilla de especificaciones estandarizadas de Tranquality con la que hemos trabajado desde el principio del curso.
+Para el proyecto final, trabajarás con la misma [plantilla de especificaciones estandarizadas de Tranquality](../unidad1/semana2/tranquality-spex-esp.md) con la que hemos trabajado desde el principio del curso. Esta herramienta profesional te permitirá definir sistemáticamente todos los aspectos técnicos de tu proyecto de traducción.
 
 ![Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background ]({{ '/images/UIC_ClassCover-AsCircle.png' | relative_url }}){: .tip-circle }
 
-La **hoja de trabajo "Evaluaciones de compañeros"** es una plantilla con la que tienes que trabajar para esta tarea. Asegúrate de rellenar todo en la plantilla, ya que entregar un documento completo vale en tu nota para esta tarea.
+*Trabajarás con las especificaciones estandarizadas de Transquality para este proyecto. Una recreación de estas especificaciones está disponible en formato de una plantilla de Word.*
 
-**[Accede la plantilla para tu tarea](Plantilla_EvaluacionesDeCompañeros.zip)**
+***[Accede a la plantilla de las especificaciones de Tranquality en formato Word](../unidad1/semana2/referencias/Tranquality_Especificaciones-Plantilla_ES-MX.zip)***
 
-### Parámetros de Traducción Estandarizados por Tranquality - Plantilla
-Trabajarás con la plantilla oficial que hemos utilizado durante el curso. Esta herramienta profesional te permitirá definir sistemáticamente todos los aspectos técnicos de tu proyecto de traducción.
+<span class="clear"></span>
 
-## Proceso de Desarrollo
+---
 
-### Análisis Contextual
+## Proceso de desarrollo
+
+### Análisis contextual
 Piensa detenidamente en los **requisitos específicos** de tu proyecto al completar las especificaciones. Considera:
 - El contexto original del texto fuente
 - La audiencia meta para tu traducción
@@ -41,27 +42,29 @@ Piensa detenidamente en los **requisitos específicos** de tu proyecto al comple
 - Consideraciones culturales y locales
 - Especificaciones técnicas de formato y presentación
 
-### Demostración de Competencia
+### Demostración de competencia
 Tus especificaciones deben demostrar que entiendes:
-- **Contexto amplio**: Cómo se sitúa tu texto en un contexto profesional y cultural más amplio
-- **Requisitos específicos**: Las necesidades particulares para lograr adecuación a la audiencia
-- **Propósito claro**: Los objetivos específicos que debe cumplir tu traducción
+- **Contexto amplio**: cómo se sitúa tu texto en un contexto profesional y cultural más amplio
+- **Requisitos específicos**: las necesidades particulares para lograr adecuación a la audiencia
+- **Propósito claro**: los objetivos específicos que debe cumplir tu traducción
 
-### Flexibilidad Profesional
+### Flexibilidad profesional
 Ten en cuenta que podrías necesitar realizar **ajustes** en este documento a medida que vayas creando más contexto para tu proyecto durante los siguientes checkpoints. Las especificaciones son un documento de trabajo que puede evolucionar.
+
+---
 
 ## Entregables
 
-**Plantilla Completada**
-Utiliza todos los campos relevantes de la plantilla de Tranquality, adaptándolos específicamente a tu proyecto de traducción. **La plantilla está disponible en Teams.**
+**Especificaciones completadas**  
+Asegúrate de rellenar por completo la plantilla de Tranquality, adaptando los requisitos a tu proyecto de traducción.
 
-**Información administrativa**
+**Información administrativa**  
 Añade una sección a las especificaciones con la siguiente información:
 - **Nombres** de las personas que desarrollaron las especificaciones
 - **Toma de decisiones** para elementos más complejos
 - **Contribuciones de tiempo** de cada persona
 
-**Archivo de Especificaciones***
+**Archivo de especificaciones***
 - **Formato**: MS Word
 - **Nomenclatura**: `[Apellidos]_Proyecto-Final-Especificaciones.docx`
 - **Ejemplo**: 
@@ -70,11 +73,13 @@ Añade una sección a las especificaciones con la siguiente información:
 
 **Recordatorio: Cada vez que entregues, debes incluir todos los componentes del proyecto completados hasta ese momento en la misma carpeta comprimida (.zip)**
 
+---
+
 ## Evaluación
 
-### Escala de Calificación
-- **1 punto**: Adecuado y completo
-- **0 puntos**: Inadecuado e incompleto
+### Escala de calificación
+- **1 punto**: adecuado y completo
+- **0 puntos**: inadecuado e incompleto
 
 ---
 
@@ -91,4 +96,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¿Todo listo para el siguiente paso?** Continúa con el [Checkpoint 3: Corpus](proyecto-final-checkpoint3.md) para desarrollar tus textos de referencia.
+**¿Todo listo para el siguiente paso?** Continúa con el [Checkpoint 3: corpus](proyecto-final-checkpoint3.md) para desarrollar tus textos de referencia.
