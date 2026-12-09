@@ -2,7 +2,7 @@
 layout: default
 title: Proyecto Final
 parent: Descripción General
-nav_order: 2
+nav_order: 1
 ---
 
 # Proyecto Final: Flujo de Trabajo Completo de Traducción

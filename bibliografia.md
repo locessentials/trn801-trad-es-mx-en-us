@@ -1,8 +1,7 @@
 ---
 layout: default
 title: Bibliografía
-parent: Descripción General
-nav_order: 5
+nav_order: 10
 ---
 
 # Bibliografía
@@ -134,4 +133,3 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¿Listas y listos para el primero desafío?** Comienza con la [Unidad 1: Traducción Inversa y Textos Generales](../unidad1/unidad1-intro.md) para iniciar tu viaje en la traducción profesional inversa español-inglés.

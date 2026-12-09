@@ -67,4 +67,4 @@ El curso concluye con un proyecto final que sintetiza el conocimiento y las habi
 
 ---
 
-**Siguiente:** Conoce la [Diseñadora del Curso](sobre-la-diseñadora.md) y lo que espera de ti, o explora el esquema de esta sección a continuación.
+**Siguiente:** Conoce el [Proyecto Final](proyecto-final.md) - la experiencia culminante que demuestra tu dominio del flujo de trabajo profesional de traducción.

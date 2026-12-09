@@ -163,3 +163,5 @@ Copia el contenido descargado y prueba estos prompts:
 ---
 
 **¡Felicitaciones!** Has completado exitosamente Traducción Inversa A > B y estás listo para aplicar tus habilidades integrales de traducción en contextos profesionales. Continúa construyendo tu experiencia a través de la práctica del mundo real y el desarrollo profesional continuo.
+
+**Siguiente:** Visita la [Bibliografía](bibliografia.md) para repasar los recursos y las lecturas recomendadas del curso.

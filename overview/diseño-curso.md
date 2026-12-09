@@ -2,7 +2,7 @@
 layout: default
 title: Sobre la Diseñadora
 parent: Descripción General
-nav_order: 1
+nav_order: 4
 ---
 
 # Sobre la Diseñadora: Alaina Brandt
@@ -13,9 +13,14 @@ Hola, mi nombre es Alaina Brandt y diseñé los contenidos de este curso. Soy tr
 
 ¿Te interesa colaborar en tecnología multilingüe y procesamiento del lenguaje natural? Me encantaría conectar con investigadoras, investigadores y profesionales que trabajan en la intersección del lenguaje y la tecnología.
 
-Puedes conectar conmigo en LinkedIn: [https://www.linkedin.com/in/alainambrandt/](https://www.linkedin.com/in/alainambrandt/)
+Puedes conectar conmigo en LinkedIn: [https://www.linkedin.com/in/alainambrandt/](https://www.linkedin.com/in/alainambrandt/)  
+Mi correo: [alaina@locessentials.com](mailto:alaina@locessentials.com)  
 
 ¡Les deseo mucho éxito en este curso! Espero que aprendan mucho sobre la traducción del español al inglés, y en particular sobre los intercambios sociales, culturales y lingüísticos entre México y los Estados Unidos.
+
+## El currículo de LocEssentials
+
+**Trn801: Traducción de español al inglés (MX>US)** forma parte del [currículo de LocEssentials](https://locessentials.com/courses/), con cursos sobre traducción, localización y tecnología. También ofrecemos servicios adicionales que puedes adquirir junto con tu trabajo en nuestros cursos de acceso abierto, como constancias de aprobación y asesoría personalizada. Te invitamos cordialmente a explorar el resto de nuestros cursos. Si tienes alguna pregunta, no dudes en [ponerte en contacto](https://www.google.com/search?q=mailto%3Aalaina%40locessentials.com).
 
 ## Agradecimientos
 
@@ -27,4 +32,4 @@ Después de establecer el esquema en la primavera de 2025, se diseñó este wiki
 
 ---
 
-**Siguiente:** Conoce el [Proyecto Final](proyecto-final.md) - la experiencia culminante que demuestra tu dominio del flujo de trabajo profesional de traducción.
+**¿Todo listo para el primero desafío?** Comienza con la [Unidad 1: Traducción Inversa y Textos Generales](../unidad1/unidad1-intro.md) para iniciar tu viaje en la traducción profesional inversa español-inglés.

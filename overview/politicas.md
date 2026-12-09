@@ -2,7 +2,7 @@
 layout: default
 title: Políticas
 parent: Descripción General
-nav_order: 3
+nav_order: 2
 ---
 
 # Políticas del Curso

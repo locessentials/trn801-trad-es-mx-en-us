@@ -2,7 +2,7 @@
 layout: default
 title: Cómo Usar estos Contenidos
 parent: Descripción General
-nav_order: 4
+nav_order: 3
 ---
 
 # Cómo Usar los Contenidos de este Curso
@@ -92,4 +92,4 @@ Esta es práctica profesional real—las y los traductores en la industria colab
 
 ---
 
-**Siguiente:** Explora la [Bibliografía](bibliografia.md) para recursos del curso y lecturas recomendadas.
+**Siguiente:** Aprende sobre el [Diseño del Curso](diseño-curso.md) y lo que la diseñadora espera de ti.
