@@ -11,7 +11,7 @@ El proyecto final se evalúa a través de **cinco checkpoints** y **una entrega 
 
 ---
 
-## Distribución de Puntos
+## Distribución de puntos
 
 | Checkpoint | Componente | Puntos | Criterios de la Evaluación |
 |------------|------------|---------|-------------------|
@@ -19,7 +19,7 @@ El proyecto final se evalúa a través de **cinco checkpoints** y **una entrega 
 | 2 | Especificaciones | 1 | Adecuado y completo o no |
 | 3 | Corpus | 1 | Adecuado y útil no |
 | 4 | Glosario | 1 | Completo y con alta correspondencia o no |
-| 5 | Traducción + Observaciones | 5 | Efectiva o no; completa o no |
+| 5 | Traducción + observaciones | 5 | Efectiva o no; completa o no |
 | Final | Entrega final | 1 | Completa y refinada o no |
 |  | **Total** | **10 puntos** | |
 
@@ -92,8 +92,7 @@ Después de la evaluación MQM y tomando en cuenta su correspondencia y legibili
 
 #### Observaciones (1 punto)
 
-**Estructura requerida**
-Para compartir sus observaciones sobre la traducción, escribe un ensayo que incluye estos **cinco párrafos**:
+Para el componente de tus observaciones sobre la traducción, escribe un ensayo que incluye estos **cinco párrafos**:
 
 1. **Introducción**: características del texto y overview de la justificación
 2. **Retos**: desafíos específicos enfrentados durante la traducción
@@ -101,7 +100,7 @@ Para compartir sus observaciones sobre la traducción, escribe un ensayo que inc
 4. **Pérdidas y Ganancias**: navegación estratégica de limitaciones y beneficios
 5. **Conclusión**: reflexión sobre el aprendizaje del proyecto
 
-**Criterios de Evaluación**
+**Criterios de evaluación para las observaciones**
 
 | **Calificación** | **Características** |
 | ------------------------------- | ------------------------------ |
@@ -122,7 +121,7 @@ La carpeta final debe incluir **todos** los siguientes elementos:
 
 **Recordatorio: cada vez que entregues, debes incluir todos los componentes del proyecto completados hasta ese momento en la misma carpeta comprimida (.zip)**
 
-**Criterios de Evaluación**
+**Criterios de evaluación para la calidad de la entrega final**
 
 | **Calificación** | **Características** |
 | ------------------------------- | ------------------------------ |
