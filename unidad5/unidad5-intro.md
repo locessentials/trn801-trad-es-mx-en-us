@@ -50,7 +50,7 @@ Siendo simpátic@ en la traducción, modismo mexicanos y traducción del texto s
 ### Semana 15: La ética en la traducción
 Conclusiones sobre la ética de la traducción en general y de la traducción inversa y tercera evaluación parcial mediante la evaluación colaborativa de traducciones literarias
 
-## Recursos Clave de la Unidad
+## Recursos clave de la unidad
 - **Entrevista con George Henson**: Perspectivas profesionales de traducción literaria
 - **Literatura Mexicana**: Los proyectos literarios de textos no traducidos previamente al inglés
 - **Códigos de Ética**: ATA y OMT para asociaciones profesionales de traducción

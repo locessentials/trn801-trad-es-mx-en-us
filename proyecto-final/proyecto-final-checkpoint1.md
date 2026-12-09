@@ -7,40 +7,44 @@ nav_order: 2
 
 # Checkpoint 1: selección de texto
 
-## Descripción de la Actividad
+Para esta primera fase de tu proyecto, seleccionarás el texto fuente que traducirás durante el semestre. Como esta decisión es fundamental para el éxito de tu proyecto, ya que determinará el alcance, la complejidad, y las oportunidades de aprendizaje de todo tu trabajo final, hay que escribir una breve justificación sobre tu elección para esta tarea.
 
-Para esta primera fase de tu proyecto, seleccionarás el texto fuente que traducirás durante el semestre. Esta decisión es fundamental para el éxito de tu proyecto, ya que determinará el alcance, la complejidad, y las oportunidades de aprendizaje de todo tu trabajo final.
-
-## Objetivos Específicos
+**Objetivos específicos**
 
 Al completar este checkpoint, habrás:
 - Identificado un texto apropiado para traducción profesional español-inglés
 - Demostrado criterio profesional en la selección de proyectos
 - Establecido las bases para el desarrollo de tu portafolio de traducción
 
-## Requisitos del Texto Fuente
+---
 
-### Especificaciones Técnicas
+## Requisitos para el texto fuente que seleccionas
+
+### Especificaciones técnicas
 - **Extensión**: 900-1200 palabras en español
-- **Idioma meta**: Inglés para los Estados Unidos
-- **Estado de traducción**: No debe haber sido traducido anteriormente
-- **Originalidad académica**: No puedes usar textos trabajados en otras clases
+- **Idioma meta**: inglés para los Estados Unidos
+- **Estado de traducción**: no debe haber sido traducido anteriormente
+- **Originalidad académica**: no puedes usar textos trabajados en otras clases
 
-### Flexibilidad de Extensión
-Puedes trabajar con un texto más largo si lo deseas, pero **no estás obligada/o** a hacerlo. La extensión mínima permite demostrar competencias profesionales sin sobrecargar el proyecto. Solo recibirás retroalimentación sobre hasta 1200 palabras.
+### Flexibilidad de la extensión
+Puedes trabajar con un texto más largo si lo deseas, pero **no estás obligadx** a hacerlo. La extensión mínima permite demostrar competencias profesionales sin sobrecargar el proyecto. Solo recibirás retroalimentación sobre hasta 1200 palabras.
 
-## Criterios de Selección Recomendados
+### Criterios de selección Recomendados
 
-### Relevancia Profesional
-Selecciona un texto que represente el tipo de **proyecto profesional** que realizarías después de obtener tu título. Considera tu área de especialización e intereses profesionales futuros.
-
-### Interés Personal
+#### Interés Personal
 Elige un tema que te **interese genuinamente**. El entusiasmo por el contenido mejorará la calidad de tu trabajo y facilitará el proceso de investigación terminológica.
 
-### Accesibilidad de Recursos
+#### Relevancia Profesional
+Selecciona un texto que represente el tipo de **proyecto profesional** que realizarías después de obtener tu título. Considera tu área de especialización e intereses profesionales futuros.
+
+#### Accesibilidad de Recursos
 Asegúrate de que existan **fuentes de referencia** suficientes para desarrollar tu corpus y glosario en el área temática seleccionada.
 
-## Contenido de la Justificación
+---
+
+## Contenido de la justificación que hay que escribir
+
+Como parte de esta primera fase de tu proyecto, hay que escribir una justificación para el texto que escogiste. Así que deja que las preguntas que responderás en tu justificación también guíen tu selección.
 
 Tu justificación debe demostrar:
 
@@ -48,34 +52,36 @@ Tu justificación debe demostrar:
 - ¿Por qué este tema se alinea con tus intereses y objetivos profesionales?
 - ¿Qué competencias específicas te permitirá desarrollar este texto?
 
-### Conocimiento del Mercado
+### Conocimiento del mercado
 - ¿Qué oportunidades profesionales existen en esta área de traducción?
 - ¿Cómo se relaciona este tipo de texto con las demandas del mercado actual?
 
-### Análisis Crítico
+### Análisis crítico
 - ¿Qué desafíos específicos anticipas en la traducción de este texto?
 - ¿Por qué consideras que la elección del texto es razonable y viable?
 
-## Citación de Fuentes
+### Citación de fuentes
 
-### Información Requerida
-- **Autor/a** del texto original
+#### Información requerida
+- **Autor** del texto original
 - **Título completo** del documento
 - **Fuente** donde obtuviste el texto
 - **URL** si está disponible en línea
 - **Fecha** de acceso si es un recurso digital
 
-### Formato de Citación
-Utiliza el formato de citación apropiado para el tipo de fuente (artículo académico, sitio web, documento oficial, etc.).
+#### Formato de citación
+Utiliza el formato de citación apropiado para el tipo de fuente (artículo académico, sitio web, documento oficial, etc.). Recomendamos el formato APA.
+
+---
 
 ## Entregables
 
-### 1. Texto Fuente
-- **Formato**: Archivo MS Word
-- **Nomenclatura**: `[ApellidosDelAutor]_[TítuloAbreviadoDelDocumento]_ES-MX.docx`
-- **Ejemplo**: `Aguilar_LaIAenMedicina_ES-MX.docx`
+### 1. Texto fuente
+- **Formato**: archivo MS Word
+- **Nomenclatura**: `[ApellidosDeAutor]_[TítuloAbreviadoDelDocumento]_ESP-VARIANTE.docx`
+- **Ejemplo**: `Aguilar_LaIAenMedicina_ESP-MEX.docx`
 
-### 2. Justificación de Selección
+### 2. Justificación de selección
 
 **Información administrativa**
 - **Nombres** de las personas que integran el equipo
@@ -86,17 +92,19 @@ Utiliza el formato de citación apropiado para el tipo de fuente (artículo acad
 - **Extensión**: 3-5 frases
 
 **Entregable**
-- **Formato**: Archivo MS Word
-- **Nomenclatura**: `[Apellidos]_Proyecto-Final-Justificación.docx`
+- **Formato**: archivo MS Word
+- **Nomenclatura**: `[Apellidos]_ProyectoFinal-Justificación.docx`
 - **Ejemplo**: 
-  - Projecto individual: `González_Proyecto-Final-Justificación.docx`
-  - Projecto grupal: `González-ReyesMartinéz_Proyecto-Final-Justificación.docx`
+  - Projecto individual: `González_ProyectoFinal-Justificación.docx`
+  - Projecto grupal: `González-ReyesMartinéz_ProyectoFinal-Justificación.docx`
+
+---
 
 ## Evaluación
 
-### Criterio de Aprobación
-- **Aprobado**: El texto cumple con todos los requisitos técnicos y la justificación demuestra criterio profesional apropiado (1 punto)
-- **No aprobado**: El texto no cumple con los requisitos o la justificación carece de análisis crítico suficiente (0 puntos)
+### Criterio de aprobación
+- **Aprobado**: el texto cumple con todos los requisitos técnicos y la justificación demuestra criterio profesional apropiado (1 punto)
+- **No aprobado**: el texto no cumple con los requisitos o la justificación carece de análisis crítico suficiente (0 puntos)
 
 ---
 
@@ -113,4 +121,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¿Todo listo para el siguiente paso?** Continúa con el [Checkpoint 2: Especificaciones](proyecto-final-checkpoint2.md) para desarrollar las especificaciones técnicas de tu proyecto.
+**¿Todo listo para el siguiente paso?** Continúa con el [Checkpoint 2: especificaciones](proyecto-final-checkpoint2.md) para desarrollar las especificaciones técnicas de tu proyecto.

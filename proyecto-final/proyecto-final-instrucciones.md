@@ -7,47 +7,49 @@ nav_order: 1
 
 # Proyecto final: instrucciones generales
 
-## Descripción del Proyecto
-
 El proyecto final te dará la oportunidad de traducir un documento de tu elección aplicando todas las competencias desarrolladas durante el curso. Este proyecto profesional te permitirá crear una muestra de trabajo para tu portafolio mientras demuestras tu dominio de la traducción inversa español-inglés.
 
-## Metodología de Trabajo
+## Metodología
 
 ### Modo de trabajo
 Trabajarás individualmente o en un grupo pequeño para este proyecto.
 
-### Proceso Gradual
+### Proceso gradual
 El proyecto se desarrolla a través de seis checkpoints que puedes completar según tu propio ritmo durante el semestre. Tienes la flexibilidad de:
 - Trabajar semana a semana siguiendo las recomendaciones del cronograma
 - Completar varios checkpoints simultáneamente
 - Entregar todos los componentes al final del semestre
 
-### Entregas y Retroalimentación
-- Cada vez que entregues, debes incluir **todos los componentes del proyecto completados hasta ese momento** en una carpeta comprimida (.zip)
-- Puedes solicitar retroalimentación sobre tu trabajo en cualquier momento durante horas de oficina
-- La evaluación final se realizará cuando entregues tu proyecto completo
+### Entregas y retroalimentación
+- Cada vez que entregues, debes incluir **todos los componentes del proyecto completados hasta ese momento** en una carpeta comprimida (.zip).
+- Puedes solicitar retroalimentación sobre tu trabajo en cualquier momento durante tiempo de trabajo en clase o horas de oficina o tiempo.
+- La evaluación final se realizará cuando entregues tu proyecto completo.
 
-## Componentes del Proyecto
+---
 
-### Fase Preparatoria
-1. **[Checkpoint 1: Selección de Texto](proyecto-final-checkpoint1.md)**
-2. **[Checkpoint 2: Especificaciones](proyecto-final-checkpoint2.md)**
-3. **[Checkpoint 3: Corpus](proyecto-final-checkpoint3.md)**
-4. **[Checkpoint 4: Glosario](proyecto-final-checkpoint4.md)**
+## Componentes del proyecto
 
-### Fase de Producción
-5. **[Checkpoint 5: Traducción y Justificación](proyecto-final-checkpoint5.md)**
+### Fase preparatoria
+1. **[Checkpoint 1: selección de Texto](proyecto-final-checkpoint1.md)**
+2. **[Checkpoint 2: especificaciones](proyecto-final-checkpoint2.md)**
+3. **[Checkpoint 3: corpus](proyecto-final-checkpoint3.md)**
+4. **[Checkpoint 4: glosario](proyecto-final-checkpoint4.md)**
 
-### Fase de Entrega
-6. **[Entrega Final](proyecto-final-entrega.md)**
+### Fase de producción
+5. **[Checkpoint 5: traducción y justificación](proyecto-final-checkpoint5.md)**
 
-## Criterios de Selección del Texto
+### Fase de entrega
+6. **[Entrega final](proyecto-final-entrega.md)**
 
-### Requisitos Obligatorios
+---
+
+## Criterios de selección del texto
+
+### Requisitos obligatorios
 - **Extensión**: 900-1200 palabras en español
-- **Idioma meta**: Inglés para los Estados Unidos
-- **Originalidad**: No debe haber sido traducido anteriormente
-- **Novedad**: No puedes usar textos trabajados en otras clases
+- **Idioma meta**: inglés para los Estados Unidos
+- **Originalidad**: no debe haber sido traducido anteriormente
+- **Novedad**: no puedes usar textos trabajados en otras clases
 
 ### Recomendaciones
 - Selecciona un tema que te **interese genuinamente**
@@ -55,16 +57,18 @@ El proyecto se desarrolla a través de seis checkpoints que puedes completar seg
 - Busca textos con **terminología especializada** apropiada para tu nivel
 - Asegúrate de tener **acceso a fuentes de referencia** para tu área temática
 
-## Estándares Profesionales
+---
 
-### Especificaciones Técnicas
+## Estándares profesionales
+
+### Especificaciones técnicas
 Utilizarás los **Parámetros de traducción estandarizados por Tranquality** para definir las especificaciones de tu proyecto, considerando:
 - Audiencia meta específica
 - Propósito de la traducción
 - Registro y estilo apropiados
 - Convenciones del género textual
 
-### Calidad de Traducción
+### Calidad de traducción
 Tu traducción será evaluada según la **tipología básica de MQM** en las áreas de:
 - Terminología
 - Precisión
@@ -72,6 +76,8 @@ Tu traducción será evaluada según la **tipología básica de MQM** en las ár
 - Estilo
 - Convenciones locales
 - Adecuación del público
+
+---
 
 ## Cronograma Recomendado
 
@@ -84,42 +90,46 @@ Tu traducción será evaluada según la **tipología básica de MQM** en las ár
 | 5 | Traducción + Observaciones | Semana 14 | 5 puntos |
 | 6 | Entrega final | Semana 16 | 1 punto |
 
-**Nota:** Estas semanas son sugerencias para ayudarte a distribuir tu carga de trabajo. Puedes entregar los checkpoints en cualquier momento que funcione mejor para tu proceso de aprendizaje. Se entregará el proyecto final en semana 16.
+**Nota:** estas semanas son sugerencias para ayudarte a distribuir tu carga de trabajo. Puedes entregar los checkpoints en cualquier momento que funcione mejor para tu proceso de aprendizaje. Se entregará el proyecto final en semana 16.
 
-## Formato de Entregas
+---
 
-### Nomenclatura de Carpeta
-- **Formato**: Carpeta comprimida (.zip)
+## Formato de entregas
+
+### Nomenclatura de carpeta
+- **Formato**: carpeta comprimida (.zip)
 - **Nomenclatura**: `[PrimerApellidos]_ProyectoFinal_Checkpoint[#].zip`
 - **Ejemplos**:
   - Proyecto individual: `González_ProyectoFinal_Checkpoint1.zip`
   - Proyecto grupal: `González_ReyesMartinéz_ProyectoFinal_Checkpoint3.zip`
 
-### Contenido de cada Entrega
+### Contenido de cada entrega
 Cada vez que entregues, incluye **todos los componentes completados hasta ese momento**:
 - Si entregas Checkpoint 1: justificación + texto fuente
 - Si entregas Checkpoint 2: justificación + texto fuente + especificaciones
 - Si entregas Checkpoint 3: justificación + texto fuente + especificaciones + corpus
 - Y así sucesivamente...
 
-### Organización Interna de la Carpeta
+### Organización interna de la carpeta
 ```
 González_ProyectoFinal_Checkpoint3/
 ├── 01_Texto-Origen/
 │   ├── González_Proyecto-Final-Justificación.docx
-│   └── Aguilar_LaIAenMedicina_ES-MX.docx
+│   └── Aguilar_LaIAenMedicina_ESP-MEX.docx
 ├── 02_Especificaciones/
 │   └── González_Especificaciones.docx
 └── 03_Corpus/
-    ├── ES/
+    ├── ESP/
     │   ├── [documento1].pdf
     │   └── [documento2].docx
-    └── EN/
+    └── ENG/
         ├── [documento3].pdf
         └── [documento4].docx
 ```
 
-## Consejos para el Éxito
+---
+
+## Consejos para el éxito
 
 ### Planificación
 - **Comienza temprano** con la selección de tu texto
@@ -152,4 +162,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¿Todo listo para comenzar?** Procede al [Checkpoint 1: Selección de Texto](proyecto-final-checkpoint1.md) para dar el primer paso en tu proyecto final.
+**¿Todo listo para comenzar?** Procede al [Checkpoint 1: selección de texto](proyecto-final-checkpoint1.md) para dar el primer paso en tu proyecto final.

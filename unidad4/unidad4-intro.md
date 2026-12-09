@@ -50,7 +50,7 @@ La teoría narrativa de Mona Baker, diferencias pragmáticas español-inglés y 
 ### Semana 12: Posedición de la traducción automática
 Evaluación crítica de métodos de traducción, técnicas de posedición light y full y anotación + posedición de TA
 
-## Recursos Clave de la Unidad
+## Recursos clave de la unidad
 - **Guías TAUS**: MT Post-Editing Guidelines para posedición profesional
 - **Plataforma Lilt**: Para traducción híbrida con IAG
 - **Marco de evaluación MQM**: Multidimensional Quality Metrics para análisis comparativo

@@ -56,7 +56,7 @@ Corpus bilingüe sobre IAG, terminología especializada, elementos gramaticales 
 ### Semana 6: Introducción a Lilt y traducción híbrida
 Capacitación en Lilt, traducción híbrida, y ensayo comparativo entre traducción humana y híbrida.
 
-## Recursos Clave de la Unidad
+## Recursos clave de la unidad
 - **Marco de evaluación MQM**: Criterios para traducción técnica de calidad
 - **Corpus bilingüe especializado**: Textos sobre inteligencia artificial generativa
 - **Plataforma Lilt**: Cuentas de acceso y capacitación profesional
