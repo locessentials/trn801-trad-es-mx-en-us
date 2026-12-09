@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Políticas
-parent: Descripción General
+parent: Descripción general
 nav_order: 2
 ---
 

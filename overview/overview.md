@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Descripción General
+title: Descripción general
 nav_order: 2
 has_children: true
 ---

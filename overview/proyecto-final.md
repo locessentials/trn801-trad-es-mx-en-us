@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Proyecto final
-parent: Descripción General
+parent: Descripción general
 nav_order: 1
 ---
 
