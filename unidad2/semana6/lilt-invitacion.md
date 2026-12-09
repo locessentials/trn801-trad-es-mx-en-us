@@ -10,9 +10,7 @@ nav_order: 2
 
 ## Reconocimiento al Programa Académico de Lilt
 
-Agradecemos a Lilt por proporcionar a nuestra universidad acceso a su programa de socios académicos. Este programa representa un compromiso invaluable con la educación en traducción, interpretación y localización a nivel global.
-
-**NotiUIC:** [La IA adaptativa llega a las aulas de Traducción de la UIC](https://www.uic.mx/noticias/la-ia-adaptativa-llega-a-las-aulas-de-traduccion-de-la-uic)
+Para rendiciones de esta clase en el pasado, Lilt nos ha proporcionado a la clase acceso a su programa de socios académicos. Este programa representa un compromiso invaluable con la educación en traducción, interpretación y localización a nivel global.
 
 ### Programa de Socios Académicos de Lilt
 
@@ -37,11 +35,11 @@ Lilt nació en un laboratorio de investigación académica, razón por la cual a
 
 **Educadores interesados**: Pueden solicitar acceso al programa en [https://resources.lilt.com/academic-partner-application](https://resources.lilt.com/academic-partner-application)
 
-*Este resumen es una traducción/síntesis de Claude Sonnet 4 del contenido original de la página del programa académico de Lilt.*
+## Para estudiantes
 
-## Invitación a Lilt
+### Invitación a Lilt
 
-Has recibido una invitación para traducir en Lilt a tu dirección de correo electrónico universitario. La invitación se verá así:
+Si participas en una clase en que Lilt está disponible, empezarás tu trabajo esta semana recibiendo una invitación para traducir en Lilt a tu dirección de correo electrónico universitario. La invitación se verá así:
 
 ![Invitación a Lilt](https://raw.githubusercontent.com/locessentials/trn801-trad-es-mx-en-us/main/unidad2/semana6/imagenes/Lilt_Invitation.png)
 

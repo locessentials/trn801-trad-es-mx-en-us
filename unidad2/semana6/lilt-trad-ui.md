@@ -134,7 +134,7 @@ En esta actividad inicial, es completamente apropiado enfocarte en impresiones g
 
 ## Preparación para la Siguiente Actividad
 
-Esta exploración te prepara para la [Tarea: Traducción Híbrida con Lilt](./tarea-traduccion-hibrida-con-lilt.md), donde aplicarás lo aprendido en un proyecto práctico de traducción contrastiva.
+Esta exploración te prepara para la [Tarea: Traducción Híbrida con Lilt](./proyecto5-TradHíbrida-Tec.md), donde aplicarás lo aprendido en un proyecto práctico de traducción contrastiva.
 
 ---
 
