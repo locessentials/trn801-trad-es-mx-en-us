@@ -6,28 +6,25 @@ nav_order: 1
 has_children: true
 ---
 
-# Semana 7: Traducción Científica y Reportes de Seguimiento
-
-## Resumen
+# Semana 7: Traducción científica y reportes de seguimiento (proyecto de duración de dos semanas)
 
 Esta semana nos enfocamos en la traducción de textos científicos, específicamente en el área del cambio climático. Empezaremos con sus proyectos de traducción científica colaborativa en Lilt, e identificamos los elementos de un reporte de estatus confiable.
 
-## Temas de la Semana
-- **La traducción de textos científicos**: Enfoque en el área del cambio climático
-- **Los reportes de seguimiento:** Qué información hay que incluir
-- **La traducción colaborativa:** Dentro de sistemas TAC y usando la IAG
+## Temas de la semana
+- **La traducción de textos científicos**: enfoque en el área del cambio climático
+- **Los reportes de seguimiento:** qué información hay que incluir
+- **La traducción colaborativa:** dentro de sistemas TAC y usando la IAG
 
-## Actividades en Clase
-- La traducción de textos científicos y sobre el cambio climático: Presentación + diálogo
-- Presentación del Proyecto 6 - Traducción Científica Colaborativa (proyecto de dos semanas)
+## Actividades en clase
+- La traducción de textos científicos y sobre el cambio climático: presentación + diálogo
+- Presentación del proyecto 6 - traducción científica colaborativa (duración de dos semanas)
 
-## Tareas Asignadas y Evaluaciones
-- **Proyecto 6 - Traducción Científica Flujo Colaborativo: Reporte de seguimiento** (3 puntos)
-  - **Fecha de entrega**: Fin de la semana
+## Tareas asignadas y evaluaciones
+- **Proyecto 6 - traducción científica en flujo colaborativo: reporte de seguimiento** (3 puntos)
 - **Asistencia y participación** (2 puntos)
 
-## Recursos para el Aprendizaje
-- Haywood, Thompson and Hervey (2009): "Scientific and technical translation." *Thinking Spanish Translation.* Pgs. 211-225
+## Recursos para el aprendizaje
+- Haywood, Thompson and Hervey (2009): "Scientific and technical translation" en *Thinking Spanish Translation*, pgs. 211-225
 
 
 ---

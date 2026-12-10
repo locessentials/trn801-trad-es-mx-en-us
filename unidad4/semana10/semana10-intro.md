@@ -6,27 +6,24 @@ nav_order: 1
 has_children: true
 ---
 
-# Semana 10: Relaciones Internacionales entre México y EUA
-
-## Resumen
+# Semana 10: Relaciones internacionales entre México y EUA
 
 Esta semana nos enfocamos en la traducción de textos especializados del ámbito comercial internacional, específicamente relacionados con tratados comerciales entre México y Estados Unidos. También llevaremos a cabo la traducción de un discurso de la Presidenta Claudia Sheinbaum.
 
-## Temas de la Semana
+## Temas de la semana
 - **La historia de relaciones** entre México y los Estados Unidos
-- **La traducción de textos especializados**: Enfoque en el área de tratados comerciales México-Estados Unidos
+- **La traducción de textos especializados**: enfoque en el área de tratados comerciales México-Estados Unidos
 
-## Actividades en Clase
-- México y los Estados Unidos: Repaso de su historia desde la perspectiva de cada país
-- Tratados de Libre Comercio: Recursos para navegar la terminología y las convenciones lingüísticas
-- Presentación del Proyecto 8 - Traducción Colaborativa: Relaciones Internacionales
+## Actividades en clase
+- México y los Estados Unidos: repaso de su historia desde la perspectiva de cada país
+- Tratados de Libre Comercio: recursos para navegar la terminología y las convenciones lingüísticas
+- Presentación del proyecto 8 - traducción colaborativa consistente de un discurso político
 
-## Tareas Asignadas y Evaluaciones
-- **Proyecto 8 - Traducción Colaborativa Consistente de un Discurso Político** (3 puntos)
-  - **Fecha de entrega**: Fin de la semana
+## Tareas asignadas y evaluaciones
+- **Proyecto 8 - traducción colaborativa consistente de un discurso político** (3 puntos)
 - **Asistencia y participación** (2 puntos)
 
-## Recursos para el Aprendizaje
+## Recursos para el aprendizaje
 -	[Perspectivas Históricas - Historia de las relaciones México - Estados Unidos](https://youtu.be/cF5muq2kcG4?si=Tlpm4DGsNPEnw70v) [Video]
 -	Patiño García (2016): "Description and representation in language resources of Spanish and English specialized collocations from Free Trade Agreements"
 -	Varios artículos en inglés sobre las relaciones entre Mexico y los EUA

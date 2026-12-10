@@ -6,29 +6,26 @@ nav_order: 3
 has_children: true
 ---
 
-# Semana 3: Documentos Personales - Recreación y Guías de Estilo
-
-## Resumen
+# Semana 3: Documentos personales - recreación y guías de estilo
 
 Esta semana nos enfocamos en la traducción de documentos personales para procesos migratorios y el proceso de recrear los PDFs fo editables.
 
-## Temas de la Semana
-- **Textos del área de inmigración**: Enfoque específico en documentos personales
-- **Recreando PDFs no editables**: El formateo de documentos en MS Word
+## Temas de la semana
+- **Textos del área de inmigración**: enfoque específico en documentos personales
+- **Recreando PDFs no editables**: el formateo de documentos en MS Word
 
-## Actividades en Clase
-- Los documentos personales: Análisis y ejemplos
-- La recreación de PDFs: Demostración práctica
-- Presentación del Proyecto 2 – Documento Personal
+## Actividades en clase
+- Los documentos personales: análisis y ejemplos
+- La recreación de PDFs: demostración práctica
+- Presentación del proyecto 2 – documento personal
 
-## Tareas Asignadas y Evaluaciones
-- **Proyecto 2 – Traducción de Documento Personal** (3 puntos)
-  - **Fecha de entrega**: Fin de la semana
+## Tareas asignadas y evaluaciones
+- **Proyecto 2 – traducción de documento personal** (3 puntos)
 - **Asistencia y participación** (2 puntos)
 
-## Recursos para el Aprendizaje
+## Recursos para el aprendizaje
 - Ejemplos de documentos personales autenticados para procesos migratorios
-- Video de demostración: La recreación de PDFs No Editables
+- Video de demostración: "The Recreation of Uneditable PDFs"
 
 ---
 

@@ -111,8 +111,8 @@ Al terminar el análisis, consideren:
 ## Recursos de Apoyo
 
 ### Obras Citadas
-- Haywood, Thompson & Hervey (2009). "The formal properties of texts: syntactical, morphological and discourse issues." *Thinking Spanish Translation.*
-- Beeby Lonsdale (1996). "Selected Structural Contrasts." *Teaching Translation from Spanish to English.*
+- Haywood, Thompson & Hervey (2009). "The formal properties of texts: syntactical, morphological and discourse issues" en *Thinking Spanish Translation*.
+- Beeby Lonsdale (1996). "Selected Structural Contrasts" en *Teaching Translation from Spanish to English*.
 
 ---
 

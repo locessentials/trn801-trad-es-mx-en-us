@@ -6,29 +6,24 @@ nav_order: 1
 has_children: true
 ---
 
-# Semana 13: Traducción Literaria y Perspectivas Profesionales
-
-## Resumen
+# Semana 13: Traducción literaria y perspectivas profesionales
 
 Esta semana nos enfocamos en la traducción de textos literarios mexicanos para audiencias estadounidenses, con una perspectiva profesional única gracias a la entrevista con George Henson, reconocido traductor de autores mexicanos. También iniciamos la selección del texto literario paras sus proyectos de traducción con que trabajaremos a lo largo de esta unidad.
 
-## Temas Cubiertos
+## Temas de la semana
+- **La traducción de textos literarios**: particularidades de México para los Estados Unidos
+- **Perspectivas profesionales**: entrevista con George Henson, traductor ES>EN especializado en literatura mexicana
 
-## Temas de la Semana
-- **La traducción de textos literarios**: Particularidades de México para los Estados Unidos
-- **Perspectivas profesionales**: Entrevista con George Henson, traductor ES>EN especializado en literatura mexicana
-
-## Actividades en Clase
-- La traducción de textos literarios de México para los Estados Unidos: Presentación + diálogo
+## Actividades en clase
+- La traducción de textos literarios de México para los Estados Unidos: presentación + diálogo
 - Reproducción de la entrevista con George Henson, traductor de Sergio Pitol, Elena Poniatowska y Alberto Chimal
-- Presentación del Proyecto 11 - Traducción Literaria - Selección del Texto Fuente + Justificación
+- Presentación del proyecto 11 - traducción literaria - selección del texto fuente y justificación
 
-## Tareas Asignadas y Evaluaciones
-- **Proyecto 11 - Traducción Literaria: Selección del Texto Fuente** (3 puntos)
-  - **Fecha de entrega**: Fin de la semana
+## Tareas asignadas y evaluaciones
+- **Proyecto 11 - traducción literaria: selección del texto fuente y justificación** (3 puntos)
 - **Asistencia y participación** (2 puntos)
 
-## Recursos para el Aprendizaje
+## Recursos para el aprendizaje
 - Entrevista con George Henson: perspectivas profesionales y técnicas de traducción literaria
 - Venuti (1986): "The Translator's Invisibility" - Criticism, Vol. XXVIII, No. 2, pgs. 179-212
 

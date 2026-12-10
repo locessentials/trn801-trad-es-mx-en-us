@@ -6,28 +6,28 @@ nav_order: 2
 has_children: true
 ---
 
-# Semana 8: Flujo de trabajo colaborativo en Lilt (Continuación)
+# Semana 8: Flujo de trabajo colaborativo en Lilt (continuación)
 
 ## Resumen
 
 Esta semana continuamos con sus proyectos de traducción colaborativos. Compartimos aprendizajes y reportamos desafíos sobre la traducción en el campo del cambio climático. Revisamos los flujos de trabajo que seguimos en Lilt y exploramos las diferencias de puntuación entre español e inglés para poder hacer correcciones apropriadas durante las etapas de revisión.
 
-## Temas de la Semana
+## Temas de la semana
 - **El campo del cambio climático**: La terminología, las convenciones lingüísticas y la desinformación
 - **Contraste ES/EN**: Los elementos de puntuación y su aplicación en traducción profesional
 - **Navegando Lilt**: Familiarizándonos más con cómo usar Lilt
 
-## Actividades en Clase
-- El campo del cambio climático: Diálogo e intercambio de saberes
-- Contraste ES/EN: Los elementos de puntuación - Presentación + actividades prácticas
-- Lilt: La navegación más avanzada
+## Actividades en clase
+- El campo del cambio climático: diálogo e intercambio de saberes
+- Contraste ES/EN: los elementos de puntuación - rresentación + actividades prácticas
+- Lilt: una navegación más avanzada
+- Continuación del proyecto 6 - traducción científica colaborativa (duración de dos semanas)
 
-## Tareas Asignadas y Evaluaciones
-- **Proyecto 6 - Traducción Científica Flujo Colaborativo: Entrega Final** (3 puntos)
-  - **Fecha de entrega**: Fin de la semana
+## Tareas asignadas y evaluaciones
+- **Proyecto 6 - traducción científica en flujo colaborativo: entrega final** (3 puntos)
 - **Asistencia y participación** (2 puntos)
 
-## Recursos para el Aprendizaje
+## Recursos para el aprendizaje
 - Cuentas de Lilt
 - [Lilt Knowledge Base](https://support.lilt.com/kb/introduction-to-lilt-translate)
 - [The Punctuation Guide](https://www.thepunctuationguide.com/top-ten.html)

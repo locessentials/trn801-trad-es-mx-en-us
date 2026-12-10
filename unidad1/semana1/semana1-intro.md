@@ -6,28 +6,26 @@ nav_order: 1
 has_children: true
 ---
 
-# Semana 1: Fundamentos de la Traducción Inversa
-
-## Resumen
+# Semana 1: Fundamentos de la traducción inversa
 
 Esta semana nos enfocamos en los fundamentos de la traducción inversa, explorando la justificación, competencias y campo laboral de esta especialidad. También introducimos la metodología del curso y comenzamos con la traducción de textos del área de inmigración.
 
-## Temas de la Semana
-- **La traducción inversa**: Justificación, competencias y campo laboral
-- **La clase de traducción inversa**: Cómo será la metodología y expectativas
-- **La traducción de textos "generales"**: Enfoque en el área de la inmigración México-Estados Unidos
+## Temas de la semana
+- **La traducción inversa**: justificación, competencias y campo laboral
+- **La clase de traducción inversa**: cómo será la metodología y expectativas
+- **La traducción de textos "generales"**: enfoque en el área de la inmigración México-Estados Unidos
 
-## Actividades en Clase
-- Presentación de la guía de aprendizaje para la clase + Preguntas y respuestas
-- La traducción inversa: Presentación + diálogo sobre oportunidades profesionales
-- Presentación del Proyecto 1 – Instituto Nacional de Migración
+## Actividades en clase
+- Presentación de la guía de aprendizaje para la clase + preguntas y respuestas
+- La traducción inversa: presentación + diálogo sobre oportunidades profesionales
+- Presentación del proyecto 1 – Instituto Nacional de Migración
 
-## Tareas Asignadas y Evaluaciones
+## Tareas asignadas y evaluaciones
 - **Proyecto 1 – Instituto Nacional de Migración** (3 puntos)
-  - Fecha de entrega: En semana 2
+  - Fecha de entrega: en semana 2
 - **Asistencia y participación** (2 puntos)
 
-## Recursos para el Aprendizaje
+## Recursos para el aprendizaje
 - Guía de aprendizaje para la clase
 - Presentación introductoria sobre la traducción inversa
 - ILR Language Proficiency Scale

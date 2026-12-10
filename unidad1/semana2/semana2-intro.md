@@ -6,32 +6,27 @@ nav_order: 2
 has_children: true
 ---
 
-# Semana 2: Especificaciones y Contraste Morfosintáctico
-
-## Resumen
+# Semana 2: Especificaciones y contraste morfosintáctico
 
 Esta semana nos enfocamos en las especificaciones y guías de estilo para traducción profesional, aplicadas específicamente a textos del área de inmigración. También exploramos las diferencias morfosintácticas entre español e inglés y cómo manejarlas en la traducción.
 
 ## Temas de la semana
-- **Contraste ES/EN**: Los elementos morfosintácticos y su impacto en la traducción
-- **Especificaciones y guías de estilo**: Fundamentos generales para traducción profesional
-- **Especificaciones aplicadas**: Para el Instituto Nacional de Migración
+- **Contraste ES/EN**: los elementos morfosintácticos y su impacto en la traducción
+- **Especificaciones y guías de estilo**: fundamentos generales para traducción profesional
+- **Especificaciones aplicadas**: al Instituto Nacional de Migración
 
-## Actividades en Clase
-- Contraste ES/EN: Los elementos morfosintácticos - Presentación + actividades prácticas
-- Parámetros de traducción para textos de inmigración: Diálogo y aplicación práctica
+## Actividades en clase
+- Contraste ES/EN: los elementos morfosintácticos - presentación + actividades prácticas
+- Parámetros de traducción para textos de inmigración: diálogo y aplicación práctica
 - Presentación de los Parámetros de traducción estandarizados por Tranquality
-- Proyecto 1 – Instituto Nacional de Migración: Análisis de errores comunes
+- Proyecto 1 – Instituto Nacional de Migración: análisis de errores comunes
 
-## Actividades Independientes
-
-### Tareas Asignadas y evaluaciones
+## Tareas asignadas y evaluaciones
 - **Proyecto 1 – Instituto Nacional de Migración** (3 puntos)
   - Continuación de la semana pasada
-  - Fecha de entrega: El fin semana 2
 - **Asistencia y participación** (2 puntos)
 
-## Recursos para el Aprendizaje
+## Recursos para el aprendizaje
 - Parámetros de traducción estandarizados por Tranquality - Plantilla
 - ASTM F2575 - Standard Practice for Language Translation
 

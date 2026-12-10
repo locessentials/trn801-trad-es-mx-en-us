@@ -54,8 +54,8 @@ Traducción de documentos personales, recreación de PDFs no editables y guías 
 
 ## Recursos clave de la unidad
 - **Especificaciones ASTM F2575**: Standard Practice for Language Translation
-- **Parámetros de Tranquality**: Plantilla de especificaciones estandarizadas
-- **Thinking Spanish Translation**: Por Haywood, Thompson and Hervey (2009)
+- **Parámetros de Tranquality**: plantilla de especificaciones estandarizadas
+- **Thinking Spanish Translation**: por Haywood, Thompson and Hervey (2009)
 
 ---
 

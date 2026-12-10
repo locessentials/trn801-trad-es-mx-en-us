@@ -6,30 +6,28 @@ nav_order: 2
 has_children: true
 ---
 
-# Semana 11: Teoría Narrativa y la Pragmática (EVALUACIÓN PARCIAL)
-
-## Resumen
+# Semana 11: Teoría narrativa y la pragmática + Examen parcial 2
 
 Esta semana exploramos la teoría narrativa de Mona Baker y la equivalencia pragmática aplicadas a la traducción de documentos oficiales y periodísticos sobre relaciones México-Estados Unidos. Trabajaremos en equipos para traducir contenido relacionado con el ingreso de militares estadounidenses a México, manteniendo consistencia terminológica y considerando las narrativas culturales y políticas implícitas en estos textos especializados.
 
-## Temas de la Semana
-- **Teoría narrativa de Baker:** Narrativas ontológicas, colectivas, públicas y metanarrativas en la traducción
-- **Equivalencia pragmática:** Cohesión, coherencia, el principio cooperativo y las implicaturas en traducción
+## Temas de la semana
+- **Teoría narrativa de Baker:** narrativas ontológicas, colectivas, públicas y metanarrativas en la traducción
+- **Equivalencia pragmática:** cohesión, coherencia, el principio cooperativo y las implicaturas en traducción
+- **Segunda evaluación parcial**: requisitos, especificaciones y metodología de evaluación
 
-## Actividades en Clase
-- Teoría narrativa de Baker aplicada a las relaciones México-Estados Unidos: Presentación + diálogo
-- Equivalencia pragmática en la traducción: Discusión de conceptos clave del capítulo de Baker
-- Presentación del Proyecto 9 - Traducción Colaborativa: Relaciones Internacionales 
+## Actividades en clase
+- Teoría narrativa de Baker aplicada a las relaciones México-Estados Unidos: presentación + diálogo
+- Equivalencia pragmática en la traducción: discusión de conceptos clave del capítulo de Baker
+- Evaluación parcial 2: presentación del proyecto 9 - traducción colaborativa de trámites gubernamentales 
 
-## Tareas Asignadas y Evaluaciones
-- **Proyecto 9 - Traducción Colaborativa de Trámites Gubernamentales (EVAL PARCIAL 2)** (10 puntos)
-  - **Fecha de entrega**: Fin de la semana
+## Tareas asignadas y evaluaciones
+- **Proyecto 9 - traducción colaborativa de trámites gubernamentales (EVAL PARCIAL 2)** (10 puntos)
 - **Asistencia y participación** (2 puntos)
 
-## Recursos para el Aprendizaje
+## Recursos para el aprendizaje
 - Baker, Mona (2006): *Translation and Conflict: A narrative account*
 - Baker (2011): "Pragmatic Equivalence." *In Other Words*. Pgs. 92-129
-- Entrevista con Mona Baker sobre Estudios de Traducción
+- Entrevista con Mona Baker sobre estudios de traducción
 - Análisis de publicaciones del Diario Oficial de la Federación sobre relaciones México-Estados Unidos
 - Plataforma Lilt para traducción colaborativa con modelo GAI compartido
 

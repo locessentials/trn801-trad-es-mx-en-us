@@ -6,32 +6,29 @@ nav_order: 3
 has_children: true
 ---
 
-# Semana 12: Posedición de la Traducción Automática
-
-## Resumen
+# Semana 12: Posedición de la traducción automática
 
 Esta semana nos enfocamos en las técnicas de posedición de traducción automática, diferenciando entre conceptos como "un-verified translation (UVT)" [traducción no verificada] y "professionally verified translation (PVT)" [traducción verificada profesionalmente], y la posedición light y full según las guías profesionales de TAUS. Profundizamos en la evaluación de traducciones con el marco MQM y en el desarrollo de consenso entre evaluadores.
 
-## Temas de la Semana
-- **La posedición de la TA**: Técnicas light y full según especificaciones profesionales
-- **Evaluación metodológica**: Texto 9 - Tratados comerciales y contraste TA/Traducción híbrida
+## Temas de la semana
+- **La posedición de la TA**: técnicas light y full según especificaciones profesionales
+- **Evaluación metodológica**: proyecto 10 - tratados comerciales y contraste TA/traducción híbrida
 
-## Actividades en Clase
+## Actividades en clase
 - ¿Qué tipo de traducción es? Distinguiendo entre UVT y PVT
 - Ejercicios de preparación relacionados con cómo hacer la posedición
-- Presentación del Proyecto 10 - Anotación y Posedición Colaborativa
+- Presentación del proyecto 10 - anotación y posedición colaborativa T-MEC
 
-## Tareas Asignadas y Evaluaciones
-- **Proyecto 10 - Anotación y Posedición Colaborativa T-MEC** (3 puntos)
-  - **Fecha de entrega**: Fin de la semana
+## Tareas asignadas y evaluaciones
+- **Proyecto 10 - anotación y posedición colaborativa T-MEC** (3 puntos)
 - **Asistencia y participación** (2 puntos)
 
-## Recursos para el Aprendizaje
-- Brandt (2021): "Savvy Diversification Series - Diversification into Machine Translation." The ATA's Savvy Newcomer
-- O'Brien (2002): "Teaching Post-editing: A Proposal for Course Content." Proceedings of the 6th EAMT Workshop: Teaching Machine Translation
-- Massardo, van der Meer, O'Brien, Hollowood, Aranberri, Drescher (2016): MT Post-Editing Guidelines. TAUS
+## Recursos para el aprendizaje
+- Brandt (2021): "Savvy Diversification Series - Diversification into Machine Translation", *The ATA's Savvy Newcomer*
+- O'Brien (2002): "Teaching Post-editing: A Proposal for Course Content", Proceedings of the 6th EAMT Workshop: Teaching Machine Translation
+- Massardo, van der Meer, O'Brien, Hollowood, Aranberri, Drescher (2016): MT Post-Editing Guidelines, TAUS
 - ASTM F2575 Standard Practice for Language Translation
-- Translation Quality Management repo en GitHub por Alaina Brandt
+- Translation Quality Management/Evaluations - curso y repo en GitHub por Alaina Brandt
 
 ---
 

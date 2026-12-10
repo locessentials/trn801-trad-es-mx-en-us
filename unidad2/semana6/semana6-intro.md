@@ -6,27 +6,24 @@ nav_order: 3
 has_children: true
 ---
 
-# Semana 6: Introducción a Lilt y Traducción Híbrida
-
-## Resumen
+# Semana 6: Introducción a Lilt y traducción híbrida
 
 Esta semana exploramos el futuro de la traducción profesional a través de Lilt, una plataforma que integra inteligencia artificial generativa con expertise humano. Aprenderemos a usar Lilt efectivamente, y compararemos la experiencia de traducción humana tradicional con la traducción híbrida asistida por IAG.
 
-## Temas de la Semana
-- **Introducción a Lilt**: Herramienta profesional para traducción híbrida humano-IAG
-- **Contraste de enfoques**: Traducción humana (TH) vs. traducción híbrida con IAG en Lilt aplicada al Texto 4
+## Temas de la semana
+- **Introducción a Lilt**: herramienta profesional para traducción híbrida humano-IAG
+- **Contraste de enfoques**: traducción humana vs. traducción híbrida con IAG en Lilt aplicada al texto 4
 
-## Actividades en Clase
+## Actividades en clase
 - Introducción a Lilt y cómo incorpora la IAG en procesos humanos de traducción - capacitación autoguiada
-- Presentación del Proyecto 5 – Contraste entre Traducción Libre y Traducción Híbrida
+- Presentación del proyecto 5 – contraste entre traducción libre y traducción híbrida
 
-## Tareas Asignadas y Evaluaciones
-- **Proyecto 5 – Contraste con la Traducción Híbrida** (3 puntos)
-  - **Fecha de entrega**: Fin de la semana
+## Tareas asignadas y evaluaciones
+- **Proyecto 5 – contraste con la traducción híbrida** (3 puntos)
 - **Asistencia y participación** (2 puntos)
 
-## Recursos para el Aprendizaje
-- Cuentas de Lilt con acceso completo a funcionalidades profesionales
+## Recursos para el aprendizaje
+- Cuentas de Lilt con acceso completo a funcionalidades profesionales (para socios académicos)
 - [Lilt Knowledge Base](https://support.lilt.com/kb/introduction-to-lilt-translate)
 
 ---

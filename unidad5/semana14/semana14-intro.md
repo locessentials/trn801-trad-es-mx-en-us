@@ -6,29 +6,26 @@ nav_order: 2
 has_children: true
 ---
 
-# Semana 14: La Traducción de Modismos Mexicanos
-
-## Resumen
+# Semana 14: La traducción de modismos mexicanos
 
 Esta semana nos enfocamos en uno de los desafíos más distintivos de la traducción literaria: los modismos mexicanos. Exploraremos estrategias prácticas para traducir el lenguaje coloquial, expresiones idiomáticas y variedades regionales del español mexicano al inglés estadounidense, mientras continuamos trabajando en la traducción de los textos literarios que seleccionaron. Aprenderemos a navegar las consideraciones de autenticidad, registro y representación cultural en el diálogo traducido.
 
-## Temas de la Semana
-- **Siendo Simpátic@ en Traducción:** Cómo la afinidad afecta la traducción
-- **Modismos mexicanos en contexto literario:** Identificación y análisis de expresiones coloquiales
-- **Ejemplos de traducciones literarias**: Las traducciones que recomendamos y por qué
+## Temas de la semana
+- **Siendo Simpátic@ en Traducción:** cómo la afinidad afecta la traducción
+- **Modismos mexicanos en contexto literario:** identificación y análisis de expresiones coloquiales
+- **Ejemplos de traducciones literarias**: las traducciones que recomendamos y por qué
 
-## Actividades en Clase
-- Siendo Simpátic@ en Traducción: Diálogo
-- Los modismos mexicanos: Análisis y traducción
-- Presentación del Proyecto 11 - Traducción Literaria Anotada
+## Actividades en clase
+- Siendo simpátic@ en traducción: diálogo
+- Los modismos mexicanos: análisis y traducción
+- Presentación del proyecto 11 - traducción literaria anotada
 
-## Tareas Asignadas y Evaluaciones
-- **Proyecto 11 - Traducción Literaria: Traducción Anotada** (3 puntos)
-  - **Fecha de entrega**: Fin de la semana
+## Tareas asignadas y evaluaciones
+- **Proyecto 11 - traducción literaria anotada** (3 puntos)
 - **Asistencia y participación** (2 puntos)
 
-## Recursos para el Aprendizaje
-- Venuti: Simpático in Translation
+## Recursos para el aprendizaje
+- Venuti (2008), "Simpatico" en *The Translator's Invisibility: A History of Translation*
 - [Diccionario del Español de México](https://dem.colmex.mx)
 - [Juegos verbales de la tradición popular mexicana](https://libros.colmex.mx/tienda/juegos-verbales-de-tradicion-popular-mexicana) por Dr. Erik Daniel Franco Trujillo
 

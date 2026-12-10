@@ -6,31 +6,28 @@ nav_order: 3
 has_children: true
 ---
 
-# Semana 9: Sistemas de Gestión de Calidad
-
-## Resumen
+# Semana 9: Sistemas de gestión de calidad
 
 Esta semana nos enfocamos en la evaluación de traducciones utilizando el marco MQM (Multidimensional Quality Metrics) para etiquetar errores de manera sistemática. También introducimos Label Studio, una herramienta profesional utilizada en la industria para el etiquetado de contenido y análisis de calidad.
 
-## Temas de la Semana
-- **Evaluaciones de traducciones**: El marco MQM para etiquetar errores en las traducciones
-- **Label Studio**: Software profesional para la etiqueta de errores y análisis de calidad
+## Temas de la semana
+- **Evaluaciones de traducciones**: el marco MQM para etiquetar errores en las traducciones
+- **Label Studio**: software profesional para la etiqueta de errores y análisis de calidad
 
-## Actividades en Clase
-- Evaluaciones de traducciones y el marco MQM: Presentación + diálogo sobre metodologías profesionales
-- Introducción a Label Studio: Herramienta para etiquetar contenido utilizada en la industria
-- Presentación del Proyecto 7 – Anotación CONANP
+## Actividades en clase
+- Evaluaciones de traducciones y el marco MQM: presentación + diálogo sobre metodologías profesionales
+- Introducción a Label Studio: herramienta para etiquetar contenido utilizada en la industria
+- Presentación del proyecto 7 – anotación CONANP
 
-## Tareas Asignadas y Evaluaciones
-- **Proyecto 7 – Anotación CONANP** (3 puntos)
-  - **Fecha de entrega**: Fin de la semana
+## Tareas asignadas y evaluaciones
+- **Proyecto 7 – anotación CONANP** (3 puntos)
 - **Asistencia y participación** (2 puntos)
 
-## Recursos para el Aprendizaje
+## Recursos para el aprendizaje
 
 - [The MQM Error Typology](https://themqm.org/error-types-2/typology/)
 - Cuentas de Label Studio
-- Instrucciones: Cómo utilizar Label Studio
+- Instrucciones: cómo utilizar Label Studio
 
 ---
 
