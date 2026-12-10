@@ -171,4 +171,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¡Semana 7 Completa!** La próxima semana exploraremos: [Flujo de trabajo colaborativo en Lilt (Continuación)](../semana8/semana8-intro.md)
+**¡Semana 7 completa!** La próxima semana exploraremos: [Flujo de trabajo colaborativo en Lilt (Continuación)](../semana8/semana8-intro.md)

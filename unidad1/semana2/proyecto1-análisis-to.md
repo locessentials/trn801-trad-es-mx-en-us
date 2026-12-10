@@ -210,4 +210,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¡Semana 2 Completa!** La próxima semana exploraremos: [Documentos Personales](../semana3/semana3-intro.md)
+**¡Semana 2 completa!** La próxima semana exploraremos: [Documentos Personales](../semana3/semana3-intro.md)

@@ -249,4 +249,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¡Unidad 3 Completa!** Repasa lo que has logrado en la [Conclusión de la Unidad 3](../unidad3-conclusion.md)
+**¡Unidad 3 completa!** Repasa lo que has logrado en la [Conclusión de la Unidad 3](../unidad3-conclusion.md)

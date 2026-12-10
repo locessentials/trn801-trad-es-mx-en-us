@@ -247,4 +247,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¡Semana 8 Completa!** La próxima semana exploraremos: [Sistemas de Gestión de Calidad](../semana9/semana9-intro.md)
+**¡Semana 8 completa!** La próxima semana exploraremos: [Sistemas de Gestión de Calidad](../semana9/semana9-intro.md)

@@ -71,4 +71,4 @@ El último adjunto es un ensayo que escribí sobre _El mono gramático_, la teor
 
 ---
 
-**¡Semana 14 Completa!** La próxima semana exploraremos: [La Ética en la Traducción](../semana15/semana15-intro.md)
+**¡Semana 14 completa!** La próxima semana exploraremos: [La Ética en la Traducción](../semana15/semana15-intro.md)

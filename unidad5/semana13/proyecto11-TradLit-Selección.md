@@ -120,4 +120,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¡Semana 13 Completa!** La próxima semana exploraremos: [La Traducción de Modismos Mexicanos](../semana14/semana14-intro.md)
+**¡Semana 13 completa!** La próxima semana exploraremos: [La Traducción de Modismos Mexicanos](../semana14/semana14-intro.md)

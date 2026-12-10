@@ -230,4 +230,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¡Unidad 4 Completa!** Repasen lo que han logrado en la [Conclusión de la Unidad 4](../unidad4-conclusion.md)
+**¡Unidad 4 completa!** Repasen lo que han logrado en la [Conclusión de la Unidad 4](../unidad4-conclusion.md)

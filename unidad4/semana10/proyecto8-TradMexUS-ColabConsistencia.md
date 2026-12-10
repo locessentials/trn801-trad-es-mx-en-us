@@ -147,4 +147,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¡Semana 10 Completa!** La próxima semana exploraremos: [Teoría Narrativa y la Pragmática](../semana11/semana11-intro.md)
+**¡Semana 10 completa!** La próxima semana exploraremos: [Teoría Narrativa y la Pragmática](../semana11/semana11-intro.md)

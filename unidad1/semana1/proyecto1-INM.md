@@ -103,4 +103,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¡Semana 1 Completa!** La próxima semana exploraremos: [Especificaciones y Contraste Morfosintáctico](../semana2/semana2-intro.md)
+**¡Semana 1 completa!** La próxima semana exploraremos: [Especificaciones y Contraste Morfosintáctico](../semana2/semana2-intro.md)

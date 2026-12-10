@@ -327,4 +327,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¡Unidad 5 Completa!** Repasen lo que han logrado en la [Conclusión de la Unidad 5](../unidad5-conclusion.md)
+**¡Unidad 5 completa!** Repasen lo que han logrado en la [Conclusión de la Unidad 5](../unidad5-conclusion.md)

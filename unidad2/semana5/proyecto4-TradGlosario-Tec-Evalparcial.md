@@ -160,4 +160,4 @@ Copia el contenido descargado y prueba estos prompts:
 
 ---
 
-**¡Primera Evaluación Parcial Completa!** La próxima semana exploraremos: [Introducción a Lilt y Traducción Híbrida](../semana6/semana6-intro.md)
+**¡Primera Evaluación Parcial completa!** La próxima semana exploraremos: [Introducción a Lilt y Traducción Híbrida](../semana6/semana6-intro.md)
